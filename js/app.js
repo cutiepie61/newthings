@@ -20,13 +20,16 @@ const LANDS = {
   health: { en: 'Kind Clinic', vi: 'Phòng khám Dịu dàng', c: '#bfe5dc', d: [70, 91], m: [26, 83], say: ['Medicine for everyday life and for emergencies.', 'Y tế cho đời thường và cho lúc khẩn cấp.'] },
   history: { en: 'Clock Tower of History', vi: 'Tháp Lịch sử', c: '#c4daf2', d: [14, 63], m: [74, 82], say: ['From the first farms to the world you live in.', 'Từ cánh đồng đầu tiên đến thế giới bạn đang sống.'] },
   thinking: { en: 'Lighthouse of Thinking', vi: 'Hải đăng Tư duy', c: '#ffe3a1', d: [89, 59], m: [74, 49], say: ['Tools for learning faster and thinking clearly.', 'Công cụ để học nhanh hơn và nghĩ sáng hơn.'] },
-  parties: { extra: 1, en: 'Party Avenue', vi: 'Đại lộ Đảng phái', c: '#d3def5', d: [90, 91], m: [26, 96.5], say: ['Democrats, Republicans and everyone else: what they want and why.', 'Dân chủ, Cộng hòa và các đảng khác: họ muốn gì và vì sao.'] },
-  debate: { extra: 1, en: 'Debate Theatre', vi: 'Nhà hát Tranh luận', c: '#f3cfe0', d: [11, 91], m: [74, 96], say: ['Learn to speak up with a calm voice and a clear mind.', 'Học cách lên tiếng với giọng bình tĩnh và đầu óc sáng rõ.'] }
+  parties: { extra: 1, en: 'Party Avenue', vi: 'Đại lộ Đảng phái', c: '#d3def5', d: [90, 91], m: [26, 96.5], note: ['Compare four parties on ten issues', 'So sánh bốn đảng qua mười vấn đề'], say: ['Democrats, Republicans and everyone else: what they want and why.', 'Dân chủ, Cộng hòa và các đảng khác: họ muốn gì và vì sao.'] },
+  debate: { extra: 1, en: 'Debate Theatre', vi: 'Nhà hát Tranh luận', c: '#f3cfe0', d: [11, 91], m: [74, 96], note: ['12 motions, a practice opponent and a coach', '12 chủ đề, đối thủ để tập và huấn luyện viên'], say: ['Learn to speak up with a calm voice and a clear mind.', 'Học cách lên tiếng với giọng bình tĩnh và đầu óc sáng rõ.'] },
+  brain: { extra: 1, en: 'Neuron Forest', vi: 'Khu rừng Nơ-ron', c: '#d9c6f0', say: ['Neuroscience for beginners: neurons, learning, consciousness and awe.', 'Khoa học thần kinh cho người mới: nơ-ron, việc học, ý thức và sự choáng ngợp.'], note: ['8 short lessons, no mathematics needed', '8 bài ngắn, không cần toán'] },
+  money: { extra: 1, en: 'Economics Observatory', vi: 'Đài quan sát Kinh tế', c: '#c5e8d3', say: ['Big ideas from famous economics books, one small step at a time.', 'Những ý lớn quanh các cuốn sách kinh tế nổi tiếng, từng bước nhỏ một.'], note: ['8 big ideas, from incentives to rich and poor nations', '8 ý lớn, từ động cơ tới nước giàu nước nghèo'] },
+  daily: { extra: 1, en: 'House of Small Things', vi: 'Nhà của Những điều nhỏ', c: '#fbd3b4', say: ['Sleep, light and the everyday things nobody asks about.', 'Giấc ngủ, ánh sáng và những chuyện hằng ngày chẳng ai để ý.'], note: ['Sleep and light, plus 30 small things', 'Ngủ và ánh sáng, cùng 30 điều nhỏ'] }
 };
-const KEY = { pol: 'politics', law: 'law', eco: 'economics', bod: 'body', min: 'mind', hea: 'health', his: 'history', thi: 'thinking', par: 'parties', deb: 'debate' };
+const KEY = { neu: 'brain', mon: 'money', day: 'daily', pol: 'politics', law: 'law', eco: 'economics', bod: 'body', min: 'mind', hea: 'health', his: 'history', thi: 'thinking', par: 'parties', deb: 'debate' };
 const L = {}, BY = {}, CARDS = {};
 for (const text of window.LESSONS) for (const block of text.trim().split(/\n\s*\n/)) {
-  const les = { s: [], v: [], q: [] };
+  const les = { s: [], v: [], q: [], u: [], b: [] };
   for (const line of block.trim().split('\n')) {
     const p = line.split('|'), k = p[0];
     if (k[0] === '@') Object.assign(les, { id: k.slice(1), en: p[1], vi: p[2], toy: p[3], land: KEY[k.slice(1, 4)] });
@@ -34,29 +37,30 @@ for (const text of window.LESSONS) for (const block of text.trim().split(/\n\s*\
     else if (k === 'v') { const c = { id: les.id + '-' + les.v.length, les: les.id, en: p[1], vi: p[2], den: p[3], dvi: p[4] }; les.v.push(c); CARDS[c.id] = c; }
     else if (k === 'q') les.q.push({ en: p[1], vi: p[2], a: p.slice(3).map(x => x.split(' ~ ')) });
     else if (k === 'r') les.r = [p[1], p[2]];
+    else if (k === 'u') les.u.push([p[1], p[2]]); else if (k === 'b') les.b.push(p[1]);
   }
   L[les.id] = les; (BY[les.land] ||= []).push(les);
 }
 // Mix the lands so that every day feels different, keeping each land's own order
 const ORDER = Object.entries(BY).filter(([k]) => !LANDS[k].extra).map(x => x[1]).flatMap(a => a.map((l, i) => [l.land === 'thinking' ? i / (a.length - 1) * .99 : (i + .5) / a.length, l.id])).sort((a, b) => a[0] - b[0]).map(x => x[1]);
-const EXTRA = [...BY.parties, ...BY.debate].map(x => x.id), idx = id => ORDER.includes(id) ? ORDER.indexOf(id) : 60 + EXTRA.indexOf(id);
+const EXTRA = ['parties', 'debate', 'brain', 'money', 'daily'].flatMap(k => BY[k]).map(x => x.id), idx = id => ORDER.includes(id) ? ORDER.indexOf(id) : 60 + EXTRA.indexOf(id);
 const TIME = [[-10000, 'Farming begins', 'Nông nghiệp ra đời'], [-3200, 'Writing in Mesopotamia', 'Chữ viết ở Lưỡng Hà'], [938, 'Battle of Bach Dang', 'Trận Bạch Đằng của Ngô Quyền'], [1215, 'Magna Carta', 'Đại Hiến chương Magna Carta'], [1347, 'Black Death reaches Europe', 'Cái chết Đen đến châu Âu'], [1450, 'Gutenberg press', 'Máy in Gutenberg'], [1492, 'Columbus reaches the Americas', 'Columbus đến châu Mỹ'], [1776, 'US Declaration of Independence', 'Tuyên ngôn Độc lập Mỹ'], [1787, 'US Constitution is written', 'Viết Hiến pháp Mỹ'], [1861, 'US Civil War begins', 'Nội chiến Mỹ bắt đầu'], [1914, 'World War I begins', 'Thế chiến thứ nhất bắt đầu'], [1929, 'Stock market crash', 'Thị trường chứng khoán sụp đổ'], [1945, 'United Nations is founded', 'Thành lập Liên Hợp Quốc'], [1954, 'Brown v. Board of Education', 'Vụ Brown về trường học'], [1964, 'Civil Rights Act', 'Đạo luật Dân quyền'], [1989, 'Berlin Wall opens', 'Bức tường Berlin mở'], [1995, 'US and Vietnam restore relations', 'Mỹ và Việt Nam bình thường hóa']];
 const ACCS = [['none', 0, 'Nothing', 'Không đeo'], ['flower', 1, 'Flower', 'Hoa'], ['scarf', 4, 'Scarf', 'Khăn quàng'], ['glasses', 9, 'Glasses', 'Kính'], ['beret', 16, 'Beret', 'Mũ nồi'], ['headphones', 26, 'Headphones', 'Tai nghe'], ['wizard', 40, 'Wizard hat', 'Mũ phù thủy'], ['crown', 60, 'Crown', 'Vương miện']];
 
 // ---------- saved state: this browser first, then the person's private cloud copy ----------
-const FRESH = () => ({ v: 1, epoch: 0, at: 0, lang: 'both', plan: 60, pal: 'mochi', acc: 'none', started: '', look: 'auto', music: true, fx: true, vol: .5, rate: .9, read: false, done: {}, stars: {}, cards: {}, notes: {}, draft: '', mins: {}, pos: {}, bouts: {}, gym: {}, gdays: {}, gtrack: 'life', nick: '', today: null });
+const FRESH = () => ({ v: 1, epoch: 0, at: 0, lang: 'both', plan: 60, pal: 'mochi', acc: 'none', started: '', look: 'auto', music: true, fx: true, vol: .5, rate: .9, read: false, done: {}, stars: {}, cards: {}, notes: {}, draft: '', mins: {}, pos: {}, bouts: {}, gym: {}, gdays: {}, gtrack: 'life', nick: '', small: {}, pick: null, map: '3d', today: null });
 let S = FRESH();
 try { S = Object.assign(S, JSON.parse(localStorage.getItem('cotton-kingdom') || '{}')); } catch {}
 function merge(a, b) { // a: here, b: the other copy. Nothing learned is ever lost
   if (!b || (b.epoch || 0) < (a.epoch || 0)) return a; if ((b.epoch || 0) > (a.epoch || 0)) return Object.assign(FRESH(), b);
   const m = Object.assign(FRESH(), b.at > a.at ? { ...a, ...b } : { ...b, ...a });
-  m.done = { ...b.done, ...a.done }; m.pos = { ...b.pos, ...a.pos }; m.bouts = { ...b.bouts, ...a.bouts }; m.gdays = { ...b.gdays, ...a.gdays };
+  m.done = { ...b.done, ...a.done }; m.pos = { ...b.pos, ...a.pos }; m.bouts = { ...b.bouts, ...a.bouts }; m.gdays = { ...b.gdays, ...a.gdays }; m.small = { ...b.small, ...a.small };
   for (const k of ['stars', 'mins']) { m[k] = { ...b[k] }; for (const i in a[k]) m[k][i] = Math.max(a[k][i], m[k][i] || 0); }
   for (const k of ['cards', 'notes', 'gym']) { m[k] = { ...b[k] }; for (const i in a[k]) if (!m[k][i] || a[k][i].at >= m[k][i].at) m[k][i] = a[k][i]; }
   return m;
 }
 // Progress as a code to copy: moves between the copy inside Claude and the copy on a web address
-const packed = () => { let b = ''; for (const c of new TextEncoder().encode(JSON.stringify(Object.fromEntries(['done', 'stars', 'cards', 'notes', 'mins', 'bouts', 'gym', 'gdays'].map(k => [k, S[k]]))))) b += String.fromCharCode(c); return btoa(b).replace(/(.{76})/g, '$1\n'); };
+const packed = () => { let b = ''; for (const c of new TextEncoder().encode(JSON.stringify(Object.fromEntries(['done', 'stars', 'cards', 'notes', 'mins', 'bouts', 'gym', 'gdays', 'small'].map(k => [k, S[k]]))))) b += String.fromCharCode(c); return btoa(b).replace(/(.{76})/g, '$1\n'); };
 function unpack(code) { // checks every value, because a code can come from anywhere
   const d = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code.replace(/\s/g, '')), c => c.charCodeAt(0)))), n = Number.isFinite, lesson = k => Object.hasOwn(L, k), got = {};
   const take = (k, okKey, clean) => { got[k] = {}; for (const [i, v] of Object.entries(d[k] || {})) { const c = okKey(i) ? clean(v) : null; if (c !== null) got[k][i] = c; } };
@@ -67,6 +71,7 @@ function unpack(code) { // checks every value, because a code can come from anyw
   take('bouts', k => /^\d{1,15}$/.test(k), v => { if (!TOPICS.some(x => x.id === v?.id) || !n(v.at)) return null; const o = { id: v.id, side: v.side === 'con' ? 'con' : 'pro', at: v.at }, q = v.scores, ks = ['clarity', 'evidence', 'answering', 'respect']; if (q && ks.every(k => n(q[k]))) o.scores = Object.fromEntries(ks.map(k => [k, Math.max(1, Math.min(5, Math.round(q[k])))])); return o; });
   take('gym', k => Object.hasOwn(GYM, k), v => n(v?.at) && [v.g, v.a].every(i => [0, 1, 2].includes(i)) && Number.isInteger(v.s) && v.s >= 0 && v.s <= 10 ? { at: v.at, g: v.g, a: v.a, s: v.s } : null);
   take('gdays', k => /^\d{4}-\d\d-\d\d$/.test(k), () => 1);
+  take('small', k => SMALL.some(x => x.id === k), v => n(v) ? v : null);
   S = merge(S, { ...got, epoch: S.epoch || 0, at: 0 }); S.today = null; plan(); save();
 }
 let cloud = null, saveT, saving = false, again = false;
@@ -127,7 +132,7 @@ async function wipe(color, art, swap) {
 let route = '';
 function go() {
   const to = location.hash.slice(1) || 'kingdom'; if (to === route) return; const first = !route; route = to;
-  const [a, b] = to.split('-'), land = a === 'land' ? b : a === 'duel' ? 'debate' : ['gym', 'case', 'set', 'tool', 'vs', 'huddle'].includes(a) ? 'thinking' : L[b]?.land;
+  const [a, b] = to.split('-'), land = a === 'land' ? b : a === 'duel' ? 'debate' : ['gym', 'case', 'set', 'tool', 'vs', 'huddle'].includes(a) ? 'thinking' : a === 'small' ? 'daily' : a === 'skills' ? 'brain' : L[b]?.land;
   Voice.stop(); $('#pop').hidden = true; owlOpen(false); if (a !== 'lesson') cur = null; G = null;
   if (first) return render();
   wipe(land ? LANDS[land]?.c || '#fbc3d0' : '#fbc3d0', land ? landmark(land) : pet(S.pal, 'happy', S.acc), () => { render(); scrollTo(0, 0); });
@@ -151,7 +156,7 @@ function frame(tab) {
 function render() {
   const hash = location.hash.slice(1) || 'kingdom', [a, b] = hash.split('-');
   document.body.classList.toggle('focus', ['lesson', 'review'].includes(a)); clearInterval(gameT); clearInterval(clock);
-  const v = { kingdom, land: () => land(b), lesson: () => lesson(b), review, duel: () => duel(b), path: journey, games, play: () => play(b), words, gym, case: () => gymCase(b), set: () => gymSet(b), tool: () => gymTool(b), vs: () => gymVs(hash.slice(3)), huddle }[a] || kingdom;
+  const v = { kingdom, land: () => land(b), lesson: () => lesson(b), review, duel: () => duel(b), path: journey, games, play: () => play(b), words, gym, case: () => gymCase(b), set: () => gymSet(b), tool: () => gymTool(b), vs: () => gymVs(hash.slice(3)), huddle, skills, small: () => smallPage(b) }[a] || kingdom;
   if (['gym', 'case', 'set', 'tool', 'vs', 'huddle'].includes(a)) { frame('gym'); return v(); }
   frame(a === 'land' || !(a in { path: 1, games: 1, words: 1, play: 1 }) ? 'kingdom' : a === 'play' ? 'games' : a); v();
 }
@@ -159,15 +164,16 @@ const view = html => { $('#view').innerHTML = html; $$('.needs-ai').forEach(e =>
 
 // ---------- kingdom ----------
 function kingdom() {
+  const deep = S.map !== '2d' && Park.usable();
   const T = plan(), n = nextUp(), here = n ? L[n].land : 'thinking', phone = innerWidth <= 640, pos = k => { const [x, y] = LANDS[k][phone ? 'm' : 'd']; return `left:${x}%;top:${y}%`; };
   const by = k => `${pos(k)};margin-left:${(LANDS[k][phone ? 'm' : 'd'][0] > 50 ? -1 : 1) * (phone ? 18 : 8)}%;margin-top:${phone ? -58 : -44}px`;
   const all = count() >= 60, doneToday = !n;
-  view(`<section class="map">${ground()}
-    <div class="hud"><h1>${all ? tx('You wear the crown', 'Bạn đã đội vương miện') : tx(`Day ${dayNo()} of ${S.plan}`, `Ngày ${dayNo()} trên ${S.plan}`)}</h1>
+  const hud = `<h1>${all ? tx('You wear the crown', 'Bạn đã đội vương miện') : tx(`Day ${dayNo()} of ${S.plan}`, `Ngày ${dayNo()} trên ${S.plan}`)}</h1>
     <p class="sub">${all ? tx('All 60 lessons are home. Keep the memories warm with reviews and games.', 'Đủ 60 bài đã về nhà. Giữ ký ức ấm bằng ôn tập và trò chơi.') : doneToday ? tx('Today is complete. Rest, play, or open tomorrow early.', 'Hôm nay đã xong. Nghỉ ngơi, chơi, hoặc mở sớm ngày mai.') : tx(`Next: ${L[n].en}`, `Tiếp theo: ${L[n].vi}`)}</p>
-    ${all ? `<a class="btn" style="text-decoration:none" href="#games">${t('Play', 'Chơi')}</a>` : `<button class="btn" id="go">${ic('play')}${doneToday ? t('Open the next day', 'Mở ngày tiếp theo') : S.pos[n] ? t('Continue', 'Học tiếp') : t('Start today', 'Bắt đầu hôm nay')}</button>`}</div>
-    ${Object.entries(LANDS).map(([k, l]) => `<button class="place ${k === here ? 'now' : ''}" style="${pos(k)}" data-land="${k}" data-depth="${LANDS[k][phone ? 'm' : 'd'][1] > 80 ? 3 : LANDS[k][phone ? 'm' : 'd'][1] > 45 ? 2 : 1}">${landmark(k)}<span>${tx(l.en, l.vi)}<small>${BY[k].filter(x => S.done[x.id]).length}/${BY[k].length}</small></span></button>`).join('')}
-    <div class="walk" style="${by(here)}">${pet(S.pal, doneToday ? 'happy' : 'calm', S.acc)}</div><div class="fore" aria-hidden="true"><i></i><i></i><i></i><i></i></div></section>
+    ${all ? `<a class="btn" style="text-decoration:none" href="#games">${t('Play', 'Chơi')}</a>` : `<button class="btn" id="go">${ic('play')}${doneToday ? t('Open the next day', 'Mở ngày tiếp theo') : S.pos[n] ? t('Continue', 'Học tiếp') : t('Start today', 'Bắt đầu hôm nay')}</button>`}`;
+  view(`${deep ? Park.html(hud) : `<section class="map">${ground()}<div class="hud">${hud}</div>
+    ${Object.entries(LANDS).filter(x => x[1].d).map(([k, l]) => `<button class="place ${k === here ? 'now' : ''}" style="${pos(k)}" data-land="${k}" data-depth="${LANDS[k][phone ? 'm' : 'd'][1] > 80 ? 3 : LANDS[k][phone ? 'm' : 'd'][1] > 45 ? 2 : 1}">${landmark(k)}<span>${tx(l.en, l.vi)}<small>${BY[k].filter(x => S.done[x.id]).length}/${BY[k].length}</small></span></button>`).join('')}
+    <div class="walk" style="${by(here)}">${pet(S.pal, doneToday ? 'happy' : 'calm', S.acc)}</div><div class="fore" aria-hidden="true"><i></i><i></i><i></i><i></i></div>${Park.usable() ? `<button class="btn lite to3d" id="deep">${ic('cube')}${tx('3D park', 'Vườn 3D')}</button>` : ''}</section>`}
   <section class="today"><div class="wrap"><h2>${tx("Today's adventure", 'Cuộc phiêu lưu hôm nay')}</h2>
     <div class="tasks">
       <button class="task ${T.review ? 'ok' : ''}" data-go="review">${pet('owl')}<span>${t('Wake up old words', 'Đánh thức từ cũ')}</span><span class="min">${due().length ? tx(`${due().length} cards, 5 min`, `${due().length} thẻ, 5 phút`) : tx('No cards due', 'Chưa có thẻ cần ôn')}</span></button>
@@ -176,10 +182,11 @@ function kingdom() {
       ${T.ids.length < 2 ? `<button class="task" id="think">${landmark('thinking')}<span>${window.OFFLINE ? t('Write what you think', 'Viết suy nghĩ của bạn') : t('Think deeper with Owl', 'Nghĩ sâu hơn cùng Cú')}</span><span class="min">${tx('5 to 10 min', '5 đến 10 phút')}</span></button>` : ''}
     </div>
     <button class="think5 ${S.gdays[today()] ? 'ok' : ''}" data-go="gym">${pet(S.pal, 'talk', S.acc)}<span><b>${tx('5 minutes of thinking practice', '5 phút luyện nghĩ')}</b><small>${S.gdays[today()] ? tx('Done today. The gym is open if you want more.', 'Hôm nay đã luyện. Phòng luyện vẫn mở nếu bạn muốn thêm.') : tx(`Today: ${GYM[gymNext() || 'h1'].en}`, `Hôm nay: ${GYM[gymNext() || 'h1'].vi}`)}</small></span>${ic('next')}</button>
+    <div class="small" id="small1">${smallCard(smallToday())}</div>
     <div style="margin-top:26px"><p style="margin-bottom:8px"><b>${tx(`${count()} of 60 stickers collected`, `Đã sưu tầm ${count()} trên 60 nhãn dán`)}</b></p><div class="bar"><i style="width:${count() / .6}%"></i></div></div>
-    <h2 style="margin-top:44px">${tx('Go further', 'Đi xa hơn')}</h2><div class="more">${['debate', 'parties'].map(k => `<button style="background:${LANDS[k].c}" data-go="land-${k}">${landmark(k)}<span><b>${tx(LANDS[k].en, LANDS[k].vi)}</b><small>${k === 'debate' ? tx('12 motions, a practice opponent and a coach', '12 chủ đề, đối thủ để tập và huấn luyện viên') : tx('Compare four parties on ten issues', 'So sánh bốn đảng qua mười vấn đề')}</small></span></button>`).join('')}</div></div></section>`);
-  parallax();
-  $$('[data-land]').forEach(b => b.onclick = () => { Sound.fx('pop'); const w = $('.walk'); w.style.cssText = `${by(b.dataset.land)}`; location.hash = 'land-' + b.dataset.land; });
+    <h2 style="margin-top:44px">${tx('Go further', 'Đi xa hơn')}</h2><div class="more">${['daily', 'brain', 'money', 'debate', 'parties'].map(k => `<button style="background:${LANDS[k].c}" data-go="land-${k}">${landmark(k)}<span><b>${tx(LANDS[k].en, LANDS[k].vi)}</b><small>${tx(...LANDS[k].note)}</small></span></button>`).join('')}</div></div></section>`);
+  if (deep) Park.mount(); else parallax(); if ($('#deep')) $('#deep').onclick = () => { S.map = '3d'; save(); render(); }; wireSmall($('#small1'));
+  if (!deep) $$('[data-land]').forEach(b => b.onclick = () => { Sound.fx('pop'); const w = $('.walk'); w.style.cssText = `${by(b.dataset.land)}`; location.hash = 'land-' + b.dataset.land; });
   $$('[data-go]').forEach(b => b.onclick = () => { Sound.fx('pop'); location.hash = b.dataset.go; });
   if ($('#go')) $('#go').onclick = () => { cry(); if (doneToday) { plan(true); save(); } location.hash = 'lesson-' + nextUp(); };
   if ($('#think')) $('#think').onclick = () => { if (window.OFFLINE) return location.hash = 'path'; const d = T.ids.find(i => S.done[i]) || Object.keys(S.done).at(-1); if (!ask || !d) return toast(d ? tx('Owl needs a signed-in Claude account', 'Cú cần bạn đăng nhập Claude') : tx('Finish one lesson first, then Owl has questions for you', 'Học xong một bài đã, rồi Cú sẽ hỏi bạn')); owlOpen(true, L[d]); };
@@ -191,9 +198,9 @@ function parallax() { const m = $('.map'); if (!m || calm || !matchMedia('(point
 function land(k) {
   if (!LANDS[k]) return kingdom(); const l = LANDS[k];
   view(`<section class="land" style="--lc:${l.c};--li:#4a2f45;min-height:100%"><div class="wrap"><div class="landtop"><div><button class="btn lite" id="bk">${ic('back')}${tx('Map', 'Bản đồ')}</button><h1 style="margin:18px 0 8px">${tx(l.en, l.vi)}</h1><p style="font-size:18px">${two(...l.say)}</p></div>${landmark(k)}</div>
-  <div class="steps">${BY[k].map(x => { const i = idx(x.id); return `<button class="les" data-go="${x.id}">${sticker(i, !!S.done[x.id])}<span>${t(esc(x.en), esc(x.vi))}</span>${S.done[x.id] ? `<b aria-label="${S.stars[x.id]}/3">${'★'.repeat(S.stars[x.id] || 0)}</b>` : ''}</button>`; }).join('')}</div>${k === 'parties' ? compareHtml() : k === 'debate' ? theatreHtml() : ''}</div></section>`);
+  <div class="steps">${BY[k].map(x => { const i = idx(x.id); return `<button class="les" data-go="${x.id}">${sticker(i, !!S.done[x.id])}<span>${t(esc(x.en), esc(x.vi))}</span>${S.done[x.id] ? `<b aria-label="${S.stars[x.id]}/3">${'★'.repeat(S.stars[x.id] || 0)}</b>` : ''}</button>`; }).join('')}</div>${k === 'parties' ? compareHtml() : k === 'debate' ? theatreHtml() : k === 'daily' ? smallDeck() : ''}</div></section>`);
   if (k === 'parties') wireCompare(); if (k === 'debate') wireTheatre();
-  $('#bk').onclick = () => location.hash = 'kingdom'; $$('[data-go]').forEach(b => b.onclick = () => location.hash = 'lesson-' + b.dataset.go);
+  $('#bk').onclick = () => location.hash = 'kingdom'; $$('.les[data-go]').forEach(b => b.onclick = () => location.hash = 'lesson-' + b.dataset.go);
 }
 
 // ---------- lesson ----------
@@ -220,7 +227,7 @@ function step(d = 0) {
   let inner = '', ok = true;
   if (p.k === 's') inner = `<div class="bub ${left ? 'l' : 'r'}">${p.i ? '' : `<h1 style="font-size:clamp(24px,4vw,36px);margin-bottom:14px">${two(esc(x.en), esc(x.vi))}</h1>`}${pairs(p.s).map(([s, g]) => talk(s, g, x.v)).join('')}</div>`;
   if (p.k === 'toy') inner = `<div class="bub toy">${TOYS[x.toy].html()}</div>`;
-  if (p.k === 'v') inner = `<div class="bub"><h2>${tx('Four treasures to take home', 'Bốn báu vật mang về')}</h2><p class="sub">${tx('Say each word out loud, guess the meaning, then turn the card.', 'Đọc to từng từ, đoán nghĩa, rồi lật thẻ.')}</p><div class="cards">${x.v.map(c => `<button class="flip" data-c="${c.id}">${face(c)}</button>`).join('')}</div></div>`;
+  if (p.k === 'v') inner = `<div class="bub"><h2>${x.v.length < 4 ? tx('Three treasures to take home', 'Ba báu vật mang về') : tx('Four treasures to take home', 'Bốn báu vật mang về')}</h2><p class="sub">${tx('Say each word out loud, guess the meaning, then turn the card.', 'Đọc to từng từ, đoán nghĩa, rồi lật thẻ.')}</p><div class="cards">${x.v.map(c => `<button class="flip" data-c="${c.id}">${face(c)}</button>`).join('')}</div></div>`;
   if (p.k === 'q') { ok = !!cur.solved[p.i]; inner = `<div class="bub"><h2>${two(esc(p.q.en), esc(p.q.vi))}</h2><div class="opts">${cur.order[p.i].map(i => `<button class="opt ${ok && !i ? 'yes' : ''}" data-a="${i}">${two(...p.q.a[i].map(esc))}</button>`).join('')}</div><p class="msg good" id="msg" role="status">${ok ? tx('Yes!', 'Đúng rồi!') : ''}</p></div>`; }
   if (p.k === 'r') inner = `<div class="bub"><h2>${two(esc(x.r[0]), esc(x.r[1]))}</h2><p class="sub" style="margin:8px 0 12px">${tx('Any language, no wrong answers. Only you can read this.', 'Viết bằng tiếng nào cũng được, không có câu sai. Chỉ mình bạn đọc được.')}</p><textarea id="note" rows="4" aria-label="${tx('My thoughts', 'Suy nghĩ của tôi')}"></textarea></div>`;
   if (p.k === 'end') inner = finish(x);
@@ -244,14 +251,42 @@ function step(d = 0) {
 }
 const face = (c, open) => open ? `<span>${two(esc(c.den), esc(c.dvi))}</span>` : S.lang === 'both' ? `<b>${esc(c.en)}</b><small>${esc(c.vi)}</small>` : `<b>${esc(S.lang === 'en' ? c.en : c.vi)}</b>`;
 function finish(x) {
-  const first = !S.done[x.id], st = 3 - Object.keys(cur.miss).length, before = count();
+  const first = !S.done[x.id], st = 3 - Object.keys(cur.miss).length, was = Park.total(), had = skillLevel(x.land);
   if (first) { plan(); S.done[x.id] = Date.now(); x.v.forEach(c => { if (!S.cards[c.id]) { const d = new Date(); d.setHours(24, 0, 0, 0); S.cards[c.id] = { b: 0, d: d.getTime(), at: Date.now() }; } }); }
   S.stars[x.id] = Math.max(S.stars[x.id] || 0, st, 0); delete S.pos[x.id]; save(); setTimeout(() => { Sound.fx('win'); party(); }, 250);
-  const gift = first && !LANDS[x.land].extra && ACCS.find(a => a[1] === count() && a[1] > 0), n = nextUp();
+  const gift = first && !LANDS[x.land].extra && ACCS.find(a => a[1] === count() && a[1] > 0), n = nextUp(), power = first && Park.POWERS.find(p => p[0] > was && p[0] <= Park.total()), lv = skillLevel(x.land); if (first) Park.grow(x.id);
   return `<div class="bub" style="text-align:center"><div class="prize">${sticker(idx(x.id))}</div><h1>${first ? tx('A new sticker!', 'Nhãn dán mới!') : tx('Well remembered', 'Nhớ giỏi lắm')}</h1><p style="font-size:26px;color:var(--hot)" aria-label="${st}/3">${'★'.repeat(Math.max(0, st))}${'☆'.repeat(Math.min(3, 3 - st))}</p>
-  ${gift ? `<p class="msg good">${tx(`${gift[2]} unlocked for your friend. Find it in My journey.`, `Mở khóa ${gift[3].toLowerCase()} cho bạn nhỏ. Xem trong Hành trình.`)}</p>` : ''}<p class="sub">${n ? tx('One more lesson waits for you today.', 'Hôm nay còn một bài đang chờ bạn.') : tx("Today's lessons are done. A game helps the words settle.", 'Bài hôm nay đã xong. Chơi một trò để từ mới ngấm nhé.')}</p>
-  <div class="row" style="justify-content:center;margin-top:16px"><button class="btn" data-to="${n ? 'lesson-' + n : 'games'}">${n ? tx('Next lesson', 'Bài tiếp') : tx('Play a game', 'Chơi trò chơi')}</button><button class="btn lite" data-to="kingdom">${tx('Kingdom', 'Vương quốc')}</button></div></div>`;
+  ${gift ? `<p class="msg good">${tx(`${gift[2]} unlocked for your friend. Find it in My journey.`, `Mở khóa ${gift[3].toLowerCase()} cho bạn nhỏ. Xem trong Hành trình.`)}</p>` : ''}${power ? `<p class="unlock">${ic(power[1])}<span><b>${tx(`New skill: ${power[2]}`, `Kỹ năng mới: ${power[3]}`)}</b><small>${tx(power[4], power[5])}</small></span></p>` : ''}${first && lv > had ? `<p class="unlock">${ic('star')}<span><b>${tx(...SKILLS[x.land])}</b><small>${tx(...RANKS[lv])}</small></span></p>` : ''}<p class="sub">${n ? tx('One more lesson waits for you today.', 'Hôm nay còn một bài đang chờ bạn.') : tx("Today's lessons are done. A game helps the words settle.", 'Bài hôm nay đã xong. Chơi một trò để từ mới ngấm nhé.')}</p>
+  <div class="row" style="justify-content:center;margin-top:16px"><button class="btn" data-to="${n ? 'lesson-' + n : 'games'}">${n ? tx('Next lesson', 'Bài tiếp') : tx('Play a game', 'Chơi trò chơi')}</button><button class="btn lite" data-to="kingdom">${first ? tx('See your island glow', 'Xem đảo sáng lên') : tx('Kingdom', 'Vương quốc')}</button></div>${sourcesHtml(x)}</div>`;
 }
+const sourcesHtml = x => !x.u.length && !x.b.length ? '' : `<details class="src"><summary>${tx('Sources and further reading', 'Nguồn và sách đọc thêm')}</summary>${x.u.length ? `<ul>${x.u.map(([a, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}</a></li>`).join('')}</ul>` : ''}${x.b.length ? `<p>${tx('Books to go deeper. This lesson does not summarize them.', 'Sách để đi sâu hơn. Bài này không tóm tắt sách.')}</p><ul>${x.b.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}</details>`;
+
+// ---------- skills: one for each land, plus the magic of the park ----------
+const RANKS = [['Not yet', 'Chưa bắt đầu'], ['Level 1: getting to know it', 'Bậc 1: làm quen'], ['Level 2: putting it to use', 'Bậc 2: vận dụng'], ['Level 3: solid', 'Bậc 3: vững vàng']];
+const SKILLS = { politics: ['Reading political news', 'Đọc tin chính trị'], law: ['Knowing your rights', 'Biết quyền của mình'], economics: ['Making sense of prices', 'Hiểu giá cả'], body: ['Listening to your body', 'Lắng nghe cơ thể'], mind: ['Understanding feelings', 'Hiểu cảm xúc'], health: ['Everyday care and first aid', 'Chăm sóc và sơ cứu'], history: ['Seeing the bigger story', 'Nhìn câu chuyện lớn'], thinking: ['Clear thinking', 'Nghĩ sáng rõ'], parties: ['Comparing parties fairly', 'So sánh các đảng công bằng'], debate: ['Calm debate', 'Tranh luận bình tĩnh'], brain: ['Reading brain news with care', 'Đọc tin về não cho kỹ'], money: ['Thinking like an economist', 'Nghĩ như nhà kinh tế'], daily: ['Living with light and sleep', 'Sống cùng ánh sáng và giấc ngủ'] };
+const kept = k => BY[k].flatMap(l => l.v).filter(c => S.cards[c.id]?.b >= 2).length, keepGoal = k => Math.ceil(BY[k].flatMap(l => l.v).length * .6);
+function skillLevel(k) { const all = BY[k].length, n = BY[k].filter(l => S.done[l.id]).length; return !n ? 0 : n < Math.ceil(all / 2) ? 1 : n < all || kept(k) < keepGoal(k) ? 2 : 3; }
+function skills() {
+  const T = Park.total(), up = Park.POWERS.find(p => p[0] > T), next = k => { const v = skillLevel(k), all = BY[k].length, n = BY[k].filter(l => S.done[l.id]).length; return v === 0 ? tx('1 lesson opens it', '1 bài là mở') : v === 1 ? tx(`${Math.ceil(all / 2) - n} more lessons to level 2`, `Còn ${Math.ceil(all / 2) - n} bài tới bậc 2`) : v === 3 ? tx('Fully grown', 'Đã lớn trọn vẹn') : n < all ? tx(`${all - n} lessons left, then remember the words`, `Còn ${all - n} bài, rồi nhớ lại từ`) : tx(`Remember ${keepGoal(k) - kept(k)} more words in review`, `Nhớ thêm ${keepGoal(k) - kept(k)} từ khi ôn tập`); };
+  view(`<div class="wrap"><button class="btn lite" id="bk">${ic('back')}${tx('Kingdom', 'Vương quốc')}</button><h1 style="margin:18px 0 8px">${tx('My skills', 'Kỹ năng của tôi')}</h1><p>${up ? tx(`You have ${T} lights. ${up[2]} opens at ${up[0]}.`, `Bạn có ${T} đốm sáng. ${up[3]} mở khi đạt ${up[0]}.`) : tx(`You have ${T} lights. Every magic is open.`, `Bạn có ${T} đốm sáng. Mọi phép màu đã mở.`)} <small>${tx('Each lesson or thinking case is one light.', 'Mỗi bài học hay tình huống luyện nghĩ là một đốm sáng.')}</small></p>
+  <h2 style="margin-top:32px">${tx('Magic of the park', 'Phép màu của khu vườn')}</h2><div class="pows">${Park.POWERS.map(([n, i, en, vi, a, b]) => `<div class="${T >= n ? 'got' : ''}">${ic(i)}<b>${tx(en, vi)}</b><small>${tx(a, b)}</small><small class="need">${T >= n ? tx('Open', 'Đã mở') : `${T}/${n}`}</small><span class="bar"><i style="width:${Math.min(100, T / n * 100)}%"></i></span></div>`).join('')}</div>
+  <h2 style="margin-top:42px">${tx('What you can do', 'Điều bạn làm được')}</h2><p class="sub">${tx('Level 3 asks you to remember, not only to finish.', 'Bậc 3 cần bạn nhớ được, không chỉ học xong.')}</p><div class="steps">${Object.keys(SKILLS).map(k => { const v = skillLevel(k); return `<button class="les" data-land="${k}">${landmark(k)}<span>${tx(...SKILLS[k])}<small style="display:block">${tx(...RANKS[v])}</small><small style="display:block">${next(k)}</small></span><b class="lv" role="img" aria-label="${v}/3">${[1, 2, 3].map(i => `<i class="${i <= v ? 'on' : ''}"></i>`).join('')}</b></button>`; }).join('')}</div></div>`);
+  $('#bk').onclick = () => location.hash = 'kingdom'; $$('.les[data-land]').forEach(b => b.onclick = () => location.hash = 'land-' + b.dataset.land);
+}
+
+// ---------- one small thing a day ----------
+const SMALL = window.SMALL.trim().split('\n').map(x => x.split('|')).map(([id, topic, sure, en, vi, aen, avi, ten, tvi, src, url]) => ({ id, topic, sure: +sure, q: [en, vi], a: [aen, avi], t: [ten, tvi], src, url }));
+const SURE = { 3: ['Well supported', 'Khá chắc'], 2: ['It depends, or evidence is mixed', 'Còn tùy, hoặc bằng chứng lẫn lộn'], 1: ['Still open', 'Còn bỏ ngỏ'] };
+function smallPick() { // something unseen, from another topic than last time; after the last one, the oldest comes back
+  const seen = i => S.small[i] || 0, last = SMALL.find(x => x.id === S.pick?.id), left = SMALL.filter(x => !seen(x.id) && x !== last), other = left.filter(x => x.topic !== last?.topic);
+  const x = !last && !Object.keys(S.small).length ? SMALL[0] : shuffle(other.length ? other : left)[0] || SMALL.filter(x => x !== last).sort((a, b) => seen(a.id) - seen(b.id))[0]; S.pick = { d: today(), id: x.id }; save(); return x;
+}
+const smallToday = () => S.pick?.d === today() && SMALL.find(x => x.id === S.pick.id) || smallPick();
+const smallCard = (x, open = false) => { const [en, vi, c] = SMALL_TOPICS[x.topic]; return `<article class="tiny" style="--tc:${c}" data-id="${x.id}"><p class="tag"><b>${tx('One small thing today', 'Hôm nay có một điều nhỏ')}</b><span>${tx(en, vi)}</span></p><h3>${two(esc(x.q[0]), esc(x.q[1]))}</h3>${open ? `<p>${two(esc(x.a[0]), esc(x.a[1]))}</p><p class="try">${ic('seed')}<span>${two(esc(x.t[0]), esc(x.t[1]))}</span></p><p class="from"><span>${tx(...SURE[x.sure])}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)}</a></p><div class="row"><button class="btn lite" data-act="more">${ic('dice')}${tx('Another one', 'Bốc điều khác')}</button><button class="btn lite" data-act="hear">${ic('sound')}${tx('Listen', 'Nghe')}</button><button class="btn lite" data-act="all">${tx('All small things', 'Mọi điều nhỏ')}</button></div>` : `<button class="btn" data-act="open">${tx('Guess, then look', 'Đoán thử rồi xem')}</button>`}</article>`; };
+function wireSmall(e) { if (!e) return; e.onclick = ev => { const b = ev.target.closest('[data-act]'); if (!b) return; const x = SMALL.find(s => s.id === $('.tiny', e).dataset.id), act = b.dataset.act;
+  if (act === 'open') { S.small[x.id] = Date.now(); save(); Sound.fx('yes'); e.innerHTML = smallCard(x, true); } if (act === 'more') { Voice.stop(); e.innerHTML = smallCard(smallPick()); Sound.fx('page'); } if (act === 'all') location.hash = 'land-daily'; if (act === 'hear') document.body.classList.contains('talking') ? Voice.stop() : Voice.say(pairs([x.q[0] + ' ' + x.a[0], x.q[1] + ' ' + x.a[1]])); }; }
+const smallDeck = () => { const n = SMALL.filter(x => S.small[x.id]).length; return `<h2 style="margin-top:46px">${tx('Small things, all kinds', 'Những điều nhỏ, đủ chuyện')}</h2><p class="sub">${tx(`${n} of ${SMALL.length} opened. A new one waits on the home page every day.`, `Đã mở ${n} trên ${SMALL.length}. Mỗi ngày có một điều mới chờ ở trang chính.`)}</p><div class="tinies">${SMALL.map(x => `<button style="--tc:${SMALL_TOPICS[x.topic][2]}" onclick="location.hash='small-${x.id}'"><small>${tx(SMALL_TOPICS[x.topic][0], SMALL_TOPICS[x.topic][1])}</small><b>${esc(tx(...x.q))}</b>${S.small[x.id] ? ic('check') : ''}</button>`).join('')}</div>`; };
+function smallPage(id) { const x = SMALL.find(s => s.id === id) || smallToday(); S.small[x.id] = Date.now(); save(); view(`<div class="wrap" style="max-width:820px"><button class="btn lite" id="bk">${ic('back')}${tx('All small things', 'Mọi điều nhỏ')}</button><div class="small" id="small1" style="margin-top:20px">${smallCard(x, true)}</div></div>`); wireSmall($('#small1')); $('#bk').onclick = () => location.hash = 'land-daily'; }
 function wireEnd() { $$('[data-to]').forEach(b => b.onclick = () => { cur = null; location.hash = b.dataset.to; }); }
 function party() { if (calm) return; const c = ['#f7a8bb', '#ffe08a', '#a9cfa4', '#b7a6e6', '#8fc3dd']; for (let i = 0; i < 36; i++) { const e = document.createElement('i'); e.className = 'conf'; e.style.cssText = `left:${Math.random() * 100}vw;background:${c[i % 5]};animation-delay:${Math.random() * .8}s;animation-duration:${2.4 + Math.random() * 2}s`; document.body.append(e); setTimeout(() => e.remove(), 5500); } }
 addEventListener('keydown', e => { if (!$('.stage') || /TEXTAREA|INPUT|SELECT/.test(e.target.tagName) || $('#dlg').open) return; if (e.key === 'ArrowRight' && $('#next') && !$('#next').disabled) $('#next').click(); if (e.key === 'ArrowLeft') $('#prev')?.click(); });
@@ -339,9 +374,9 @@ function thoughts() {
 function journey() {
   const mins = Math.round(Object.values(S.mins).reduce((a, b) => a + b, 0)), days = Object.keys(S.mins).length, up = nextUp(), n = per();
   view(`<div class="wrap"><h1>${tx('My journey', 'Hành trình của tôi')}</h1><div class="kpis"><div><b>${count()}</b>${tx('lessons of 60', 'trên 60 bài')}</div><div><b>${days}</b>${tx('days visited', 'ngày ghé thăm')}</div><div><b>${mins}</b>${tx('minutes learning', 'phút đã học')}</div></div>
-  <p>${tx('Missed a day? The kingdom waits. Your day number moves only when you do.', 'Lỡ một ngày? Vương quốc vẫn chờ. Số ngày chỉ tăng khi bạn học.')}</p><button class="btn lite" id="towrite" style="margin-top:14px">${tx('Write a thought', 'Viết suy nghĩ')}</button>
+  <p>${tx('Missed a day? The kingdom waits. Your day number moves only when you do.', 'Lỡ một ngày? Vương quốc vẫn chờ. Số ngày chỉ tăng khi bạn học.')}</p><button class="btn lite" id="towrite" style="margin-top:14px">${tx('Write a thought', 'Viết suy nghĩ')}</button> <button class="btn lite" onclick="location.hash='skills'" style="margin-top:14px">${ic('star')}${tx('My skills', 'Kỹ năng của tôi')}</button>
   <h2 style="margin-top:34px">${tx('Sticker album', 'Tập nhãn dán')}</h2><div class="album">${ORDER.map((id, i) => `<button class="st ${id === up ? 'now' : ''}" data-l="${id}">${sticker(i, !!S.done[id])}${i % n === 0 || n === 1 ? `<b>${tx('Day', 'Ngày')} ${Math.floor(i / n) + 1}</b><br>` : ''}${esc(tx(L[id].en, L[id].vi))}</button>`).join('')}</div>
-  <h2 style="margin-top:38px">${tx('Bonus stickers', 'Nhãn dán thưởng')}</h2><p class="sub">${tx('Party Avenue and the Debate Theatre sit outside the daily count. Visit whenever you like.', 'Đại lộ Đảng phái và Nhà hát Tranh luận nằm ngoài số bài mỗi ngày. Ghé lúc nào cũng được.')}</p><div class="album">${EXTRA.map(id => `<button class="st" data-l="${id}">${sticker(idx(id), !!S.done[id])}${esc(tx(L[id].en, L[id].vi))}</button>`).join('')}</div>
+  <h2 style="margin-top:38px">${tx('Bonus stickers', 'Nhãn dán thưởng')}</h2><p class="sub">${tx('These lands sit outside the daily count. Visit whenever you like.', 'Những vùng đất này nằm ngoài số bài mỗi ngày. Ghé lúc nào cũng được.')}</p><div class="album">${EXTRA.map(id => `<button class="st" data-l="${id}">${sticker(idx(id), !!S.done[id])}${esc(tx(L[id].en, L[id].vi))}</button>`).join('')}</div>
   <h2 style="margin-top:38px">${tx('Dress your friend', 'Trang điểm cho bạn nhỏ')}</h2><div class="ward">${ACCS.map(([k, need, en, vi]) => `<button data-acc="${k}" aria-pressed="${S.acc === k}" ${count() < need ? 'disabled' : ''}><svg viewBox="0 -20 200 200" aria-hidden="true">${head(S.pal, 'happy', k)}</svg><br>${count() < need ? tx(`After ${need} lessons`, `Sau ${need} bài`) : tx(en, vi)}</button>`).join('')}</div>
   <section class="panel" id="think" style="margin-top:42px"><h2>${tx('My thoughts', 'Suy nghĩ của tôi')}</h2><p class="sub">${tx('Write here any time. What you write at the end of each lesson is kept here too.', 'Viết ở đây lúc nào cũng được. Những gì bạn viết cuối mỗi bài cũng được giữ ở đây.')}</p>
   <textarea id="thought" rows="4" aria-label="${tx('My thoughts', 'Suy nghĩ của tôi')}" placeholder="${tx('What is on your mind today?', 'Hôm nay bạn đang nghĩ gì?')}"></textarea><div class="row" style="margin-top:14px"><button class="btn" id="keep" disabled>${tx('Save thought', 'Lưu suy nghĩ')}</button></div><div class="dict" id="thoughts"></div></section></div>`);
