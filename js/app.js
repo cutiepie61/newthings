@@ -5,6 +5,7 @@ const t = (en, vi) => S.lang === 'en' ? en : S.lang === 'vi' ? vi : `<span class
 const tx = (en, vi) => S.lang === 'en' ? en : vi;                                                                            // one language only, for attributes and running text
 const two = (en, vi) => S.lang === 'en' ? en : S.lang === 'vi' ? vi : `<span class="tr">${en}</span><span class="tr">${vi}</span>`; // lesson text, English first
 const today = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const PALS = { mochi: 'Mochi', nori: 'Nori', may: 'Mây', bo: 'Bơ' }, cry = () => Sound.fx({ mochi: 'woof', nori: 'meow' }[S.pal] || 'pop');
 const shuffle = a => { a = [...a]; for (let i = a.length; i > 1;) { const j = Math.random() * i-- | 0;[a[i], a[j]] = [a[j], a[i]]; } return a; };
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 let toastT; function toast(html) { const e = $('#toast'); e.innerHTML = html; e.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => e.classList.remove('on'), 3600); }
@@ -43,27 +44,29 @@ const TIME = [[-10000, 'Farming begins', 'Nông nghiệp ra đời'], [-3200, 'W
 const ACCS = [['none', 0, 'Nothing', 'Không đeo'], ['flower', 1, 'Flower', 'Hoa'], ['scarf', 4, 'Scarf', 'Khăn quàng'], ['glasses', 9, 'Glasses', 'Kính'], ['beret', 16, 'Beret', 'Mũ nồi'], ['headphones', 26, 'Headphones', 'Tai nghe'], ['wizard', 40, 'Wizard hat', 'Mũ phù thủy'], ['crown', 60, 'Crown', 'Vương miện']];
 
 // ---------- saved state: this browser first, then the person's private cloud copy ----------
-const FRESH = () => ({ v: 1, epoch: 0, at: 0, lang: 'both', plan: 60, pal: 'mochi', acc: 'none', started: '', look: 'auto', music: true, fx: true, vol: .5, rate: .9, read: false, done: {}, stars: {}, cards: {}, notes: {}, draft: '', mins: {}, pos: {}, bouts: {}, today: null });
+const FRESH = () => ({ v: 1, epoch: 0, at: 0, lang: 'both', plan: 60, pal: 'mochi', acc: 'none', started: '', look: 'auto', music: true, fx: true, vol: .5, rate: .9, read: false, done: {}, stars: {}, cards: {}, notes: {}, draft: '', mins: {}, pos: {}, bouts: {}, gym: {}, gdays: {}, gtrack: 'life', nick: '', today: null });
 let S = FRESH();
 try { S = Object.assign(S, JSON.parse(localStorage.getItem('cotton-kingdom') || '{}')); } catch {}
 function merge(a, b) { // a: here, b: the other copy. Nothing learned is ever lost
   if (!b || (b.epoch || 0) < (a.epoch || 0)) return a; if ((b.epoch || 0) > (a.epoch || 0)) return Object.assign(FRESH(), b);
   const m = Object.assign(FRESH(), b.at > a.at ? { ...a, ...b } : { ...b, ...a });
-  m.done = { ...b.done, ...a.done }; m.pos = { ...b.pos, ...a.pos }; m.bouts = { ...b.bouts, ...a.bouts };
+  m.done = { ...b.done, ...a.done }; m.pos = { ...b.pos, ...a.pos }; m.bouts = { ...b.bouts, ...a.bouts }; m.gdays = { ...b.gdays, ...a.gdays };
   for (const k of ['stars', 'mins']) { m[k] = { ...b[k] }; for (const i in a[k]) m[k][i] = Math.max(a[k][i], m[k][i] || 0); }
-  for (const k of ['cards', 'notes']) { m[k] = { ...b[k] }; for (const i in a[k]) if (!m[k][i] || a[k][i].at >= m[k][i].at) m[k][i] = a[k][i]; }
+  for (const k of ['cards', 'notes', 'gym']) { m[k] = { ...b[k] }; for (const i in a[k]) if (!m[k][i] || a[k][i].at >= m[k][i].at) m[k][i] = a[k][i]; }
   return m;
 }
 // Progress as a code to copy: moves between the copy inside Claude and the copy on a web address
-const packed = () => { let b = ''; for (const c of new TextEncoder().encode(JSON.stringify(Object.fromEntries(['done', 'stars', 'cards', 'notes', 'mins', 'bouts'].map(k => [k, S[k]]))))) b += String.fromCharCode(c); return btoa(b).replace(/(.{76})/g, '$1\n'); };
+const packed = () => { let b = ''; for (const c of new TextEncoder().encode(JSON.stringify(Object.fromEntries(['done', 'stars', 'cards', 'notes', 'mins', 'bouts', 'gym', 'gdays'].map(k => [k, S[k]]))))) b += String.fromCharCode(c); return btoa(b).replace(/(.{76})/g, '$1\n'); };
 function unpack(code) { // checks every value, because a code can come from anywhere
   const d = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code.replace(/\s/g, '')), c => c.charCodeAt(0)))), n = Number.isFinite, lesson = k => Object.hasOwn(L, k), got = {};
   const take = (k, okKey, clean) => { got[k] = {}; for (const [i, v] of Object.entries(d[k] || {})) { const c = okKey(i) ? clean(v) : null; if (c !== null) got[k][i] = c; } };
   take('done', lesson, v => n(v) ? v : null); take('stars', lesson, v => n(v) ? Math.max(0, Math.min(3, Math.round(v))) : null);
   take('mins', k => /^\d{4}-\d\d-\d\d$/.test(k), v => n(v) ? Math.max(0, Math.min(1440, v)) : null);
   take('cards', k => Object.hasOwn(CARDS, k), v => n(v?.b) && n(v.d) && n(v.at) ? { b: Math.max(0, Math.min(6, Math.round(v.b))), d: v.d, at: v.at } : null);
-  take('notes', k => lesson(k) || /^free-\d{1,15}$/.test(k), v => typeof v?.t === 'string' && n(v.at) ? { t: v.t, at: v.at } : null);
+  take('notes', k => lesson(k) || /^free-\d{1,15}$/.test(k) || k.startsWith('gym-') && Object.hasOwn(GYM, k.slice(4)), v => typeof v?.t === 'string' && n(v.at) ? { t: v.t, at: v.at } : null);
   take('bouts', k => /^\d{1,15}$/.test(k), v => { if (!TOPICS.some(x => x.id === v?.id) || !n(v.at)) return null; const o = { id: v.id, side: v.side === 'con' ? 'con' : 'pro', at: v.at }, q = v.scores, ks = ['clarity', 'evidence', 'answering', 'respect']; if (q && ks.every(k => n(q[k]))) o.scores = Object.fromEntries(ks.map(k => [k, Math.max(1, Math.min(5, Math.round(q[k])))])); return o; });
+  take('gym', k => Object.hasOwn(GYM, k), v => n(v?.at) && [v.g, v.a].every(i => [0, 1, 2].includes(i)) && Number.isInteger(v.s) && v.s >= 0 && v.s <= 10 ? { at: v.at, g: v.g, a: v.a, s: v.s } : null);
+  take('gdays', k => /^\d{4}-\d\d-\d\d$/.test(k), () => 1);
   S = merge(S, { ...got, epoch: S.epoch || 0, at: 0 }); S.today = null; plan(); save();
 }
 let cloud = null, saveT, saving = false, again = false;
@@ -124,15 +127,15 @@ async function wipe(color, art, swap) {
 let route = '';
 function go() {
   const to = location.hash.slice(1) || 'kingdom'; if (to === route) return; const first = !route; route = to;
-  const [a, b] = to.split('-'), land = a === 'land' ? b : a === 'duel' ? 'debate' : L[b]?.land;
-  Voice.stop(); $('#pop').hidden = true; owlOpen(false); if (a !== 'lesson') cur = null;
+  const [a, b] = to.split('-'), land = a === 'land' ? b : a === 'duel' ? 'debate' : ['gym', 'case', 'set', 'tool', 'vs', 'huddle'].includes(a) ? 'thinking' : L[b]?.land;
+  Voice.stop(); $('#pop').hidden = true; owlOpen(false); if (a !== 'lesson') cur = null; G = null;
   if (first) return render();
   wipe(land ? LANDS[land]?.c || '#fbc3d0' : '#fbc3d0', land ? landmark(land) : pet(S.pal, 'happy', S.acc), () => { render(); scrollTo(0, 0); });
 }
 addEventListener('hashchange', go);
 
 // ---------- frame around every view ----------
-const TABS = [['kingdom', 'map', 'Kingdom', 'Vương quốc'], ['path', 'path', 'My journey', 'Hành trình'], ['games', 'game', 'Games', 'Trò chơi'], ['words', 'book', 'Words', 'Từ điển']];
+const TABS = [['kingdom', 'map', 'Kingdom', 'Vương quốc'], ['gym', 'bulb', 'Think', 'Luyện nghĩ'], ['path', 'path', 'My journey', 'Hành trình'], ['games', 'game', 'Games', 'Trò chơi'], ['words', 'book', 'Words', 'Từ điển']];
 function look() {
   const dark = S.look === 'night' || S.look === 'auto' && (document.documentElement.dataset.theme ? document.documentElement.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches);
   document.documentElement.classList.toggle('night', dark);
@@ -146,9 +149,10 @@ function frame(tab) {
   $('#nav').innerHTML = TABS.map(([h, i, en, vi]) => `<a href="#${h}" ${tab === h ? 'aria-current="page"' : ''}>${ic(i)}${tx(en, vi)}</a>`).join('');
 }
 function render() {
-  const [a, b] = (location.hash.slice(1) || 'kingdom').split('-');
+  const hash = location.hash.slice(1) || 'kingdom', [a, b] = hash.split('-');
   document.body.classList.toggle('focus', ['lesson', 'review'].includes(a)); clearInterval(gameT); clearInterval(clock);
-  const v = { kingdom, land: () => land(b), lesson: () => lesson(b), review, duel: () => duel(b), path: journey, games, play: () => play(b), words }[a] || kingdom;
+  const v = { kingdom, land: () => land(b), lesson: () => lesson(b), review, duel: () => duel(b), path: journey, games, play: () => play(b), words, gym, case: () => gymCase(b), set: () => gymSet(b), tool: () => gymTool(b), vs: () => gymVs(hash.slice(3)), huddle }[a] || kingdom;
+  if (['gym', 'case', 'set', 'tool', 'vs', 'huddle'].includes(a)) { frame('gym'); return v(); }
   frame(a === 'land' || !(a in { path: 1, games: 1, words: 1, play: 1 }) ? 'kingdom' : a === 'play' ? 'games' : a); v();
 }
 const view = html => { $('#view').innerHTML = html; $$('.needs-ai').forEach(e => e.hidden = !ask); };
@@ -171,12 +175,13 @@ function kingdom() {
       <button class="task ${T.game ? 'ok' : ''}" data-go="games">${pet(S.pal === 'mochi' ? 'nori' : 'mochi', 'happy')}<span>${t('Play one game', 'Chơi một trò')}</span><span class="min">${tx('5 min', '5 phút')}</span></button>
       ${T.ids.length < 2 ? `<button class="task" id="think">${landmark('thinking')}<span>${window.OFFLINE ? t('Write what you think', 'Viết suy nghĩ của bạn') : t('Think deeper with Owl', 'Nghĩ sâu hơn cùng Cú')}</span><span class="min">${tx('5 to 10 min', '5 đến 10 phút')}</span></button>` : ''}
     </div>
+    <button class="think5 ${S.gdays[today()] ? 'ok' : ''}" data-go="gym">${pet(S.pal, 'talk', S.acc)}<span><b>${tx('5 minutes of thinking practice', '5 phút luyện nghĩ')}</b><small>${S.gdays[today()] ? tx('Done today. The gym is open if you want more.', 'Hôm nay đã luyện. Phòng luyện vẫn mở nếu bạn muốn thêm.') : tx(`Today: ${GYM[gymNext() || 'h1'].en}`, `Hôm nay: ${GYM[gymNext() || 'h1'].vi}`)}</small></span>${ic('next')}</button>
     <div style="margin-top:26px"><p style="margin-bottom:8px"><b>${tx(`${count()} of 60 stickers collected`, `Đã sưu tầm ${count()} trên 60 nhãn dán`)}</b></p><div class="bar"><i style="width:${count() / .6}%"></i></div></div>
     <h2 style="margin-top:44px">${tx('Go further', 'Đi xa hơn')}</h2><div class="more">${['debate', 'parties'].map(k => `<button style="background:${LANDS[k].c}" data-go="land-${k}">${landmark(k)}<span><b>${tx(LANDS[k].en, LANDS[k].vi)}</b><small>${k === 'debate' ? tx('12 motions, a practice opponent and a coach', '12 chủ đề, đối thủ để tập và huấn luyện viên') : tx('Compare four parties on ten issues', 'So sánh bốn đảng qua mười vấn đề')}</small></span></button>`).join('')}</div></div></section>`);
   parallax();
   $$('[data-land]').forEach(b => b.onclick = () => { Sound.fx('pop'); const w = $('.walk'); w.style.cssText = `${by(b.dataset.land)}`; location.hash = 'land-' + b.dataset.land; });
   $$('[data-go]').forEach(b => b.onclick = () => { Sound.fx('pop'); location.hash = b.dataset.go; });
-  if ($('#go')) $('#go').onclick = () => { Sound.fx(S.pal === 'mochi' ? 'woof' : 'meow'); if (doneToday) { plan(true); save(); } location.hash = 'lesson-' + nextUp(); };
+  if ($('#go')) $('#go').onclick = () => { cry(); if (doneToday) { plan(true); save(); } location.hash = 'lesson-' + nextUp(); };
   if ($('#think')) $('#think').onclick = () => { if (window.OFFLINE) return location.hash = 'path'; const d = T.ids.find(i => S.done[i]) || Object.keys(S.done).at(-1); if (!ask || !d) return toast(d ? tx('Owl needs a signed-in Claude account', 'Cú cần bạn đăng nhập Claude') : tx('Finish one lesson first, then Owl has questions for you', 'Học xong một bài đã, rồi Cú sẽ hỏi bạn')); owlOpen(true, L[d]); };
 }
 
@@ -310,7 +315,7 @@ function thoughts() {
   const box = $('#thought'), keep = $('#keep'), list = $('#thoughts');
   const when = ms => new Date(ms).toLocaleString(tx('en-US', 'vi-VN'), { day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' });
   const draw = () => {
-    list.innerHTML = Object.entries(S.notes).filter(([k, v]) => (L[k] || k.startsWith('free-')) && v.t.trim()).sort((a, b) => b[1].at - a[1].at).map(([k, v]) => `<article class="ent" data-n="${esc(k)}"><div><small>${L[k] ? esc(tx(...L[k].r)) : when(+k.slice(5))}</small><p class="said">${esc(v.t)}</p><div class="chips"><button data-do="edit">${tx('Edit', 'Sửa')}</button><button data-do="drop">${tx('Delete', 'Xóa')}</button></div></div></article>`).join('');
+    list.innerHTML = Object.entries(S.notes).filter(([k, v]) => (L[k] || k.startsWith('free-') || GYM[k.slice(4)]) && v.t.trim()).sort((a, b) => b[1].at - a[1].at).map(([k, v]) => `<article class="ent" data-n="${esc(k)}"><div><small>${L[k] ? esc(tx(...L[k].r)) : k.startsWith('gym-') ? esc(tx(GYM[k.slice(4)].en, GYM[k.slice(4)].vi)) : when(+k.slice(5))}</small><p class="said">${esc(v.t)}</p><div class="chips"><button data-do="edit">${tx('Edit', 'Sửa')}</button><button data-do="drop">${tx('Delete', 'Xóa')}</button></div></div></article>`).join('');
   };
   const put = (k, text) => { S.notes[k] = { t: text, at: Date.now() }; save(); };   // a deleted note stays as an empty one, so other devices drop it too
   box.value = S.draft || ''; keep.disabled = !box.value.trim();
@@ -341,7 +346,7 @@ function journey() {
   <section class="panel" id="think" style="margin-top:42px"><h2>${tx('My thoughts', 'Suy nghĩ của tôi')}</h2><p class="sub">${tx('Write here any time. What you write at the end of each lesson is kept here too.', 'Viết ở đây lúc nào cũng được. Những gì bạn viết cuối mỗi bài cũng được giữ ở đây.')}</p>
   <textarea id="thought" rows="4" aria-label="${tx('My thoughts', 'Suy nghĩ của tôi')}" placeholder="${tx('What is on your mind today?', 'Hôm nay bạn đang nghĩ gì?')}"></textarea><div class="row" style="margin-top:14px"><button class="btn" id="keep" disabled>${tx('Save thought', 'Lưu suy nghĩ')}</button></div><div class="dict" id="thoughts"></div></section></div>`);
   thoughts(); $('#towrite').onclick = () => { $('#think').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }); $('#thought').focus({ preventScroll: true }); };
-  $$('[data-l]').forEach(b => b.onclick = () => location.hash = 'lesson-' + b.dataset.l); $$('[data-acc]').forEach(b => b.onclick = () => { S.acc = b.dataset.acc; save(); Sound.fx(S.pal === 'mochi' ? 'woof' : 'meow'); const y = scrollY; render(); scrollTo(0, y); });
+  $$('[data-l]').forEach(b => b.onclick = () => location.hash = 'lesson-' + b.dataset.l); $$('[data-acc]').forEach(b => b.onclick = () => { S.acc = b.dataset.acc; save(); cry(); const y = scrollY; render(); scrollTo(0, y); });
 }
 
 // ---------- games ----------
@@ -404,14 +409,14 @@ function options(first) {
     ${first ? `<p style="margin-top:8px">${two('Sixty small stories about how the world works, told by a puppy, a kitten and an owl.', 'Sáu mươi câu chuyện nhỏ về cách thế giới vận hành, do một chú cún, một bé mèo và một bác cú kể.')}</p>` : ''}
     <fieldset><legend>${tx('Learn in', 'Học bằng')}</legend>${pick('lang', [['both', 'English + Tiếng Việt'], ['en', 'English'], ['vi', 'Tiếng Việt']])}</fieldset>
     <fieldset><legend>${tx('My pace', 'Nhịp học')}</legend>${pick('plan', [[60, `<b>${tx('60 days', '60 ngày')}</b><br><small>${tx('1 lesson, about 30 minutes a day', '1 bài, khoảng 30 phút mỗi ngày')}</small>`], [30, `<b>${tx('30 days', '30 ngày')}</b><br><small>${tx('2 lessons, about 1 hour a day', '2 bài, khoảng 1 tiếng mỗi ngày')}</small>`]])}</fieldset>
-    <fieldset><legend>${tx('My friend', 'Bạn đồng hành')}</legend>${pick('pal', [['mochi', pet('mochi', 'happy', S.acc) + 'Mochi'], ['nori', pet('nori', 'happy', S.acc) + 'Nori']])}</fieldset>
+    <fieldset><legend>${tx('My friend', 'Bạn đồng hành')}</legend>${pick('pal', Object.keys(PALS).map(k => [k, pet(k, 'happy', S.acc) + PALS[k]]))}</fieldset>
     ${first ? '' : `<fieldset><legend>${tx('Light', 'Ánh sáng')}</legend>${pick('look', [['auto', tx('Like my device', 'Theo thiết bị')], ['day', tx('Soft day', 'Ngày dịu')], ['night', tx('Moonlight', 'Ánh trăng')]])}</fieldset>
     <fieldset><legend>${tx('Sound', 'Âm thanh')}</legend>${pick('music', [[true, tx('Music on', 'Bật nhạc')], [false, tx('Music off', 'Tắt nhạc')]])}<label for="vol" style="display:block;margin-top:10px">${tx('Music volume', 'Âm lượng nhạc')}</label><input id="vol" type="range" min="0" max="1" step=".05" value="${S.vol}" style="accent-color:var(--hot);padding:0;border:0"><div style="height:8px"></div>${pick('fx', [[true, tx('Little sounds on', 'Bật tiếng động')], [false, tx('Little sounds off', 'Tắt tiếng động')]])}</fieldset>
     <fieldset><legend>${tx('Reading aloud', 'Đọc thành tiếng')}</legend>${pick('read', [[true, tx('Read every page to me', 'Tự đọc từng trang')], [false, tx('Only when I tap', 'Chỉ khi tôi chạm')]])}<label for="rate" style="display:block;margin-top:10px">${tx('Reading speed', 'Tốc độ đọc')}</label><input id="rate" type="range" min=".6" max="1.3" step=".05" value="${S.rate}" style="accent-color:var(--hot);padding:0;border:0"></fieldset>
     <fieldset><legend>${tx('Take my progress with me', 'Mang tiến độ theo')}</legend><p class="sub">${tx('Copy the code here, then paste it in the other copy of the kingdom. Nothing already learned there is lost. The code includes your notes, so keep it private.', 'Chép mã ở đây rồi dán vào bản kia của vương quốc. Những gì đã học ở bên đó không bị mất. Mã có cả ghi chú của bạn, nên hãy giữ riêng.')}</p><textarea id="pcode" rows="3" spellcheck="false" style="margin:10px 0;font-size:14px" aria-label="${tx('Progress code', 'Mã tiến độ')}" placeholder="${tx('Paste a code here', 'Dán mã vào đây')}"></textarea><div class="row"><button class="btn lite" id="pout">${tx('Copy my code', 'Chép mã của tôi')}</button><button class="btn lite" id="pin">${tx('Use pasted code', 'Dùng mã đã dán')}</button></div><p id="pmsg" class="sub" role="status" style="margin-top:8px"></p></fieldset>
     <div class="row" style="margin-top:22px"><button class="btn lite" id="rs">${tx('Erase progress and start over', 'Xóa tiến độ, học lại từ đầu')}</button>${window.OFFLINE ? '' : '<claude-share></claude-share>'}</div>`}
     ${first ? `<button class="btn" id="dgo" style="margin-top:22px;width:100%">${tx('Enter the kingdom', 'Vào vương quốc')}</button><p class="sub" style="margin-top:10px;text-align:center">${tx('Soft music will play. You can turn it off at the top.', 'Nhạc nhẹ sẽ vang lên. Bạn có thể tắt ở phía trên.')}</p>` : ''}`; d.scrollTop = y;
-    $$('[data-v]', d).forEach(b => b.onclick = () => { const n = b.parentNode.dataset.n, v = b.dataset.v; S[n] = { true: true, false: false }[v] ?? (n === 'plan' ? +v : v); save(); Sound.fx(n === 'pal' ? (v === 'mochi' ? 'woof' : 'meow') : 'pop'); if (n === 'music') Sound.music(S.music); look(); draw(); if (n !== 'music' || !first) render(); });
+    $$('[data-v]', d).forEach(b => b.onclick = () => { const n = b.parentNode.dataset.n, v = b.dataset.v; S[n] = { true: true, false: false }[v] ?? (n === 'plan' ? +v : v); save(); n === 'pal' ? cry() : Sound.fx('pop'); if (n === 'music') Sound.music(S.music); look(); draw(); if (n !== 'music' || !first) render(); });
     if ($('#dx')) $('#dx').onclick = () => d.close(); if ($('#vol')) $('#vol').oninput = e => { S.vol = +e.target.value; Sound.level(); save(); }; if ($('#rate')) $('#rate').oninput = e => { S.rate = +e.target.value; save(); };
     if ($('#pout')) {
       const box = $('#pcode'), say = m => $('#pmsg').textContent = m;
@@ -419,7 +424,7 @@ function options(first) {
       $('#pin').onclick = () => { if (!box.value.trim()) return say(tx('Paste a code first.', 'Hãy dán mã vào trước.')); try { unpack(box.value); } catch { return say(tx('This code is incomplete or not from the kingdom.', 'Mã này bị thiếu hoặc không phải của vương quốc.')); } box.value = ''; say(tx(`Done. ${count()} of 60 lessons are here now.`, `Xong. Giờ ở đây có ${count()} trên 60 bài.`)); Sound.fx('win'); if (!cur) render(); };
     }
     if ($('#rs')) $('#rs').onclick = e => { const b = e.currentTarget; if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = tx('Tap again to erase everything', 'Chạm lần nữa để xóa hết'); return; } S = Object.assign(FRESH(), { epoch: (S.epoch || 0) + 1, lang: S.lang, plan: S.plan, pal: S.pal, look: S.look, music: S.music, fx: S.fx, vol: S.vol, rate: S.rate, read: S.read, started: today() }); cur = null; save(); d.close(); location.hash = 'kingdom'; render(); };
-    if ($('#dgo')) $('#dgo').onclick = () => { S.started = today(); save(); d.close(); if (S.music) Sound.music(true); Sound.fx(S.pal === 'mochi' ? 'woof' : 'meow'); };
+    if ($('#dgo')) $('#dgo').onclick = () => { S.started = today(); save(); d.close(); if (S.music) Sound.music(true); cry(); };
   };
   draw(); d.oncancel = e => { if (first) e.preventDefault(); }; if (!d.open) d.showModal();
 }

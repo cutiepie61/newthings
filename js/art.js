@@ -1,4 +1,4 @@
-// All pictures in the kingdom are drawn here. Characters are original: Mochi the puppy, Nori the kitten, Professor Owl.
+// All pictures in the kingdom are drawn here. Characters are original: Mochi the puppy, Nori the kitten, Mây the bunny, Bơ the bear cub, Professor Owl.
 const INK = '#5a3b50';
 
 // Accessories sit on the head. Unlocked by number of finished lessons (see app.js).
@@ -15,7 +15,9 @@ const ACC = {
 
 const FUR = {
   mochi: { a: '#fff1dc', b: '#f3d9b8', ear: '#d99a66', ear2: '#c08050' },
-  nori: { a: '#d9d3e8', b: '#c0b7d8', ear: '#d9d3e8', ear2: '#a89cc6' }
+  nori: { a: '#d9d3e8', b: '#c0b7d8', ear: '#d9d3e8', ear2: '#a89cc6' },
+  may: { a: '#fdf3f5', b: '#ecd6df', ear: '#fdf3f5', ear2: '#d9b9c8' },
+  bo: { a: '#e8bd84', b: '#d39f62', ear: '#e8bd84', ear2: '#b98246' }
 };
 
 function mouth(m) {
@@ -36,6 +38,12 @@ function head(kind, mood, acc, fur) {
   const marks = dog
     ? `<path d="M112 62q34-6 42 32 0 26-22 28-26-4-26-32 0-18 6-28z" fill="${f.ear}" opacity=".55"/>`
     : `<g stroke="${f.ear2}" stroke-width="7" stroke-linecap="round"><path d="M100 42v16M84 45l2 11M116 45l-2 11"/></g><g stroke="${INK}" stroke-width="2.5" stroke-linecap="round" opacity=".5"><path d="M40 112l-22-4M40 121l-21 5M160 112l22-4M160 121l21 5"/></g>`;
+  if (kind === 'may' || kind === 'bo') { // the bunny and the bear cub share a face, with their own ears and muzzle
+    const e = kind === 'may'
+      ? `<g><path d="M62 58Q34-18 60-18q26 0 30 66z" fill="${f.ear}"/><path d="M138 58q28-76 2-76-26 0-30 66z" fill="${f.b}"/><path d="M66 46Q50-4 62-6q14 0 18 48z" fill="#f6b3c2"/><path d="M134 46q16-50 4-52-14 0-18 48z" fill="#eaa0b2"/></g>`
+      : `<circle cx="46" cy="50" r="25" fill="${f.ear}"/><circle cx="154" cy="50" r="25" fill="${f.b}"/><circle cx="47" cy="52" r="13" fill="#f7dcb4"/><circle cx="153" cy="52" r="13" fill="#eec893"/>`;
+    return `${e}<path d="M100 38c44 0 70 26 70 60s-28 56-70 56-70-22-70-56 26-60 70-60z" fill="${f.a}"/><path d="M150 58c14 10 20 24 20 40 0 34-28 56-70 56-22 0-40-6-52-16 60 12 110-14 102-80z" fill="${f.b}" opacity=".6"/>${kind === 'bo' ? '<ellipse cx="100" cy="122" rx="31" ry="23" fill="#fbe8c9"/>' : ''}${eyes(mood)}<g fill="#ff9db0" opacity=".6"><ellipse cx="50" cy="120" rx="11" ry="7"/><ellipse cx="150" cy="120" rx="11" ry="7"/></g><path d="M92 109q8-5 16 0-2 9-8 9t-8-9z" fill="${kind === 'bo' ? INK : '#e88199'}"/>${mouth(mood)}${ACC[acc] || ''}`;
+  }
   const back = dog ? '' : ears, front = dog ? ears : '';
   return `${back}<path d="M100 38c44 0 70 26 70 60s-28 56-70 56-70-22-70-56 26-60 70-60z" fill="${f.a}"/>
   <path d="M150 58c14 10 20 24 20 40 0 34-28 56-70 56-22 0-40-6-52-16 60 12 110-14 102-80z" fill="${f.b}" opacity=".6"/>${marks}${front}
@@ -47,7 +55,7 @@ function head(kind, mood, acc, fur) {
 function pet(kind, mood = 'calm', acc = 'none') {
   if (kind === 'owl') return owl(mood);
   const f = FUR[kind], dog = kind === 'mochi';
-  const tail = dog
+  const tail = kind === 'may' || kind === 'bo' ? `<circle class="tail" cx="152" cy="206" r="${kind === 'may' ? 17 : 12}" fill="${f.ear2}"/>` : dog
     ? `<path class="tail" d="M146 206q34-6 30-40-20 4-36 22z" fill="${f.ear}"/>`
     : `<path class="tail" d="M144 212q46 4 38-46-2-12-12-8 6 30-30 34z" fill="${f.ear2}"/>`;
   return `<svg class="pet ${kind}" viewBox="0 -20 200 260" aria-hidden="true"><ellipse cx="102" cy="230" rx="62" ry="8" fill="#4a2f45" opacity=".16"/>${tail}
@@ -110,6 +118,8 @@ function ground() {
 const I = { // small interface icons, one stroke style
   play: 'M8 5l11 7-11 7z', sound: 'M4 10v4h4l5 4V6L8 10zM16 9q3 3 0 6M18.5 6.5q5.5 5.5 0 11', mute: 'M4 10v4h4l5 4V6L8 10zM17 10l4 4M21 10l-4 4', note: 'M9 18V6l10-2v12M9 18a2.5 2.5 0 11-2.5-2.5A2.5 2.5 0 019 18zM19 16a2.5 2.5 0 11-2.5-2.5A2.5 2.5 0 0119 16z',
   map: 'M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2zM9 4v14M15 6v14', path: 'M5 20q0-6 7-6t7-7M5 20h.01M19 5a2 2 0 11-.01 0', game: 'M7 8h10a5 5 0 015 5q0 5-3 5-2 0-3-3H8q-1 3-3 3-3 0-3-5a5 5 0 015-5zM8 11v3M6.500 12.500h3M16 12h.01M18 13.500h.01', book: 'M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3zM5 17a3 3 0 013-3h11', gear: 'M4 7h10M18 7h2M4 17h2M10 17h10M16 5v4M8 15v4',
+  bulb: 'M9 18h6M10 21h4M8.500 15q-3-2-3-6a6.500 6.500 0 0113 0q0 4-3 6v0h-7z', people: 'M9 11a3 3 0 100-6 3 3 0 000 6zM3 19q0-5 6-5t6 5M16 5.500a3 3 0 010 5.500M17.500 14.300q3.500.700 3.500 4.700', send: 'M4 12L20 5l-5 15-4-6zM11 14l9-9', phone: 'M8 3h8a1 1 0 011 1v16a1 1 0 01-1 1H8a1 1 0 01-1-1V4a1 1 0 011-1zM11 18h2', lock: 'M6 11h12v9H6zM8.500 11V8a3.500 3.500 0 017 0v3',
+  stop: 'M12 3a9 9 0 100 18 9 9 0 000-18zM10 9v6M14 9v6', fact: 'M2.500 12q4-6.500 9.500-6.500T21.500 12q-4 6.500-9.500 6.500T2.500 12zM12 9.500a2.500 2.500 0 100 5 2.500 2.500 0 000-5z', root: 'M12 3v9M12 12q-1 5-6 8M12 12q1 5 6 8M12 12v9M8 6l4 3 4-3', split: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', top: 'M12 4l9 16H3zM8.500 14h7', proof: 'M10.500 4a6.500 6.500 0 100 13 6.500 6.500 0 000-13zM15.500 15.500L20 20M8 10.500l2 2 3-3.500', bias: 'M4 7h4l8 10h4M4 17h4l2.500-3M13.500 10L16 7h4M18 4.500L20.500 7 18 9.500M18 14.500l2.500 2.500-2.500 2.500', other: 'M4 4h16v16H4zM12 4v16M4 12h16', trade: 'M12 4v16M8 20h8M5 7h14M5 7l-2.500 6h5zM19 7l-2.500 6h5z', odds: 'M5 5h14v14H5zM9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01', flow: 'M4 9a2 2 0 100 .01M12 9a2 2 0 100 .01M20 9a2 2 0 100 .01M4 17h15M16 14l3 3-3 3', total: 'M12 4c4 0 7 1 7 2.500S16 9 12 9 5 8 5 6.500 8 4 12 4zM5 6.500v11Q5 20 12 20t7-2.500v-11M5 12q0 2.500 7 2.500t7-2.500',
   talk: 'M3 5h11v8H8l-4 3v-3H3zM17 9h4v8h-1v3l-4-3h-5v-2',
   ask: 'M4 5h16v11H11l-5 4v-4H4zM9 10h.01M12 10h.01M15 10h.01', back: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7', x: 'M6 6l12 12M18 6L6 18', check: 'M5 13l4 4L19 7', star: 'M12 4l2.500 5.200 5.700.700-4.200 3.900 1.100 5.600L12 16.600 6.900 19.400 8 13.800 3.800 9.900l5.700-.700z', card: 'M4 7h12v13H4zM8 7V4h12v13h-4'
 };
