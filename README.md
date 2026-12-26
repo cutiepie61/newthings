@@ -8,3 +8,4 @@ Tiến độ và ghi chú chỉ nằm trong trình duyệt trên máy của bạ
 
 Fonts: Baloo 2 and Nunito, under the SIL Open Font License (see `fonts/`).
 3D: three.js, MIT License, Copyright 2010-2026 Three.js Authors (https://threejs.org).
+Pronunciation: converted from the CMU Pronouncing Dictionary, Copyright 1993-2015 Carnegie Mellon University (BSD licence, see licenses/cmudict.txt).

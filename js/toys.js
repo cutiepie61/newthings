@@ -99,5 +99,31 @@ const TOYS = {
         r.querySelector('#o2').innerHTML = t(`${Math.round(y * 100)}% still there`, `Còn ${Math.round(y * 100)}%`); r.querySelector('#t1').disabled = n > 3;
       }; r.querySelector('#t1').onclick = () => { n++; Sound.fx('pop'); go(); }; r.querySelector('#t2').onclick = () => { n = 0; go(); }; go();
     }
+  },
+  sugar: {
+    html: () => `<h2>${t('Build a sugar', 'Xếp một loại đường')}</h2><p>${t('Join rings, then see which food you made.', 'Nối các vòng lại, rồi xem bạn vừa làm ra món gì.')}</p><svg id="o1" viewBox="0 0 600 170" style="width:100%;height:auto" aria-hidden="true"></svg><p class="msg good" id="o2" aria-live="polite"></p><div class="row"><button class="btn" id="t1">${tb('Glucose', 'Thêm glucose')}</button><button class="btn" id="t2">${tb('Fructose', 'Thêm fructose')}</button><button class="btn lite" id="t3">${tb('Digest: cut one link', 'Tiêu hóa: cắt một mối')}</button></div><small>${t('Simplified shapes. Real starch has hundreds of rings or more.', 'Hình đã đơn giản hóa. Tinh bột thật có hàng trăm vòng trở lên.')}</small>`,
+    wire(r) {
+      const q = s => r.querySelector(s), ring = (n, x, y, R, turn) => Array.from({ length: n }, (_, i) => { const a = turn + i * 6.2832 / n; return `${(x + R * Math.cos(a)).toFixed(1)},${(y + R * Math.sin(a)).toFixed(1)}`; }).join(' '); let list = ['g'];
+      const go = () => {
+        const n = list.length, gap = Math.min(110, 520 / n), R = Math.min(42, gap * .4), x0 = 300 - (n - 1) * gap / 2;
+        q('#o1').innerHTML = `${n > 1 ? `<path d="M${x0} 85H${x0 + (n - 1) * gap}" stroke="var(--soft)" stroke-width="7"/>` : ''}${list.map((k, i) => `<polygon points="${k === 'g' ? ring(6, x0 + i * gap, 85, R, 0) : ring(5, x0 + i * gap, 85, R * .95, -1.57)}" fill="${k === 'g' ? '#ffd978' : '#f7a8bb'}" stroke="#4a2f45" stroke-width="4" stroke-linejoin="round"/><text x="${x0 + i * gap}" y="${85 + R * .3}" text-anchor="middle" font-size="${R * .85}" font-weight="700" fill="#4a2f45">${k === 'g' ? 'G' : 'F'}</text>`).join('')}`;
+        const f = list.filter(k => k === 'f').length;
+        q('#o2').innerHTML = n === 1 ? (f ? t('Fructose: the sweetest simple sugar, common in fruit and honey.', 'Fructose: loại đường đơn ngọt nhất, có nhiều trong trái cây và mật ong.') : t('Glucose: the sugar your cells burn for energy.', 'Glucose: loại đường tế bào đốt để lấy năng lượng.'))
+          : n === 2 && f === 1 ? t('Sucrose! This is table sugar.', 'Sucrose! Đây chính là đường trắng.') : n === 2 && !f ? t('Maltose: malt sugar, from sprouting grain.', 'Maltose: đường mạch nha, từ hạt nảy mầm.')
+          : !f ? t(`${n} glucose rings in a row: the beginning of starch, as in rice and bread.`, `${n} vòng glucose nối nhau: khởi đầu của tinh bột, như trong cơm và bánh mì.`) : t('An unusual mix. Try one glucose with one fructose, or glucose only.', 'Một cách ghép hiếm gặp. Thử một glucose với một fructose, hoặc chỉ glucose.');
+        q('#t1').disabled = q('#t2').disabled = n > 7; q('#t3').disabled = n < 2;
+      };
+      q('#t1').onclick = () => { list.push('g'); Sound.fx('pop'); go(); }; q('#t2').onclick = () => { if (list.length === 1 && list[0] === 'f') list = ['f']; list.push('f'); Sound.fx('pop'); go(); }; q('#t3').onclick = () => { list.pop(); Sound.fx('page'); go(); }; go();
+    }
+  },
+  loud: {
+    html: () => `<h2>${t('How long can your ears stay?', 'Đôi tai ở lại được bao lâu?')}</h2><label for="t1">${tb('Loudness', 'Độ to')}: <b id="o1"></b></label><input id="t1" type="range" min="70" max="110" value="80"><p id="o2" style="font-weight:700"></p><div class="bar"><i id="b1"></i></div><p class="msg" id="o3" aria-live="polite"></p><small>${t('Based on the WHO weekly allowance: about 40 hours at 80 decibels, halved for every 3 more.', 'Theo mức mỗi tuần của WHO: khoảng 40 giờ ở 80 decibel, cứ thêm 3 decibel thì còn một nửa.')}</small>`,
+    wire(r) {
+      const q = s => r.querySelector(s), go = () => {
+        const d = +q('#t1').value, h = 40 * 2 ** ((80 - d) / 3), m = Math.max(1, Math.round(h * 60)), what = d < 78 ? ['a normal talk or a vacuum cleaner nearby', 'trò chuyện hoặc máy hút bụi ở gần'] : d < 88 ? ['heavy traffic', 'đường phố đông xe'] : d < 98 ? ['a motorbike or a hair dryer close to you', 'xe máy hoặc máy sấy tóc sát tai'] : ['a loud concert or club', 'buổi hòa nhạc hoặc quán bar ồn'];
+        q('#o1').textContent = d + ' dB'; q('#o2').innerHTML = t(`Roughly like ${what[0]}`, `Gần giống ${what[1]}`); q('#b1').style.width = Math.min(100, h / 40 * 100) + '%';
+        q('#o3').className = 'msg ' + (h >= 40 ? 'good' : 'bad'); q('#o3').innerHTML = h >= 40 ? t('Safe for 40 hours a week or more.', 'An toàn từ 40 giờ mỗi tuần trở lên.') : h >= 1 ? t(`About ${h.toFixed(h < 10 ? 1 : 0)} hours a week.`, `Khoảng ${h.toFixed(h < 10 ? 1 : 0)} giờ mỗi tuần.`) : t(`About ${m} minutes a week.`, `Khoảng ${m} phút mỗi tuần.`);
+      }; q('#t1').oninput = go; go();
+    }
   }
 };

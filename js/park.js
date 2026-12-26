@@ -2,7 +2,7 @@
 // every finished lesson is a lamp flower on its island, and the sky follows the hour of the day.
 const Park = (() => {
   // angle in degrees, ring (0 near, 1 far), height
-  const SPOT = { thinking: [90, 0, 1.4], politics: [150, 0, .2], law: [210, 0, 1], economics: [270, 0, -.2], body: [330, 0, .8], mind: [30, 0, 2], brain: [64, 1, 2.6], health: [14, 1, .2], history: [116, 1, 1.4], parties: [167, 1, -.4], debate: [219, 1, .8], money: [270, 1, 1.8], daily: [321, 1, -.2] };
+  const SPOT = { thinking: [90, 0, 1.4], politics: [150, 0, .2], law: [210, 0, 1], economics: [270, 0, -.2], body: [330, 0, .8], mind: [30, 0, 2], brain: [67, 1, 2.6], health: [22, 1, .2], history: [112, 1, 1.4], parties: [157, 1, -.4], debate: [202, 1, .8], money: [247, 1, 1.8], daily: [292, 1, -.2], medicine: [337, 1, 1] };
   const POWERS = [
     [1, 'seed', 'Seeds of light', 'Hạt giống ánh sáng', 'Each lesson grows a lamp flower.', 'Mỗi bài học nở một bông hoa đèn.'],
     [4, 'fly', 'Fireflies', 'Đom đóm', 'Fireflies move in at dusk.', 'Đom đóm dọn về lúc chiều tối.'],
@@ -50,12 +50,13 @@ const Park = (() => {
       debate: () => [[box(3.5, .4, 2.3, '#b98260', 0, 0, 0), paint(new T.CylinderGeometry(1.7, 1.7, .35, 26, 1, false, 0, Math.PI), '#f7d9b5', 0, .4, -.6), box(3.3, .2, .3, '#f7d9b5', 0, 2.4, -.6), ...[-1.45, 1.45].map(x => cyl(.28, .42, 2, '#e2557a', x, .4, -.45)), box(2.6, 1.9, .14, '#5a4378', 0, .4, -.8), ...[-1, -.5, 0, .5, 1].map(x => ball(.3, '#e2557a', x, 2.35, -.4, [1, .7, .6])), ...[-.7, .7].map((x, i) => cyl(.24, .3, .62, i ? '#ffdba8' : '#cfe0f7', x, .4, .45, 10))], [...[-1.3, -.65, 0, .65, 1.3].map(x => ball(.1, '#ffe9a8', x, .45, 1.15)), ball(.17, '#fff1b8', 0, 2.75, -.5)]],
       brain: () => [[cyl(.2, .45, 1.7, '#7a6bb0', 0, 0, 0, 9), ...[[-.55, 2.5, 0, .7], [.55, 2.5, 0, .7], [-.4, 2.85, -.45, .62], [.4, 2.85, -.45, .62], [-.45, 2.2, -.55, .6], [.45, 2.2, -.55, .6], [-.35, 2.75, .45, .55], [.35, 2.75, .45, .55]].map(([x, y, z, r]) => puff(r, x < 0 ? '#e9a9d2' : '#d997c8', x, y, z)), ...[[-1.8, .7], [1.75, .5], [-1.2, -1.4], [1.3, -1.3]].flatMap(([x, z]) => [cyl(.06, .12, 1, '#8f7fc4', x, 0, z, 7), puff(.32, '#b7a6e6', x, 1.15, z)])], [...[[-1.8, 1.55, .7], [1.75, 1.55, .5], [-1.2, 1.55, -1.4], [1.3, 1.55, -1.3], [0, 3.35, .1], [-.9, 2.75, .45], [.9, 2.6, .45], [0, 2.3, .6]].map(p => ball(.13, '#a8f0ff', ...p))]],
       money: () => [[box(2.6, 1.4, 1.7, '#d8efe2', 0, 0, 0), box(2.9, .2, 2, '#5b9f8f', 0, 1.4, 0), cyl(.72, .85, .75, '#eef8f1', 0, 1.6, 0), paint(new T.SphereGeometry(.76, 18, 10, 0, 6.2832, 0, 1.5708), '#5b9f8f', 0, 2.35, 0), cyl(.1, .16, 1.1, '#f2c14e', .35, 2.6, .3, 10).rotateZ(-.12), ...[0, 1, 2, 3].map(i => cyl(.32, .32, .14, i % 2 ? '#ffd978' : '#f2b84b', 1.75, i * .15, .75, 16)), ...[0, 1].map(i => cyl(.32, .32, .14, i ? '#ffd978' : '#f2b84b', -1.75, i * .15, .85, 16))], [...[-.85, 0, .85].map(x => box(.36, .7, .08, '#fff1a8', x, .3, .86)), ball(.14, '#fff1a8', 0, 3.2, 0)]],
-      daily: () => [[box(2, 1.3, 1.7, '#fff0dc', 0, 0, 0), paint(new T.ConeGeometry(1.8, 1.2, 4), '#e79a6a', 0, 1.9, 0, Math.PI / 4, [1, 1, .9]), cyl(.17, .17, .7, '#b98260', .6, 1.7, -.3, 8), box(.5, .85, .08, '#b98260', -.4, 0, .86), cyl(.05, .05, 1.5, '#8a6a58', 1.6, 0, .7, 7), box(.8, .1, .5, '#c98a5b', -1.75, .35, .6), ...[-2.05, -1.45].map(x => box(.08, .35, .4, '#8a6a58', x, 0, .6)), puff(.35, '#8cbf93', 1.45, .25, -.7)], [box(.5, .45, .08, '#ffe08a', .5, .5, .86), ball(.24, '#fff1a8', 1.6, 1.65, .7)]]
+      daily: () => [[box(2, 1.3, 1.7, '#fff0dc', 0, 0, 0), paint(new T.ConeGeometry(1.8, 1.2, 4), '#e79a6a', 0, 1.9, 0, Math.PI / 4, [1, 1, .9]), cyl(.17, .17, .7, '#b98260', .6, 1.7, -.3, 8), box(.5, .85, .08, '#b98260', -.4, 0, .86), cyl(.05, .05, 1.5, '#8a6a58', 1.6, 0, .7, 7), box(.8, .1, .5, '#c98a5b', -1.75, .35, .6), ...[-2.05, -1.45].map(x => box(.08, .35, .4, '#8a6a58', x, 0, .6)), puff(.35, '#8cbf93', 1.45, .25, -.7)], [box(.5, .45, .08, '#ffe08a', .5, .5, .86), ball(.24, '#fff1a8', 1.6, 1.65, .7)]],
+      medicine: () => [[cyl(1.35, 1.45, 1.3, '#fdf6ee', 0, 0, 0, 20), cyl(1.55, 1.55, .16, '#5aa7b5', 0, 1.3, 0, 20), paint(new T.SphereGeometry(1.35, 20, 10, 0, 6.2832, 0, 1.5708), '#7cc3cf', 0, 1.46, 0), cyl(.09, .09, .5, '#5a7f96', 0, 2.75, 0, 8), box(.62, 1, .1, '#5aa7b5', 0, 0, 1.4), ...[-1.95, 1.95].map(x => puff(.4, '#8cbf93', x, .3, .5)), cyl(.34, .24, .4, '#e7b583', 1.75, 0, -.7, 12), puff(.36, '#a6d69a', 1.75, .6, -.7)], [box(.6, .18, .1, '#ff6f8d', 0, 3.42, 0), box(.18, .6, .11, '#ff6f8d', 0, 3.21, 0), ...[-.85, .85].map(x => ball(.24, '#fff1a8', x, .8, 1.08))]]
     };
     const solid = new T.MeshLambertMaterial({ vertexColors: true, flatShading: false }), glowMat = new T.MeshBasicMaterial({ vertexColors: true, fog: true });
 
     // ---- islands
-    w.isles = {}; w.up = V(0, 1, 0); const grass = { politics: '#f3cbd6', law: '#dccde8', economics: '#f8d9a6', body: '#f9c8b8', mind: '#cdd1f3', health: '#b5dfd2', history: '#bcd4ee', thinking: '#f8dc96', parties: '#ccd9f1', debate: '#efc5d8', brain: '#d6c0ee', money: '#b9e0c6', daily: '#fbd3b4' };
+    w.isles = {}; w.up = V(0, 1, 0); const grass = { politics: '#f3cbd6', law: '#dccde8', economics: '#f8d9a6', body: '#f9c8b8', mind: '#cdd1f3', health: '#b5dfd2', history: '#bcd4ee', thinking: '#f8dc96', parties: '#ccd9f1', debate: '#efc5d8', brain: '#d6c0ee', money: '#b9e0c6', daily: '#fbd3b4', medicine: '#b4dfe6' };
     const base = (color, r) => {
       const pts = [[0, .5], [r * .55, .42], [r * .84, .18], [r, -.25], [r * .97, -.62], [r * .8, -.95]].map(p => new T.Vector2(...p)), top = paint(new T.LatheGeometry(pts.reverse(), 40), color), list = [top];
       list.push(paint(new T.ConeGeometry(r * .8, r * .95, 11, 3), '#c9a99c', 0, -.9 - r * .47, 0, 0, [1, -1, 1]));
@@ -85,7 +86,7 @@ const Park = (() => {
     const N = w.beds.length, stem = merge([paint(new T.CylinderGeometry(.035, .06, .8, 6), '#7fae7d', 0, .4, 0), paint(new T.SphereGeometry(.17, 8, 5), '#8cbf93', .14, .22, 0, 0, [1, .35, .6]), paint(new T.SphereGeometry(.17, 8, 5), '#8cbf93', -.14, .32, 0, 0, [1, .35, .6])]);
     const petals = merge([...Array.from({ length: 6 }, (_, i) => paint(new T.SphereGeometry(.16, 9, 7), '#ffffff', Math.cos(i * 1.047) * .19, .84, Math.sin(i * 1.047) * .19, 0, [1, .7, 1])), paint(new T.SphereGeometry(.15, 10, 8), '#fff0a0', 0, .92, 0)]);
     w.stems = new T.InstancedMesh(stem, solid.clone(), N); w.petals = new T.InstancedMesh(petals, new T.MeshBasicMaterial({ vertexColors: true }), N); w.petals.setColorAt(0, C('#fff')); const seedling = new T.InstancedMesh(paint(new T.SphereGeometry(.11, 8, 6), '#ffffff'), new T.MeshLambertMaterial({ color: '#d8c6d8' }), N); w.seeds = seedling;
-    for (const m of [w.stems, w.petals, w.seeds]) { m.frustumCulled = false; scene.add(m); } w.halo = cloudOf(N + 40, 3.7); w.aura = cloudOf(13, 15);
+    for (const m of [w.stems, w.petals, w.seeds]) { m.frustumCulled = false; scene.add(m); } w.halo = cloudOf(N + 40, 3.7); w.aura = cloudOf(14, 15);
 
     // ---- bridges: stepping stones from the tree to each island that is awake
     w.stones = []; for (const [k, [deg, far, y]] of Object.entries(SPOT)) { const a = deg * Math.PI / 180, end = (far ? 22.5 : 12.6) - R - .3, near = far ? 6.4 : 6.2, c = far ? 13 : 5; for (let i = 0; i < c; i++) { const f = (i + .5) / c, r = near + (end - near) * f; w.stones.push({ k, x: Math.cos(a + (far ? Math.sin(f * 3.14) * .3 : 0)) * r, z: Math.sin(a + (far ? Math.sin(f * 3.14) * .3 : 0)) * r, y: y * f + Math.sin(f * 3.14) * 1.1 - .2, v: 0, f }); } }
@@ -179,14 +180,14 @@ const Park = (() => {
 
   const html = hud => `<section class="park"><div class="pk-view"><p class="pk-wait">${tx('The lamps are being lit', 'Đang thắp đèn')}</p>
     <div class="pk-tags">${Object.keys(SPOT).map(k => { const n = BY[k].filter(x => S.done[x.id]).length; return `<button data-land="${k}" class="${n ? 'lit' : ''}">${tx(LANDS[k].en, LANDS[k].vi)}<small>${n}/${BY[k].length}</small></button>`; }).join('')}</div>
-    <div class="pk-zoom"><button class="round" data-z="-1" aria-label="${tx('Closer', 'Lại gần')}">${ic('plus')}</button><button class="round" data-z="1" aria-label="${tx('Farther', 'Ra xa')}">${ic('minus')}</button><button class="round" data-flat aria-label="${tx('Flat map', 'Bản đồ phẳng')}">${ic('map')}</button></div><p class="pk-say" hidden role="status"></p></div>
+    <div class="pk-zoom"><button class="round" data-z="-1" aria-label="${tx('Closer', 'Lại gần')}">${ic('plus')}</button><button class="round" data-z="1" aria-label="${tx('Farther', 'Ra xa')}">${ic('minus')}</button><button class="round" data-flat aria-label="${tx('Kingdom map', 'Bản đồ vương quốc')}">${ic('map')}</button></div><p class="pk-say" hidden role="status"></p></div>
     <div class="pk-hud">${hud}</div><div class="pk-bar"><div class="pk-time"><label for="pk-h">${ic('sun')}<b id="pk-hh"></b></label><input id="pk-h" type="range" min="0" max="24" step=".25" aria-label="${tx('Hour of the day in the park', 'Giờ trong vườn')}"><button class="pk-now" id="pk-now">${tx('Now', 'Giờ thật')}</button><button class="pk-now" id="pk-play">${ic('replay')}${tx('Watch it grow', 'Xem vườn lớn lên')}</button></div>
     <div class="pk-magic" role="group" aria-label="${tx('Skills', 'Kỹ năng')}">${POWERS.map(([n, i, en, vi]) => `<button data-m="${i}" class="${has(i) ? 'got' : ''}" aria-pressed="${has(i) && on[i]}" aria-label="${has(i) ? tx(en, vi) : tx(`${en}, opens at ${n}`, `${vi}, mở khi đạt ${n}`)}">${ic(i)}${has(i) ? '' : `<small>${n}</small>`}</button>`).join('')}<a href="#skills">${tx('All skills', 'Xem kỹ năng')}</a></div></div></section>`;
 
   let raf = 0;
   async function mount() {
     const root = $('.park'), box = $('.pk-view'); if (!root) return;
-    const flat = () => { S.map = '2d'; save(); render(); };
+    const flat = () => location.hash = 'kingdom';
     $('[data-flat]').onclick = flat;
     try { await load(); if (!root.isConnected) return; W ||= build(); } catch (e) { console.warn('park', e); ok = false; if (root.isConnected) render(); return; }
     const w = W; w.box = box; w.still = calm; w.tags = $$('.pk-tags button'); w.dive = null; w.diveT = 0; w.play = null; w.here = nextUp() ? L[nextUp()].land : 'thinking'; w.friend(S.pal); w.v ||= new w.T.Vector3();
@@ -198,7 +199,7 @@ const Park = (() => {
     const ro = new ResizeObserver(size); ro.observe(box); const io = new IntersectionObserver(e => { seen = e.at(-1).isIntersecting; last = 0; if (seen && !w.still) { cancelAnimationFrame(raf); raf = requestAnimationFrame(loop); } }); io.observe(box); size();
     const loop = now => { if (!root.isConnected) { ro.disconnect(); io.disconnect(); return; } if (!seen || w.pause) return; const dt = last ? Math.min(.05, (now - last) / 1000) : .016; last = now; draw(dt); raf = requestAnimationFrame(loop); };
     if (w.still) draw(0); else raf = requestAnimationFrame(loop);
-    w.gl.domElement.addEventListener('webglcontextlost', e => { e.preventDefault(); W = null; if (root.isConnected) { S.map === '2d' || (ok = false); render(); } }, { once: true });
+    w.gl.domElement.addEventListener('webglcontextlost', e => { e.preventDefault(); W = null; if (root.isConnected) { ok = false; render(); } }, { once: true });
 
     // drag to walk around the park; a tap on an island goes there
     let from = null; const c = w.gl.domElement; c.onpointerdown = e => { from = { x: e.clientX, y: e.clientY, yaw: w.yaw, tilt: w.tilt, far: 0 }; w.drag = true; w.want = null; w.spin = false; c.setPointerCapture(e.pointerId); };
