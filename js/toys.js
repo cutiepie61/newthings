@@ -125,5 +125,33 @@ const TOYS = {
         q('#o3').className = 'msg ' + (h >= 40 ? 'good' : 'bad'); q('#o3').innerHTML = h >= 40 ? t('Safe for 40 hours a week or more.', 'An toàn từ 40 giờ mỗi tuần trở lên.') : h >= 1 ? t(`About ${h.toFixed(h < 10 ? 1 : 0)} hours a week.`, `Khoảng ${h.toFixed(h < 10 ? 1 : 0)} giờ mỗi tuần.`) : t(`About ${m} minutes a week.`, `Khoảng ${m} phút mỗi tuần.`);
       }; q('#t1').oninput = go; go();
     }
+  },
+  surprise: { // a learner that updates its guess: error = got - expected
+    html: () => `<h2>${t('Surprise the dopamine cell', 'Làm tế bào dopamine bất ngờ')}</h2><p>${t('The bell rings. Will there be a treat? You decide, and the cell learns to guess.', 'Chuông reo. Có quà hay không? Bạn quyết định, còn tế bào thì học cách đoán.')}</p><svg id="o1" viewBox="0 0 600 190" style="width:100%;height:auto" aria-hidden="true"></svg><p class="msg good" id="o2" aria-live="polite"></p><div class="row"><button class="btn" id="t1">${tb('Bell, then a treat', 'Chuông, rồi có quà')}</button><button class="btn lite" id="t2">${tb('Bell, no treat', 'Chuông, không có quà')}</button><button class="btn lite" id="t3">${tb('Start again', 'Làm lại')}</button></div><small>${t('A simple model. Try five treats in a row, then none.', 'Mô hình đơn giản. Thử năm lần có quà liền nhau, rồi một lần không.')}</small>`,
+    wire(r) {
+      const q = s => r.querySelector(s); let guess = 0, past = [];
+      const draw = () => {
+        q('#o1').innerHTML = `<path d="M20 100h560" stroke="var(--line)" stroke-width="3" stroke-dasharray="4 8"/>` + past.slice(-8).map(([got, g, e], i) => { const x = 30 + i * 70, h = Math.max(4, Math.abs(e) * 74); return `<rect x="${x + 8}" y="${e >= 0 ? 100 - h : 100}" width="38" height="${h}" rx="10" fill="${e >= 0 ? '#f28fa5' : '#8fa8de'}"/><circle cx="${x + 27}" cy="182" r="7" fill="${got ? '#ffd34f' : 'none'}" stroke="var(--line)" stroke-width="3"/>`; }).join('');
+        const l = past.at(-1), e = l?.[2];
+        q('#o2').innerHTML = !l ? t('Pink bars go up: better than expected. Blue bars go down: worse than expected.', 'Cột hồng đi lên: tốt hơn mong đợi. Cột xanh đi xuống: tệ hơn mong đợi.')
+          : (e > .5 ? t('A big burst! It did not see that coming.', 'Bùng lên mạnh! Nó không ngờ tới.') : e > .12 ? t('A smaller burst. The treat is becoming normal.', 'Bùng nhẹ hơn. Món quà đang thành chuyện thường.') : e >= 0 ? (l[0] ? t('Almost nothing. The treat came as expected.', 'Gần như không có gì. Quà tới đúng như chờ đợi.') : t('No treat, but it expected none.', 'Không có quà, mà nó cũng đâu có chờ.')) : e < -.5 ? t('A deep dip. It was so sure!', 'Tụt sâu. Nó đã chắc mẩm mà!') : t('A small dip. It hoped a little.', 'Tụt nhẹ. Nó có hy vọng một chút.')) + ` <b>${tx('Expected', 'Đang chờ')}: ${Math.round(guess * 100)}%</b>`;
+      }, ring = got => { const e = got - guess; past.push([got, guess, e]); guess = Math.max(0, Math.min(1, guess + .45 * e)); Sound.fx(got ? 'yes' : 'pop'); draw(); };
+      q('#t1').onclick = () => ring(1); q('#t2').onclick = () => ring(0); q('#t3').onclick = () => { guess = 0; past = []; draw(); }; draw();
+    }
+  },
+  gentle: {
+    html: () => `<h2>${t('Find the gentle start', 'Tìm câu mở lời nhẹ nhàng')}</h2><p id="o1" style="font-weight:700"></p><div class="row" id="o2" style="flex-direction:column;align-items:stretch"></div><p class="msg" id="o3" aria-live="polite" hidden></p><button class="btn" id="t1" hidden>${tb('Next', 'Tiếp')}</button>`,
+    wire(r) {
+      const q = s => r.querySelector(s), R = [
+        [['They are one hour late.', 'Người ấy đến trễ một tiếng.'], ['I was worried. Could you text me next time?', 'Mình đã lo. Lần sau nhắn mình nhé?'], ['You never think about me.', 'Bạn chẳng bao giờ nghĩ tới mình.'], ['A feeling and a wish. "Never" makes people defend themselves.', 'Có cảm xúc và mong muốn. Chữ "chẳng bao giờ" khiến người ta chống chế.']],
+        [['The kitchen is messy again.', 'Bếp lại bừa bộn.'], ['I feel tired when I see the dishes. Can we make a plan?', 'Nhìn chồng chén mình thấy mệt. Mình cùng chia việc nhé?'], ['What a pig you are.', 'Bạn ở bẩn như heo.'], ['Talk about the dishes, not about the person. Name calling is contempt.', 'Nói về chồng chén, đừng nói về con người. Gọi tên xúc phạm là khinh thường.']],
+        [['They look at the phone while you talk.', 'Người ấy nhìn điện thoại khi bạn đang nói.'], ['This matters to me. Can I have ten minutes with you?', 'Chuyện này quan trọng với mình. Cho mình mười phút nhé?'], ['Fine. I will never tell you anything.', 'Được. Mình sẽ không kể gì nữa.'], ['A clear small request is easier to answer than a closed door.', 'Một lời nhờ nhỏ, rõ ràng dễ đáp lại hơn một cánh cửa đóng.']],
+        [['You are too angry to think.', 'Bạn đang quá giận để nghĩ.'], ['I need 30 minutes. I will come back at eight.', 'Mình cần 30 phút. Tám giờ mình quay lại.'], ['I am leaving. Do not call.', 'Tôi đi đây. Đừng gọi.'], ['A break works when the other person knows you will return.', 'Nghỉ một chút có tác dụng khi người kia biết bạn sẽ quay lại.']]];
+      let i = 0, n = 0; const show = () => {
+        q('#o3').hidden = q('#t1').hidden = true; if (i === R.length) { q('#o1').innerHTML = t(`${n} of ${R.length} on the first try. Now try one in real life.`, `Đúng ${n} trên ${R.length} ngay lần đầu. Giờ thử một câu ngoài đời nhé.`); q('#o2').innerHTML = ''; return; }
+        const [s, good, bad, why] = R[i]; let first = true; q('#o1').innerHTML = `${i + 1}/${R.length}. ` + t(...s); q('#o2').innerHTML = shuffle([[good, 1], [bad, 0]]).map(([x, ok]) => `<button class="btn lite" data-ok="${ok}" style="white-space:normal">${t(...x)}</button>`).join('');
+        r.querySelectorAll('[data-ok]').forEach(b => b.onclick = () => { const ok = +b.dataset.ok; if (ok && first) n++; first = false; Sound.fx(ok ? 'yes' : 'pop'); q('#o3').hidden = false; q('#o3').className = 'msg ' + (ok ? 'good' : 'bad'); q('#o3').innerHTML = ok ? t(...why) : t('That one closes the door. Try the other.', 'Câu này đóng cửa lại rồi. Thử câu kia nhé.'); if (ok) { r.querySelectorAll('[data-ok]').forEach(x => x.disabled = true); q('#t1').hidden = false; } });
+      }; q('#t1').onclick = () => { i++; show(); }; show();
+    }
   }
 };
