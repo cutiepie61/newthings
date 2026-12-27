@@ -1,4 +1,4 @@
-// Cotton Ring: a quiz fight. Two people share one phone, or one person meets the computer. Right answers land the punches.
+// Cotton Ring: a quiz fight. Two people share one phone or one keyboard, or one person meets the computer. Right answers land the punches.
 const KIT = {
   mochi: { g: '#e2557a', g2: '#b93d60', en: 'Flying Bone', vi: 'Khúc xương bay' },
   nori: { g: '#7d8fd6', g2: '#5f70b8', en: 'Dizzy Yarn', vi: 'Cuộn len chóng mặt' },
@@ -46,8 +46,11 @@ const ringArt = `<svg class="bt-scene" viewBox="0 0 800 420" preserveAspectRatio
 <g stroke="${INK}" stroke-width="4"><rect x="84" y="238" width="24" height="112" rx="10" fill="#7d8fd6"/><rect x="692" y="238" width="24" height="112" rx="10" fill="#7d8fd6"/><circle cx="96" cy="234" r="15" fill="#ffe08a"/><circle cx="704" cy="234" r="15" fill="#ffe08a"/></g>
 <path d="M40 348q360-34 720 0 26 6 26 22v50H14v-50q0-16 26-22z" fill="#fde3e8" stroke="${INK}" stroke-width="4"/><path d="M14 388q386-30 772 0v32H14z" fill="#f3b3c4"/><g fill="#fffaf5" opacity=".8"><circle cx="400" cy="356" r="0"/><ellipse cx="400" cy="358" rx="120" ry="9"/></g></svg>`;
 
-const BT = { mode: 'cpu', a: '', b: '', from: 'well', level: 'mid', seen: [] };
-try { const o = JSON.parse(localStorage.getItem('cotton-ring') || '{}'); for (const [k, ok] of [['mode', ['cpu', 'two']], ['a', Object.keys(KIT)], ['b', Object.keys(KIT)], ['level', ['slow', 'mid', 'fast']]]) if (ok.includes(o[k])) BT[k] = o[k]; if (typeof o.from === 'string') BT.from = o.from; } catch {}
+const KEYS = [['A', 'S', 'D'], ['J', 'K', 'L']]; // on one keyboard each player has three keys: any of them claims the question, then they pick the answer
+const keyed = () => matchMedia('(hover:hover) and (pointer:fine)').matches;
+const caps = list => `<span class="caps">${list.map(k => `<kbd>${k}</kbd>`).join('')}</span>`;
+const BT = { mode: 'cpu', how: 'race', a: '', b: '', from: 'well', level: 'mid', seen: [] };
+try { const o = JSON.parse(localStorage.getItem('cotton-ring') || '{}'); for (const [k, ok] of [['mode', ['cpu', 'two']], ['how', ['race', 'turns']], ['a', Object.keys(KIT)], ['b', Object.keys(KIT)], ['level', ['slow', 'mid', 'fast']]]) if (ok.includes(o[k])) BT[k] = o[k]; if (typeof o.from === 'string') BT.from = o.from; } catch {}
 const LEVEL = { slow: [0, 'Gentle', 'Thong thả', 'no clock', 'không giờ'], mid: [30, 'Steady', 'Vừa', '30 seconds', '30 giây'], fast: [18, 'Quick', 'Nhanh', '18 seconds', '18 giây'] };
 const WELL = ['body', 'mind', 'health', 'medicine'];
 function ringPool(from) {
@@ -55,6 +58,16 @@ function ringPool(from) {
   return ids.flatMap(i => L[i].q.map((q, n) => ({ q, id: i, key: i + n })));
 }
 const kitName = k => tx(KIT[k].en, KIT[k].vi);
+
+// how a match works, in three short steps, for this device
+function howTo(short) { // short: the buttons right below already show the keys
+  const k = keyed(), duo = BT.mode === 'two', race = BT.how === 'race';
+  const steps = !duo ? [k ? tx('Click the right answer, or press', 'Nhấp câu đúng, hoặc bấm phím') + ' ' + caps([1, 2, 3]) : tx('Tap the right answer to land a punch.', 'Chạm câu đúng để ra đòn.'), tx('A wrong answer lets the computer hit you.', 'Trả lời sai thì máy đánh trả.')]
+    : [race ? tx('Read the question. When the buttons light up, press yours first to claim it.', 'Đọc câu hỏi. Khi nút sáng lên, ai bấm nút của mình trước thì được trả lời.') : tx('You answer one question each, in turn. The arrow shows whose turn it is.', 'Mỗi người trả lời một câu, lần lượt. Mũi tên chỉ tới lượt ai.'), tx('Right: you land a punch. Wrong: your friend gets a try.', 'Đúng thì ra đòn. Sai thì bạn kia được trả lời.')];
+  steps.push(tx('Three right in a row is a special move worth 2 hearts.', 'Đúng 3 lần liền là tuyệt chiêu, trừ 2 tim.'));
+  const hand = i => `<div style="--g:${KIT[BT['ab'[i]]].g}"><b>${palName(BT['ab'[i]])}</b>${caps(KEYS[i])}</div>`;
+  return `<div class="bt-how"><ol>${steps.map(x => `<li>${x}</li>`).join('')}</ol>${duo && k ? `${short ? '' : `<div class="bt-hands">${hand(0)}${hand(1)}</div>`}<p>${race ? tx('Your three keys do both jobs: press any one to claim the question, then press the one shown next to your answer.', 'Ba phím của bạn làm cả hai việc: bấm phím nào cũng được để giành câu hỏi, rồi bấm phím ghi cạnh câu bạn chọn.') : tx('Press the key shown next to your answer. Clicking works too.', 'Bấm phím ghi cạnh câu bạn chọn. Nhấp chuột cũng được.')}</p>` : ''}</div>`;
+}
 
 function battle() { // the corner: pick who fights and what about
   document.body.classList.remove('focus', 'fight'); clearInterval(gameT); $$('.conf').forEach(e => e.hidden = true);
@@ -65,11 +78,12 @@ function battle() { // the corner: pick who fights and what about
   const side = (n, who) => `<div class="bt-corner"><div class="bt-stand ${n}">${fighter(BT[n])}</div><h3>${who}: ${palName(BT[n])}</h3><small>${kitName(BT[n])}</small><div class="bt-faces" data-n="${n}" role="group" aria-label="${who}">${Object.keys(KIT).map(k => `<button type="button" data-v="${k}" aria-pressed="${BT[n] === k}" aria-label="${palName(k)}"><svg viewBox="0 -20 200 180" aria-hidden="true">${head(k, 'happy')}</svg></button>`).join('')}</div></div>`;
   const mine = ringPool('mine').length, name = k => tx(LANDS[k].en, LANDS[k].vi);
   view(`<div class="wrap bt-setup"><div class="playtop"><button class="btn lite" id="bk">${ic('back')}${tx('Games', 'Trò chơi')}</button><h1>${tx('Cotton Ring', 'Võ đài Bông')}</h1></div>
-  ${pickRow('mode', [['cpu', `<b>${tx('Me and the computer', 'Đấu với máy')}</b>`], ['two', `<b>${tx('Two people, one phone', '2 người 1 máy')}</b>`]], tx('Who plays', 'Ai chơi'))}
+  ${pickRow('mode', [['cpu', `<b>${tx('Me and the computer', 'Đấu với máy')}</b>`], ['two', `<b>${tx('Two people, one screen', '2 người chung máy')}</b>`]], tx('Who plays', 'Ai chơi'))}
+  ${BT.mode === 'two' ? `<div class="bt-how2">${pickRow('how', [['race', `<b>${tx('Race', 'Giành nhau')}</b><small>${tx('first to press', 'ai bấm trước')}</small>`], ['turns', `<b>${tx('Take turns', 'Lần lượt')}</b><small>${tx('one question each', 'mỗi người một câu')}</small>`]], tx('Who answers', 'Ai được trả lời'))}</div>` : ''}
   <div class="bt-vs">${side('a', BT.mode === 'two' ? tx('Left', 'Trái') : tx('You', 'Bạn'))}<b class="bt-x" aria-hidden="true">VS</b>${side('b', BT.mode === 'two' ? tx('Right', 'Phải') : tx('Computer', 'Máy'))}</div>
   <div class="bt-set"><div><label for="bfrom">${tx('Questions about', 'Câu hỏi về')}</label><select id="bfrom"><option value="well">${tx('Health and mind', 'Sức khỏe và tâm trí')}</option><option value="all">${tx('The whole kingdom', 'Cả vương quốc')}</option>${mine >= 10 ? `<option value="mine">${tx('Lessons I have finished', 'Bài tôi đã học')}</option>` : ''}${Object.keys(LANDS).filter(k => ringPool(k).length >= 10).map(k => `<option value="${k}">${name(k)}</option>`).join('')}</select></div>
   ${BT.mode === 'cpu' ? `<div><span class="bt-lab">${tx('Time for each question', 'Thời gian mỗi câu')}</span>${pickRow('level', Object.entries(LEVEL).map(([k, l]) => [k, `<b>${tx(l[1], l[2])}</b><small>${tx(l[3], l[4])}</small>`]), tx('Time for each question', 'Thời gian mỗi câu'))}</div>` : ''}</div>
-  <p class="bt-rule">${BT.mode === 'two' ? tx('Read the question, then hit your button first. Right answer: you land a punch. Wrong: your friend may answer. Three right in a row is a special move worth 2 hearts.', 'Đọc câu hỏi rồi bấm nút của mình trước. Đúng thì ra đòn. Sai thì bạn kia được trả lời. Đúng 3 lần liền là tuyệt chiêu, trừ 2 tim.') : tx('Right answer: you land a punch. Wrong: the computer hits you. Three right in a row is a special move worth 2 hearts.', 'Đúng thì bạn ra đòn. Sai thì máy đánh trả. Đúng 3 lần liền là tuyệt chiêu, trừ 2 tim.')}</p>
+  ${howTo()}
   <div class="bt-go"><button class="btn" id="bgo">${ic('play')}${tx('Ring the bell', 'Vào trận')}</button></div></div>`);
   $('#bk').onclick = () => location.hash = 'games'; $('#bfrom').value = BT.from; $('#bfrom').onchange = e => { BT.from = e.target.value; keep(); };
   $$('.bt-setup [data-v]').forEach(b => b.onclick = () => {
@@ -80,9 +94,9 @@ function battle() { // the corner: pick who fights and what about
 }
 
 function fight() {
-  const two2 = BT.mode === 'two', kinds = [BT.a, BT.b], secs = two2 ? 12 : LEVEL[BT.level][0], hp = [5, 5], run = [0, 0], right = [0, 0], miss = [];
+  const two2 = BT.mode === 'two', race = two2 && BT.how === 'race', keys = keyed(), kinds = [BT.a, BT.b], secs = two2 ? (race ? 12 : 25) : LEVEL[BT.level][0], hp = [5, 5], run = [0, 0], right = [0, 0], miss = [];
   const who = i => two2 ? palName(kinds[i]) : i ? tx('Computer', 'Máy') : tx('You', 'Bạn');
-  let deck = [], n = 0, cur = null, phase = '', turn = 0, tried = [], left = 0, over = false;
+  let deck = [], n = 0, cur = null, phase = '', turn = 0, tried = [], left = 0, over = false, since = 0;
   const draw = () => { // fresh questions first, long ones last because everything has to fit one screen
     if (!deck.length) { const all = shuffle(ringPool(BT.from)), len = x => x.q.en.length + x.q.a.flat().join('').length; deck = [...all.filter(x => !BT.seen.includes(x.key) && len(x) < 330), ...all.filter(x => BT.seen.includes(x.key) && len(x) < 330)]; }
     const x = deck.shift(); BT.seen = [...BT.seen.filter(k => k !== x.key), x.key].slice(-120); return x;
@@ -90,12 +104,29 @@ function fight() {
   document.body.classList.add('focus', 'fight'); $$('.conf').forEach(e => e.hidden = true); scrollTo(0, 0); Sound.fx('bell');
   const board = i => `<div class="bt-side s${i}"><b>${two2 ? '' : who(i) + ' '}<span>${palName(kinds[i])}</span></b><span class="bt-hp" id="hp${i}" role="img"></span><span class="bt-run" id="run${i}" role="img"></span></div>`;
   view(`<div class="bt-fight"><div class="bt-top"><button class="round" id="bq" aria-label="${tx('Leave the match', 'Rời trận')}">${ic('x')}</button>${board(0)}${board(1)}</div>
-  <div class="bt-ring" id="ring">${ringArt}<div class="bt-f l" id="f0">${fighter(kinds[0])}</div><div class="bt-f r" id="f1"><div class="flip-x">${fighter(kinds[1])}</div></div><div class="bt-fx" id="bfx"></div><div class="bt-call" id="call"></div></div>
+  <div class="bt-ring" id="ring">${ringArt}<div class="bt-f l" id="f0">${fighter(kinds[0])}</div><div class="bt-f r" id="f1"><div class="flip-x">${fighter(kinds[1])}</div></div><div class="bt-fx" id="bfx"></div><div class="bt-call" id="call"></div><div class="bt-cue" id="cue"></div></div>
   <div class="bt-q" id="bq0"></div><div class="bt-bar" id="bar"></div><p class="bt-sr" role="status" id="bsay"></p></div>`);
   const heart = on => `<svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21C3 14 1 10 1 7a5.6 5.6 0 0 1 11-2 5.6 5.6 0 0 1 11 2c0 3-2 7-11 14z" fill="${on ? '#e2557a' : 'transparent'}" stroke="${on ? '#a93357' : 'currentColor'}" stroke-width="1.8" ${on ? '' : 'opacity=".45"'}/></svg>`;
   const scores = () => [0, 1].forEach(i => { $('#hp' + i).innerHTML = [0, 1, 2, 3, 4].map(j => heart(j < hp[i])).join(''); $('#hp' + i).setAttribute('aria-label', tx(`${who(i)}: ${hp[i]} hearts`, `${who(i)}: ${hp[i]} tim`)); $('#run' + i).style.visibility = !two2 && i ? 'hidden' : ''; $('#run' + i).innerHTML = [0, 1, 2].map(j => `<i class="${j < run[i] ? 'on' : ''}"></i>`).join(''); $('#run' + i).setAttribute('aria-label', tx(`${run[i]} of 3 for the special move`, `${run[i]} trên 3 để ra tuyệt chiêu`)); });
   const alive = () => $('#ring') && !over, say = m => { if ($('#bsay')) $('#bsay').textContent = m; };
   const face = (i, mood) => { const e = $('#f' + i); if (e) (i ? e.firstElementChild : e).innerHTML = fighter(kinds[i], mood); };
+  // whose turn it is: a sign above the ring, an arrow over the fighter, their name lit up, and the other one dimmed
+  const cue = (text, i = -1) => {
+    if (!$('#cue')) return; $('#cue').innerHTML = text ? `<b${i < 0 ? '' : ` class="s${i}" style="--g:${KIT[kinds[i]].g}"`}>${text}</b>` : '';
+    [0, 1].forEach(j => { $('#f' + j).style.setProperty('--g', KIT[kinds[j]].g); $('#f' + j).classList.toggle('on', i === j); $('#f' + j).classList.toggle('off', two2 && i === 1 - j); const b = $('.bt-side.s' + j); b.style.setProperty('--g', KIT[kinds[j]].g); b.classList.toggle('on', i === j); });
+  };
+  const mark = i => $$('#bq0 .opt > i').forEach((e, j) => { e.textContent = i >= 0 && two2 && keys ? KEYS[i][j] : j + 1; e.classList.toggle('mine', i >= 0 && two2); if (i >= 0) e.style.setProperty('--g', KIT[kinds[i]].g); });
+  const buttons = (label, off) => [0, 1].map(i => `<button class="bt-buzz s${i}" data-b="${i}" style="--g:${KIT[kinds[i]].g};--g2:${KIT[kinds[i]].g2}" ${off ? 'disabled' : ''}><span><b>${palName(kinds[i])}</b><small>${label}</small></span>${keys ? caps(KEYS[i]) : ''}</button>`);
+  const press = f => $$('.bt-buzz').forEach(b => { const go = e => { e.preventDefault(); f(+b.dataset.b); }; b.onpointerdown = go; b.onclick = go; });
+  let set = [];
+  function ready() { // both players press once, so each one knows which button is theirs
+    phase = 'ready'; set = []; cue(tx('Press your own button', 'Bấm nút của mình đi'));
+    $('#bq0').innerHTML = `<div class="bt-in bt-ready"><h2>${tx('Ready?', 'Sẵn sàng chưa?')}</h2>${howTo(true)}</div>`; $('#bar').innerHTML = buttons(tx('I am ready', 'Mình sẵn sàng')).join(''); press(join);
+  }
+  function join(i) {
+    if (phase !== 'ready' || set.includes(i)) return; set.push(i); Sound.fx(i ? 'meow' : 'woof'); const b = $(`[data-b="${i}"]`); b.classList.add('in'); $('small', b).textContent = tx('Ready!', 'Đã sẵn sàng!'); face(i, 'happy');
+    if (set.length < 2) return cue(tx(`Waiting for ${palName(kinds[1 - i])}`, `Đang chờ ${palName(kinds[1 - i])}`)); phase = 'busy'; Sound.fx('bell'); setTimeout(() => alive() && ask1(), 700);
+  }
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const stop = () => clearInterval(gameT);
   const clockRun = () => { stop(); if (!secs) return; left = secs; const line = $('#tm'); if (!line) return; let was = performance.now(); const tick = () => { const now = performance.now(); if (!document.hidden) left -= Math.min(.5, (now - was) / 1000); was = now; line.style.transform = `scaleX(${Math.max(0, left / secs)})`; line.classList.toggle('low', left < 5); const s = $('#ts'); if (s) s.textContent = Math.max(0, Math.ceil(left)); if (left <= 0) { stop(); answer(-1); } }; tick(); gameT = setInterval(tick, 100); };
@@ -105,20 +136,21 @@ function fight() {
     const order = shuffle(cur.q.a.map((_, i) => i));
     $('#bq0').innerHTML = `<div class="bt-in"><h2><span class="bt-no">${tx('Question', 'Câu')} ${n}</span>${two(esc(cur.q.en), esc(cur.q.vi))}</h2><div class="opts">${order.map((i, j) => `<button class="opt" data-a="${i}"><i aria-hidden="true">${j + 1}</i><span>${cur.q.a[i][0] === cur.q.a[i][1] ? esc(cur.q.a[i][0]) : two(esc(cur.q.a[i][0]), esc(cur.q.a[i][1] || cur.q.a[i][0]))}</span></button>`).join('')}</div></div>`;
     $$('#bq0 .opt').forEach(b => b.onclick = () => answer(+b.dataset.a)); $('#bq0').scrollTop = 0;
-    if (two2) {
-      phase = 'read'; $('#bq0').classList.add('locked');
-      $('#bar').innerHTML = `<button class="bt-buzz s0" data-b="0" disabled><b>${palName(kinds[0])}</b><small>${tx('Read first', 'Đọc đã')}</small></button><button class="bt-pass" id="pass" disabled>${tx('Both<br>skip', 'Cùng<br>bỏ qua')}</button><button class="bt-buzz s1" data-b="1" disabled><b>${palName(kinds[1])}</b><small>${tx('Read first', 'Đọc đã')}</small></button>`;
-      for (const [i, k] of kinds.entries()) $(`[data-b="${i}"]`).style.setProperty('--g', KIT[k].g), $(`[data-b="${i}"]`).style.setProperty('--g2', KIT[k].g2);
-      const mine = n; setTimeout(() => { if (!alive() || n !== mine || phase !== 'read') return; phase = 'buzz'; $$('#bar button').forEach(b => b.disabled = false); $$('.bt-buzz small').forEach(s => s.textContent = tx('I know!', 'Tôi biết!')); Sound.fx('pop'); }, 1600);
-      $$('.bt-buzz').forEach(b => { const go = e => { e.preventDefault(); buzz(+b.dataset.b); }; b.onpointerdown = go; b.onclick = go; }); $('#pass').onclick = () => reveal(tx('Nobody took this one', 'Câu này không ai nhận'));
-    } else { phase = 'answer'; $('#bq0').classList.remove('locked'); $('#bar').innerHTML = secs ? timer(tx('Your turn: pick an answer', 'Lượt bạn: chọn một câu')) : `<p class="bt-hint">${tx('Take your time. Tap the right answer to punch.', 'Cứ thong thả. Chạm câu đúng để ra đòn.')}</p>`; clockRun(); }
+    if (two2 && !race) { const i = (n - 1) % 2; take(i, tx(`${palName(kinds[i])}, pick an answer`, `${palName(kinds[i])} chọn một câu nhé`)); }
+    else if (two2) {
+      phase = 'read'; $('#bq0').classList.add('locked'); cue(tx('Read the question', 'Đọc câu hỏi đã'));
+      const b = buttons(tx('Wait...', 'Chờ chút...'), true), read = Math.min(3600, Math.max(1600, 700 + $('#bq0 h2').innerText.length * 16));
+      $('#bar').innerHTML = b[0] + `<button class="bt-pass" id="pass" disabled>${tx('Both<br>skip', 'Cùng<br>bỏ qua')}${keys ? `<kbd>${tx('Space', 'Cách')}</kbd>` : ''}</button>` + b[1]; $('#bar').style.setProperty('--rd', read + 'ms');
+      const mine = n; setTimeout(() => { if (!alive() || n !== mine || phase !== 'read') return; phase = 'buzz'; $$('#bar button').forEach(b => b.disabled = false); $$('.bt-buzz small').forEach(s => s.textContent = tx('I know!', 'Tôi biết!')); cue(tx('Who knows? Press first!', 'Ai biết? Bấm trước!')); Sound.fx('pop'); }, read);
+      press(buzz); $('#pass').onclick = () => reveal(tx('Nobody took this one', 'Câu này không ai nhận'));
+    } else { phase = 'answer'; $('#bq0').classList.remove('locked'); cue(tx('Your turn', 'Lượt của bạn'), 0); $('#bar').innerHTML = secs ? timer(keys ? tx('Click an answer, or press', 'Nhấp một câu, hoặc bấm') + ' ' + caps([1, 2, 3]) : tx('Pick an answer', 'Chọn một câu')) : `<p class="bt-hint">${tx('Take your time. Tap the right answer to punch.', 'Cứ thong thả. Chạm câu đúng để ra đòn.')}</p>`; clockRun(); }
     fit();
   }
-  const timer = text => `<div class="bt-timer"><p>${text}${secs ? ` <b id="ts" aria-hidden="true">${secs}</b>` : ''}</p>${secs ? '<div class="bt-time"><i id="tm"></i></div>' : ''}</div>`;
-  function take(i, text) { turn = i; phase = 'answer'; $('#bq0').classList.remove('locked'); $('#bar').innerHTML = timer(text); $('#bar').firstElementChild.style.setProperty('--g', KIT[kinds[i]].g); $('#bar').firstElementChild.classList.add('s' + i); say(text); clockRun(); }
+  const timer = text => `<div class="bt-timer"><p><span>${text}</span>${secs ? ` <b id="ts" aria-hidden="true">${secs}</b>` : ''}</p>${secs ? '<div class="bt-time"><i id="tm"></i></div>' : ''}</div>`;
+  function take(i, text) { turn = i; phase = 'answer'; since = performance.now(); mark(i); cue(tx(`${palName(kinds[i])}'s turn`, `Lượt của ${palName(kinds[i])}`), i); $('#bq0').classList.remove('locked'); $('#bar').innerHTML = timer(text + (keys ? ' ' + caps(KEYS[i]) : '')); $('#bar').firstElementChild.style.setProperty('--g', KIT[kinds[i]].g); $('#bar').firstElementChild.classList.add('s' + i); say(text); clockRun(); }
   function buzz(i) { if (phase !== 'buzz') return; Sound.fx(i ? 'meow' : 'woof'); take(i, tx(`${palName(kinds[i])}, pick an answer`, `${palName(kinds[i])} trả lời đi`)); $('#f' + i).animate?.([{ transform: 'translateY(0)' }, { transform: 'translateY(-12%)' }, { transform: 'translateY(0)' }], calm ? 0 : 260); }
   async function answer(a) {
-    if (phase !== 'answer' || !alive()) return; phase = 'busy'; stop(); const i = turn, b = $(`#bq0 .opt[data-a="${a}"]`);
+    if (phase !== 'answer' || !alive()) return; phase = 'busy'; stop(); cue(''); const i = turn, b = $(`#bq0 .opt[data-a="${a}"]`);
     if (a === 0) { b.classList.add('yes'); right[i]++; run[i]++; const big = run[i] === 3; if (big) run[i] = 0; $('#bar').innerHTML = `<p class="bt-hint">${big ? kitName(kinds[i]) + '!' : tx('Right!', 'Chính xác!')}</p>`; scores(); if (tried.length) note(); await hit(i, big); return after(big ? tx(`${who(i)} used ${kitName(kinds[i])}: 2 hearts`, `${who(i)} tung ${kitName(kinds[i])}: trừ 2 tim`) : tx(`${who(i)} landed a punch`, `${who(i)} ra đòn trúng`)); }
     run[i] = 0; scores(); tried.push(i); Sound.fx('no'); if (b) { b.classList.add('no'); b.disabled = true; }
     if (two2 && tried.length < 2) { const o = 1 - i; return take(o, a < 0 ? tx(`Time is up. ${palName(kinds[o])}, your chance`, `Hết giờ. Tới lượt ${palName(kinds[o])}`) : tx(`Not that one. ${palName(kinds[o])}, your chance`, `Chưa đúng. Tới lượt ${palName(kinds[o])}`)); }
@@ -127,7 +159,7 @@ function fight() {
     await hit(1, false); after(a < 0 ? tx('Time ran out, and the computer hit you', 'Hết giờ, máy đánh trúng bạn') : tx('Not quite. The computer hit you', 'Chưa đúng. Máy đánh trúng bạn'));
   }
   const note = () => { if (!miss.includes(cur)) miss.push(cur); }, show = () => $('#bq0 .opt[data-a="0"]')?.classList.add('yes');
-  function reveal(text) { if (phase !== 'buzz') return; phase = 'busy'; $('#bq0').classList.remove('locked'); note(); show(); after(text); }
+  function reveal(text) { if (phase !== 'buzz') return; phase = 'busy'; cue(''); $('#bq0').classList.remove('locked'); note(); show(); after(text); }
   function after(text) {
     if (!$('#ring')) return; show(); say(text); phase = 'done'; const end = hp[0] <= 0 || hp[1] <= 0; if (end) over = true;
     $('#bar').innerHTML = `<p class="bt-hint">${text}</p><button class="btn" id="bn">${end ? tx('See the result', 'Xem kết quả') : tx('Next', 'Câu tiếp')}</button>`; $('#bn').onclick = () => end ? result() : ask1(); $('#bn').focus({ preventScroll: true });
@@ -155,10 +187,17 @@ function fight() {
     scrollTo(0, 0); $('#ra').onclick = fight; $('#rc').onclick = () => { battle(); scrollTo(0, 0); }; $('#rg').onclick = () => location.hash = 'games';
   }
   $('#bq').onclick = () => { over = true; battle(); scrollTo(0, 0); };
-  fight.key = e => { const b = { a: 0, l: 1 }[e.key.toLowerCase()]; if (b !== undefined && phase === 'buzz') buzz(b); else if (/^[123]$/.test(e.key) && phase === 'answer') $$('#bq0 .opt')[e.key - 1]?.click(); };
+  fight.key = e => { // physical keys, so a Vietnamese typing tool that is switched on changes nothing
+    if (e.repeat) return; const k = e.code.replace(/^(Key|Digit|Numpad)/, ''), i = KEYS.findIndex(x => x.includes(k));
+    if (two2 && i >= 0) {
+      if (phase === 'ready') join(i); else if (phase === 'buzz') buzz(i);
+      else if (phase === 'answer' && i !== turn) $('#cue b')?.animate?.([{ transform: 'none' }, { transform: 'scale(1.15)' }, { transform: 'none' }], calm ? 0 : 260);
+      else if (phase === 'answer' && performance.now() - since > 350) $$('#bq0 .opt')[KEYS[i].indexOf(k)]?.click(); // a double press must not answer by accident
+    } else if (k === 'Space' && phase === 'buzz') { e.preventDefault(); $('#pass').click(); } else if (!two2 && /^[123]$/.test(k) && phase === 'answer') $$('#bq0 .opt')[k - 1]?.click();
+  };
   addEventListener('resize', fit); addEventListener('keydown', ringKeys); // adding the same listener twice does nothing
-  scores(); ask1();
+  scores(); if (two2) ready(); else ask1();
 }
 // shrink the words a little when a long question would not fit the screen
 function fit() { const f = $('.bt-fight'), q = $('#bq0'); if (!f || !q) return; f.classList.remove('tight', 'tighter'); for (const c of ['tight', 'tighter']) if (q.scrollHeight > q.clientHeight + 1) f.classList.add(c); }
-function ringKeys(e) { if ($('.bt-fight') && !e.metaKey && !e.ctrlKey && !e.altKey) fight.key?.(e); } // on a computer: A and L are the two buttons, 1 to 3 pick an answer
+function ringKeys(e) { if ($('.bt-fight') && !e.metaKey && !e.ctrlKey && !e.altKey) fight.key?.(e); }

@@ -11,6 +11,7 @@ v|glucagon|glucagon|A hormone that raises blood sugar|Hormone làm tăng đườ
 q|What does glucagon do between meals?|Glucagon làm gì giữa các bữa ăn?|Tells the liver to release glucose ~ Bảo gan thả glucose ra|Tells the cells to store glucose ~ Bảo tế bào cất glucose|Tells the stomach to empty ~ Bảo dạ dày trống nhanh
 q|Where is most glycogen kept?|Phần lớn glycogen nằm ở đâu?|In the muscles ~ Trong cơ|In the brain ~ Trong não|In the blood ~ Trong máu
 r|When could you fit a ten minute walk after a meal?|Bạn có thể xen mười phút đi bộ sau bữa ăn nào?
+u|OpenStax: chemical digestion and absorption|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look
 u|StatPearls: Physiology, Metabolism|https://www.ncbi.nlm.nih.gov/books/NBK546690/
 u|OpenStax: metabolism review|https://openstax.org/books/anatomy-and-physiology-2e/pages/24-chapter-review
 
@@ -25,6 +26,7 @@ v|unsaturated fat|chất béo không bão hòa|Fat with bent tails, common in fi
 q|Why does fat need bile?|Vì sao chất béo cần mật?|Fat does not mix with water ~ Mỡ không hòa với nước|Fat is too cold to digest ~ Mỡ quá lạnh để tiêu hóa|Fat has no energy without it ~ Thiếu mật thì mỡ không có năng lượng
 q|Which swap helps lower LDL?|Đổi món nào giúp giảm LDL?|Butter for olive oil ~ Đổi bơ sang dầu ô liu|Olive oil for butter ~ Đổi dầu ô liu sang bơ|Fish for sausage ~ Đổi cá sang xúc xích
 r|Which one fat in your kitchen could you swap this week?|Tuần này bạn có thể đổi loại dầu mỡ nào trong bếp?
+u|OpenStax: chemical digestion and absorption|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look
 u|NIDDK: your digestive system and how it works|https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
 u|American Heart Association: facts on fats|https://www.heart.org/en/-/media/AHA/H4GM/PDF-Files/FatsInfographic_EatSmart.pdf?sc_lang=en
 
@@ -52,6 +54,7 @@ v|dehydration|mất nước|When the body loses more water than it takes in|Khi 
 q|What did the 2015 review say about detox diets?|Bài tổng quan 2015 nói gì về chế độ thải độc?|No convincing proof they remove toxins ~ Không có bằng chứng thuyết phục là loại được độc|They work after three days ~ Có tác dụng sau ba ngày|They work only with green tea ~ Chỉ có tác dụng với trà xanh
 q|Your doctor asks about medicines. What should you mention?|Bác sĩ hỏi về thuốc. Bạn nên kể gì?|Pills, herbs and supplements ~ Thuốc, thảo dược và thực phẩm bổ sung|Only prescription pills ~ Chỉ thuốc kê đơn|Only what you took today ~ Chỉ những gì uống hôm nay
 r|Which herb or supplement at home have you never told a doctor about?|Ở nhà có loại lá hay viên bổ sung nào bạn chưa từng kể với bác sĩ?
+u|Merck Manual: the liver|https://www.merckmanuals.com/home/liver-and-gallbladder-disorders/biology-of-the-liver-and-gallbladder/liver
 u|NCCIH: detoxes and cleanses|https://nccih.nih.gov/health/detoxes-cleanses
 u|LiverTox: herbal and dietary supplements|https://www.ncbi.nlm.nih.gov/books/NBK548441/
 
@@ -67,6 +70,8 @@ q|What is the main danger of diarrhea?|Nguy hiểm chính của tiêu chảy là
 q|An adult has had diarrhea for three days. What now?|Một người lớn tiêu chảy ba ngày rồi. Giờ sao?|See a doctor ~ Đi khám|Wait a full week ~ Chờ đủ một tuần|Stop drinking water ~ Ngưng uống nước
 r|Do you have a packet of rehydration salts at home?|Nhà bạn có sẵn gói bù nước điện giải chưa?
 u|NIDDK: diarrhea, symptoms and causes|https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes
+u|Mayo Clinic: how long digestion takes|https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340
+u|OpenStax: chemical digestion and absorption|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look
 u|NIDDK: how the digestive system works|https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
 
 @med34|Low blood sugar: shaky, sweaty, foggy|Hạ đường huyết: run, vã mồ hôi, lơ mơ
@@ -246,4 +251,30 @@ r|Which health account do you follow, and who is behind it?|Bạn đang theo dõ
 u|MedlinePlus: evaluating health information|https://medlineplus.gov/evaluatinghealthinformation.html
 u|HKS Misinformation Review: lateral reading in college courses|https://pmc.ncbi.nlm.nih.gov/articles/PMC8012470
 u|FTC: does your health app protect your sensitive info?|https://www.consumer.ftc.gov/blog/2021/01/does-your-health-app-protect-your-sensitive-info
+
+@med47|What is a protein made of?|Protein được làm từ gì?
+s|Look at an egg, a hair and a muscle. They seem to have nothing in common. Yet all three are full of protein, and every protein is built from the same small set of beads.|Hãy nhìn quả trứng, sợi tóc và bắp cơ. Chúng chẳng có vẻ gì giống nhau. Vậy mà cả ba đều đầy protein, và protein nào cũng xây từ cùng một bộ hạt nhỏ.
+s|Each bead is an amino acid. In the middle sits a carbon. Around it are a hydrogen, an amino group, a carboxyl group and a side chain called R. Only R changes from bead to bead.|Mỗi hạt là một axit amin. Ở giữa là một carbon. Quanh nó là hydro, nhóm amino, nhóm carboxyl và một chuỗi bên gọi là R. Từ hạt này sang hạt khác, chỉ R thay đổi.
+s|Two beads joined make a dipeptide, three a tripeptide, many a polypeptide. The link is a peptide bond. Then the chain folds, and the folded shape decides what the protein can do.|Hai hạt nối nhau là dipeptide, ba hạt là tripeptide, nhiều hạt là polypeptide. Mối nối gọi là liên kết peptide. Rồi chuỗi cuộn lại, và hình cuộn ấy quyết định protein làm được gì.
+s|There are 20 kinds of beads. Nine are essential, which means your body cannot make enough of them, so they have to come from food. Eating different protein foods makes it easier to collect all nine.|Có 20 loại hạt. Chín loại là thiết yếu, nghĩa là cơ thể không tự làm đủ, nên phải lấy từ thức ăn. Ăn nhiều nguồn đạm khác nhau giúp gom đủ chín loại dễ hơn.
+v|peptide bond|liên kết peptide|The link between two amino acids|Mối nối giữa hai axit amin
+v|side chain|chuỗi bên|The part that differs between amino acids|Phần khác nhau giữa các axit amin
+v|essential amino acid|axit amin thiết yếu|A bead your body must get from food|Loại hạt cơ thể phải lấy từ thức ăn
+q|Which part makes one amino acid different from another?|Phần nào khiến axit amin này khác axit amin kia?|The side chain, R ~ Chuỗi bên, R|The central carbon ~ Carbon trung tâm|The amino group ~ Nhóm amino
+q|Egg white turns solid when cooked. What happened?|Lòng trắng trứng đông lại khi chín. Chuyện gì đã xảy ra?|Its proteins lost their shape ~ Protein của nó mất hình dạng|Its proteins became sugar ~ Protein của nó thành đường|New amino acids were made ~ Axit amin mới được tạo ra
+r|Which two protein foods did you eat this week?|Tuần này bạn đã ăn hai món đạm nào?
+u|Nutrition: Science and Everyday Application, protein structure|https://openoregon.pressbooks.pub/nutritionscience2e/chapter/6a-protein-structure/
+
+@med48|How does protein get into your blood?|Protein vào máu bằng cách nào?
+s|A bite of fish cannot slip into your blood as fish. The knot has to be opened, then cut, then cut again, until the pieces are small enough to cross a wall.|Một miếng cá không thể chui vào máu dưới dạng cá. Cái nút phải được mở ra, rồi cắt, rồi cắt nữa, tới khi mảnh đủ nhỏ để đi qua một bức tường.
+s|In the mouth, teeth only crush. In the stomach, acid unfolds the protein, and an enzyme called pepsin cuts it into shorter chains.|Trong miệng, răng chỉ nghiền. Trong dạ dày, axit làm protein bung ra, và enzyme tên pepsin cắt nó thành những chuỗi ngắn hơn.
+s|In the small intestine, the pancreas sends its own scissors: trypsin, chymotrypsin and carboxypeptidase. More enzymes sit on the wall itself and finish the job.|Ở ruột non, tuyến tụy gửi tới bộ kéo riêng: trypsin, chymotrypsin và carboxypeptidase. Trên chính thành ruột còn có enzyme khác cắt nốt.
+s|Single amino acids go through the gut cells. So do pairs and triplets, which are split inside the cell. Then single amino acids ride the portal vein to the liver.|Axit amin đơn đi qua tế bào ruột. Hạt đôi và hạt ba cũng vào được, rồi được tách ra bên trong tế bào. Sau đó axit amin đơn theo tĩnh mạch cửa tới gan.
+v|pepsin|pepsin|A stomach enzyme that cuts protein|Enzyme trong dạ dày cắt protein
+v|absorption|hấp thu|Moving nutrients from the gut into the body|Đưa dưỡng chất từ ruột vào cơ thể
+v|portal vein|tĩnh mạch cửa|The vein from the gut to the liver|Tĩnh mạch từ ruột tới gan
+q|What does stomach acid do to protein?|Axit dạ dày làm gì với protein?|It unfolds the chain ~ Làm chuỗi bung ra|It turns it into fat ~ Đổi nó thành mỡ|It glues the beads together ~ Dán các hạt lại
+q|A dipeptide enters a gut cell. What usually happens next?|Một dipeptide vào tế bào ruột. Thường thì sau đó sao?|It is split into single beads ~ Nó được tách thành hạt đơn|It goes back to the stomach ~ Nó quay lại dạ dày|It is stored in the cell wall ~ Nó được cất ở thành tế bào
+r|Explain the four stops to a friend in four short sentences.|Kể bốn trạm này cho một người bạn bằng bốn câu ngắn.
+u|OpenStax: chemical digestion and absorption|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look
 `);
