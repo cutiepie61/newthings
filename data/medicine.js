@@ -1,7 +1,7 @@
 // Medical Corner: short general lessons across many areas of medicine. General education, not a diagnosis.
 window.WARDS = [
   ['Sugar and energy', 'Đường và năng lượng', ['med1', 'med2', 'med3']], ['Belly', 'Bụng', ['med4', 'med5']], ['Blood, heart and kidneys', 'Máu, tim và thận', ['med6', 'med7', 'med8']],
-  ['Hormones and periods', 'Nội tiết và kinh nguyệt', ['med9', 'med10']], ['Head, ears and teeth', 'Đầu, tai và răng', ['med11', 'med12', 'med13']], ['Skin, back and breath', 'Da, lưng và hơi thở', ['med14', 'med15', 'med16']], ['Infections, medicine and doctors', 'Nhiễm trùng, thuốc và bác sĩ', ['med17', 'med18']]];
+  ['Hormones and periods', 'Nội tiết và kinh nguyệt', ['med9', 'med10']], ['Head, ears and teeth', 'Đầu, tai và răng', ['med11', 'med12', 'med13']], ['Skin, back and breath', 'Da, lưng và hơi thở', ['med14', 'med15', 'med16']], ['Mind and mood', 'Tâm trí và tâm trạng', ['med19', 'med20', 'med21', 'med22']], ['When the guards get confused', 'Khi hệ miễn dịch nhầm lẫn', ['med23', 'med24', 'med25']], ['Nerves and back', 'Dây thần kinh và lưng', ['med26', 'med27', 'med28']], ['Infections, medicine and doctors', 'Nhiễm trùng, thuốc và bác sĩ', ['med17', 'med18']]];
 (window.LESSONS = window.LESSONS || []).push(String.raw`
 @med1|What is sugar made of?|Đường cấu tạo từ gì?|sugar
 s|The smallest sugars are single rings. Two of them, glucose and fructose, have exactly the same atoms: 6 carbon, 12 hydrogen, 6 oxygen. Only the arrangement differs.|Đường nhỏ nhất là những vòng đơn. Hai trong số đó, glucose và fructose, có y hệt số nguyên tử: 6 cacbon, 12 hydro, 6 oxy. Chỉ cách sắp xếp là khác.
@@ -252,4 +252,135 @@ r|If you had ten minutes with a doctor tomorrow, what would you ask first?|Nếu
 u|FDA: do not overuse acetaminophen|https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen
 u|CDC: antibiotic do's and don'ts|https://www.cdc.gov/antibiotic-use/about/index.html
 u|MedlinePlus: make the most of your doctor visit|https://medlineplus.gov/ency/patientinstructions/000860.htm
+
+@med19|Depression is not laziness|Trầm cảm không phải là lười
+s|Everyone has sad days. Depression is different: a low mood, or no interest in anything, most of the day, nearly every day, for at least two weeks.|Ai cũng có ngày buồn. Trầm cảm thì khác: buồn bã, hoặc chẳng còn hứng thú với gì, gần như cả ngày, gần như mỗi ngày, trong ít nhất hai tuần.
+s|It can also look like poor sleep, no appetite, heavy tiredness, trouble thinking, or being easily angry. In severe depression, even a shower can feel like climbing a hill.|Nó cũng có thể trông như mất ngủ, chán ăn, mệt rã rời, khó suy nghĩ, hay dễ cáu. Khi trầm cảm nặng, chỉ đi tắm thôi cũng như leo dốc.
+s|It is treatable, also when it is severe. Talking therapy, medicine, or both can help. Medicines often take 4 to 8 weeks, and sleep or appetite may improve before mood does. When the first ones fail, there are others.|Bệnh chữa được, kể cả khi nặng. Trị liệu trò chuyện, thuốc, hoặc cả hai đều có thể giúp. Thuốc thường cần 4 đến 8 tuần, và giấc ngủ hay sự thèm ăn có thể khá lên trước tâm trạng. Nếu cách đầu chưa hợp, vẫn còn cách khác.
+s|If thoughts of dying or of hurting yourself come, tell someone now. In the US, call or text 988 at any hour. In danger, call 911 there, or 115 in Vietnam. You do not have to be sure it is "serious enough".|Nếu xuất hiện ý nghĩ về cái chết hay làm đau mình, hãy nói với ai đó ngay. Ở Mỹ, gọi hoặc nhắn 988 bất cứ giờ nào. Khi nguy hiểm, gọi 911 ở Mỹ, hoặc 115 ở Việt Nam. Bạn không cần chắc chắn là nó "đủ nặng".
+v|depression|trầm cảm|A treatable illness of mood, energy and interest|Bệnh chữa được, ảnh hưởng tâm trạng, sức lực và hứng thú
+v|therapy|trị liệu tâm lý|Treatment through guided talking and practice|Điều trị bằng trò chuyện và luyện tập có hướng dẫn
+v|appetite|sự thèm ăn|The wish to eat|Cảm giác muốn ăn
+q|How long do the signs last before doctors think of depression?|Dấu hiệu kéo dài bao lâu thì bác sĩ nghĩ tới trầm cảm?|At least two weeks ~ Ít nhất hai tuần|One bad afternoon ~ Một buổi chiều tệ|Exactly a year ~ Đúng một năm
+q|The medicine has not helped after five days. What is fair to think?|Uống thuốc năm ngày chưa đỡ. Nghĩ sao cho đúng?|It often needs weeks, so ask the doctor ~ Thuốc thường cần vài tuần, hỏi bác sĩ nhé|Nothing will ever help ~ Chẳng gì giúp được|Take ten at once ~ Uống mười viên một lúc
+r|Who could you send one honest sentence to on a hard day?|Vào một ngày khó khăn, bạn có thể gửi một câu thật lòng cho ai?
+u|National Institute of Mental Health: depression|https://www.nimh.nih.gov/health/publications/depression
+
+@med20|When worry will not switch off|Khi nỗi lo không chịu tắt
+s|Anxiety is an alarm. It is useful before a road or an exam. In an anxiety disorder the alarm keeps ringing for six months or more and gets in the way of daily life.|Lo âu là một cái chuông báo. Nó hữu ích khi qua đường hay trước kỳ thi. Trong rối loạn lo âu, chuông cứ reo từ sáu tháng trở lên và cản trở đời sống hằng ngày.
+s|It has several shapes. Constant worry about ordinary things. Fear of being judged by people. Or panic attacks: sudden minutes of pounding heart and short breath that can feel like a heart attack.|Nó có nhiều dạng. Lo liên tục về những chuyện thường ngày. Sợ bị người khác đánh giá. Hay cơn hoảng loạn: vài phút bất ngờ tim đập dồn, hụt hơi, có thể giống như đau tim.
+s|The body joins in: tight muscles, headaches, a bad stomach, poor sleep. So people often see many doctors before anyone asks about worry.|Cơ thể cũng lên tiếng: cơ căng, nhức đầu, đau bụng, ngủ kém. Nên nhiều người đi khám khắp nơi trước khi có ai hỏi tới nỗi lo.
+s|Treatment usually helps. Cognitive behavioral therapy teaches new ways to answer the alarm, and medicine helps some people. New chest pain still deserves a doctor or an emergency call.|Điều trị thường có ích. Liệu pháp nhận thức hành vi dạy cách mới để đáp lại chuông báo, và thuốc giúp được một số người. Nếu mới bị đau ngực, vẫn nên đi khám hoặc gọi cấp cứu.
+v|anxiety|lo âu|Worry or fear about what may happen|Nỗi lo hay sợ về điều có thể xảy ra
+v|panic attack|cơn hoảng loạn|A sudden wave of strong fear in the body|Đợt sợ hãi dữ dội ập đến trong cơ thể
+v|disorder|chứng rối loạn|A health problem that disturbs normal life|Vấn đề sức khỏe làm xáo trộn cuộc sống
+q|When does worry become a disorder?|Khi nào nỗi lo thành rối loạn?|It lasts for months and blocks daily life ~ Kéo dài nhiều tháng và cản trở cuộc sống|It happens before an exam ~ Có trước kỳ thi|It comes once ~ Chỉ đến một lần
+q|What does cognitive behavioral therapy teach?|Liệu pháp nhận thức hành vi dạy điều gì?|New ways to respond to fear ~ Cách mới để đáp lại nỗi sợ|How to never feel fear ~ Cách không bao giờ sợ|How to sleep all day ~ Cách ngủ cả ngày
+r|What does your body do first when you are worried?|Khi bạn lo, cơ thể bạn phản ứng ở đâu trước tiên?
+u|NIH News in Health: understanding anxiety disorders|https://newsinhealth.nih.gov/2016/03/understanding-anxiety-disorders
+
+@med21|Borderline personality disorder: feelings without skin|Rối loạn nhân cách ranh giới: cảm xúc không có lớp da
+s|Imagine feelings with no skin over them. A late reply can hurt like being left forever. People with borderline personality disorder, or BPD, often feel this strongly and this fast.|Hãy tưởng tượng cảm xúc không có lớp da che. Một tin nhắn trả lời trễ có thể đau như bị bỏ rơi mãi mãi. Người có rối loạn nhân cách ranh giới (BPD) thường cảm nhận mạnh và nhanh như vậy.
+s|Signs can include quick mood swings, fear of being left, an unsteady sense of who you are, emptiness, strong anger, and sometimes hurting oneself. Only a professional can put these together.|Dấu hiệu có thể gồm tâm trạng đổi nhanh, sợ bị bỏ rơi, không chắc mình là ai, trống rỗng, giận dữ mạnh, và đôi khi tự làm đau mình. Chỉ người có chuyên môn mới ghép được các dấu hiệu này.
+s|Nobody chooses it. Family history, the brain and hard experiences may all play a part, and none of them alone decides it. "Manipulative" is a label that usually hides pain.|Không ai chọn mắc bệnh này. Tiền sử gia đình, não bộ và những trải nghiệm khó khăn đều có thể góp phần, và không điều nào một mình quyết định. Chữ "thao túng" là cái nhãn thường che mất nỗi đau.
+s|There is good news. A therapy called DBT was made for it. It teaches noticing, calming strong feelings and keeping relationships steady. With treatment, many people have fewer and milder symptoms over time.|Có tin vui. Liệu pháp DBT được tạo ra cho chính bệnh này. Nó dạy cách nhận biết, làm dịu cảm xúc mạnh và giữ các mối quan hệ vững hơn. Khi được điều trị, nhiều người dần ít triệu chứng hơn và nhẹ hơn.
+v|personality|nhân cách|A person's usual way of feeling and acting|Cách cảm và cách làm quen thuộc của một người
+v|abandonment|sự bị bỏ rơi|Being left by someone you need|Bị người mình cần rời bỏ
+v|stigma|sự kỳ thị|Unfair shame attached to a condition|Sự xấu hổ bất công gắn vào một căn bệnh
+q|What was DBT made for?|DBT được tạo ra cho bệnh nào?|Borderline personality disorder ~ Rối loạn nhân cách ranh giới|A broken arm ~ Gãy tay|A cold ~ Cảm lạnh
+q|Which sentence is true?|Câu nào đúng?|Many people improve with treatment ~ Nhiều người khá lên khi điều trị|It is a choice ~ Đó là do mình chọn|It never changes ~ Nó không bao giờ thay đổi
+r|What helps a strong feeling pass through you without burning anything?|Điều gì giúp một cảm xúc mạnh đi qua bạn mà không làm cháy thứ gì?
+u|National Institute of Mental Health: borderline personality disorder|https://nimh.nih.gov/health/publications/borderline-personality-disorder
+
+@med22|Complex PTSD: when danger lasted too long|PTSD phức hợp: khi nguy hiểm kéo dài quá lâu
+s|Post-traumatic stress can follow one terrible event. Complex PTSD, or CPTSD, is linked to harm that went on for a long time, often in childhood, and often from someone who should have been safe.|Căng thẳng sau sang chấn có thể đến sau một biến cố khủng khiếp. PTSD phức hợp (CPTSD) thường gắn với tổn hại kéo dài, hay xảy ra từ nhỏ, và thường do chính người đáng lẽ phải là chỗ an toàn.
+s|There are the known signs of PTSD: memories that break in, avoiding reminders, always being on guard. On top come strong emotions, a deep feeling of being worthless, and distance from others.|Có những dấu hiệu quen thuộc của PTSD: ký ức ùa về, né những thứ gợi nhớ, luôn cảnh giác. Thêm vào đó là cảm xúc khó kiểm soát, cảm giác sâu sắc rằng mình vô giá trị, và xa cách với người khác.
+s|These were once ways to survive. A child who learned to be invisible was being clever. The trouble is that the alarm stays on after the danger is over.|Những điều này từng là cách để sống sót. Đứa trẻ học cách tàng hình là một đứa trẻ khôn ngoan. Cái khó là chuông báo vẫn bật khi nguy hiểm đã qua.
+s|Some manuals list it as its own diagnosis and others do not, so names may differ between doctors. Therapies that work on the trauma itself can help here too. A good therapist goes at a pace you agree on.|Có sổ tay chẩn đoán xem đây là bệnh riêng, có cuốn thì không, nên mỗi bác sĩ có thể gọi khác nhau. Liệu pháp tập trung vào sang chấn cũng có thể giúp ở đây. Một nhà trị liệu tốt đi theo nhịp mà bạn đồng ý.
+v|trauma|sang chấn|A deep wound left by something overwhelming|Vết thương sâu do điều quá sức chịu đựng để lại
+v|on guard|cảnh giác|Always watching for danger|Luôn canh chừng nguy hiểm
+v|diagnosis|chẩn đoán|The name a professional gives to a health problem|Tên mà người có chuyên môn đặt cho vấn đề sức khỏe
+q|What is CPTSD usually linked to?|CPTSD thường gắn với điều gì?|Harm that lasted a long time ~ Tổn hại kéo dài|One bad film ~ Một bộ phim dở|Too much coffee ~ Uống nhiều cà phê
+q|Why might two doctors use different names?|Vì sao hai bác sĩ có thể gọi tên khác nhau?|Their manuals differ ~ Sổ tay chẩn đoán khác nhau|One is lying ~ Một người nói dối|It is not real ~ Bệnh không có thật
+r|Where do you feel safe enough to put your shoulders down?|Ở đâu bạn thấy đủ an toàn để buông lỏng đôi vai?
+u|US Department of Veterans Affairs: complex PTSD|https://www.ptsd.va.gov/understand/what/complex_ptsd.asp
+
+@med23|Autoimmune hepatitis: guards at the wrong door|Viêm gan tự miễn: lính gác nhầm cửa
+s|Your immune system guards you against germs. In autoimmune hepatitis it attacks the cells of your own liver by mistake. It is not caused by a hepatitis virus.|Hệ miễn dịch canh giữ bạn trước vi trùng. Trong viêm gan tự miễn, nó tấn công nhầm tế bào gan của chính mình. Bệnh này không phải do virus viêm gan.
+s|Some people feel tired, have sore joints, feel sick, or notice yellow eyes and dark urine. Many feel nothing, and a routine blood test finds it.|Có người thấy mệt, đau khớp, buồn nôn, hay để ý mắt vàng và nước tiểu sậm màu. Nhiều người chẳng thấy gì, và một lần thử máu định kỳ phát hiện ra.
+s|Doctors do not know the exact cause. Genes and a trigger seem to work together. Most adults who have it are women, and other autoimmune conditions may come along.|Bác sĩ chưa biết nguyên nhân chính xác. Có vẻ gen và một yếu tố khởi phát cùng góp phần. Phần lớn người lớn mắc bệnh là phụ nữ, và có thể đi kèm các bệnh tự miễn khác.
+s|Early treatment calms the attack and lowers the risk of scars in the liver. Never stop these medicines suddenly by yourself. Ask before taking painkillers, herbs or supplements. Yellow eyes or confusion need care right away.|Điều trị sớm làm dịu cuộc tấn công và giảm nguy cơ sẹo gan. Đừng tự ngưng thuốc đột ngột. Hãy hỏi trước khi dùng thuốc giảm đau, thảo dược hay thực phẩm bổ sung. Vàng mắt hay lú lẫn thì cần đi khám ngay.
+v|autoimmune|tự miễn|When the body's defense attacks the body itself|Khi hệ phòng thủ tấn công chính cơ thể
+v|liver|gan|The organ that cleans the blood and stores energy|Cơ quan lọc máu và dự trữ năng lượng
+v|jaundice|vàng da, vàng mắt|Yellow skin or eyes from a liver problem|Da hay mắt vàng do gan có vấn đề
+q|What attacks the liver here?|Ở đây cái gì tấn công gan?|The body's own immune system ~ Hệ miễn dịch của chính cơ thể|A worm ~ Một con giun|Cold weather ~ Trời lạnh
+q|You feel fine and want to stop the medicine. What is safest?|Bạn thấy khỏe và muốn ngưng thuốc. Cách nào an toàn nhất?|Ask the doctor first ~ Hỏi bác sĩ trước|Stop today ~ Ngưng ngay hôm nay|Swap it for herbs ~ Đổi sang thảo dược
+r|What routine check have you been putting off?|Bạn đang hoãn lần kiểm tra định kỳ nào?
+u|NIDDK: autoimmune hepatitis, symptoms and causes|https://www.niddk.nih.gov/health-information/liver-disease/autoimmune-hepatitis/symptoms-causes
+
+@med24|Sjögren's: more than dry eyes|Hội chứng Sjögren: không chỉ là khô mắt
+s|In Sjögren's disease the immune system attacks the glands that make tears and saliva. Eyes feel sandy. Crackers need a glass of water.|Trong bệnh Sjögren, hệ miễn dịch tấn công các tuyến tạo nước mắt và nước bọt. Mắt cộm như có cát. Ăn bánh quy phải kèm ly nước.
+s|It can reach further: deep tiredness, sore joints, and numb or burning hands and feet. It is most often found in women in their forties and fifties, though anyone can have it.|Bệnh có thể lan xa hơn: mệt sâu, đau khớp, tay chân tê hay nóng rát. Bệnh hay được phát hiện ở phụ nữ tuổi 40 đến 50, dù ai cũng có thể mắc.
+s|Because each sign seems small, many people wait years for a name. A list helps: what is dry, what hurts, since when. Doctors then use blood tests, eye tests and sometimes a tiny sample from the lip.|Vì từng dấu hiệu trông nhỏ, nhiều người chờ nhiều năm mới biết tên bệnh. Một danh sách sẽ giúp: chỗ nào khô, chỗ nào đau, từ khi nào. Bác sĩ dùng thêm thử máu, đo mắt và đôi khi lấy một mẫu nhỏ ở môi.
+s|There is no cure yet, but much can be eased: eye drops, sips of water, sugar-free gum, and medicine when needed. Dry mouths get more cavities, so a dentist belongs on the team.|Hiện chưa chữa dứt được, nhưng có thể làm dịu nhiều: nước mắt nhân tạo, uống từng ngụm nước, kẹo cao su không đường, và thuốc khi cần. Miệng khô dễ sâu răng, nên nha sĩ cũng là một phần của đội.
+v|gland|tuyến|A small organ that makes a fluid or hormone|Cơ quan nhỏ tạo ra chất lỏng hay hormone
+v|saliva|nước bọt|The water in your mouth|Chất lỏng trong miệng
+v|fatigue|sự mệt mỏi kéo dài|Tiredness that rest does not fix|Cơn mệt mà nghỉ ngơi không hết
+q|Which glands are hit first?|Tuyến nào bị ảnh hưởng trước?|Tears and saliva ~ Nước mắt và nước bọt|Sweat only ~ Chỉ mồ hôi|None ~ Không tuyến nào
+q|Why does the dentist matter here?|Vì sao nha sĩ quan trọng ở đây?|A dry mouth gets more cavities ~ Miệng khô dễ sâu răng|Teeth make tears ~ Răng tạo nước mắt|It is a tooth disease ~ Đây là bệnh răng
+r|Which small sign do you keep calling "nothing"?|Dấu hiệu nhỏ nào bạn cứ bảo là "không có gì"?
+u|NIAMS: Sjögren's disease|https://niams.nih.gov/health-topics/sjogrens-disease
+
+@med25|Raynaud's: fingers that change color|Raynaud: những ngón tay đổi màu
+s|You take something from the freezer and your fingers turn white, then blue, then red. This is Raynaud's: small blood vessels close too hard in the cold or under stress.|Bạn lấy đồ trong ngăn đá và ngón tay chuyển trắng, rồi xanh tím, rồi đỏ. Đó là Raynaud: các mạch máu nhỏ co lại quá mạnh khi gặp lạnh hay căng thẳng.
+s|On darker skin the change can be harder to see, so notice numbness and cold as well. An attack often lasts around twenty minutes.|Trên da sẫm màu, sự đổi màu có thể khó thấy hơn, nên hãy để ý cả cảm giác tê và lạnh. Một cơn thường kéo dài khoảng hai mươi phút.
+s|Most often it comes alone and is mild. Sometimes it travels with another condition, such as an autoimmune one, so it is worth telling a doctor.|Phần lớn bệnh đến một mình và nhẹ. Đôi khi nó đi cùng một bệnh khác, chẳng hạn bệnh tự miễn, nên đáng để kể cho bác sĩ.
+s|Warm the whole body, not only the hands: hat, layers, gloves before you go out. Avoid tobacco. See a doctor soon for sores on the fingers, attacks on one side only, or attacks that get worse.|Giữ ấm cả người, không chỉ bàn tay: mũ, nhiều lớp áo, đeo găng trước khi ra ngoài. Tránh thuốc lá. Đi khám sớm nếu ngón tay có vết loét, chỉ bị một bên, hay các cơn nặng dần.
+v|blood vessel|mạch máu|A tube that carries blood|Ống dẫn máu trong cơ thể
+v|numb|tê|Without feeling|Mất cảm giác
+v|trigger|yếu tố khởi phát|Something that starts an attack|Điều làm một cơn bắt đầu
+q|What starts most attacks?|Điều gì thường gây cơn?|Cold or stress ~ Lạnh hoặc căng thẳng|Loud music ~ Nhạc to|Sugar ~ Đường
+q|What keeps fingers warmer?|Điều gì giữ ngón tay ấm hơn?|Warming the whole body ~ Giữ ấm cả người|Only rubbing one hand ~ Chỉ xoa một bàn tay|Smoking ~ Hút thuốc
+r|What is your favorite way to get warm?|Cách làm ấm người bạn thích nhất là gì?
+u|Cleveland Clinic: Raynaud's phenomenon|https://my.clevelandclinic.org/health/diseases/9849-raynauds-phenomenon
+
+@med26|Small nerves, big burning|Dây thần kinh nhỏ, cơn rát lớn
+s|Your thinnest nerve fibers carry pain, heat and cold. When they are damaged, feet can burn, tingle or hurt under a light bed sheet. This is small fiber neuropathy.|Những sợi thần kinh mảnh nhất mang cảm giác đau, nóng và lạnh. Khi chúng bị tổn thương, bàn chân có thể nóng rát, châm chích, hay đau chỉ vì tấm chăn mỏng. Đó là bệnh thần kinh sợi nhỏ.
+s|Here is the unfair part. The usual nerve test checks thick fibers, so it often comes back normal. Normal does not mean the pain is imagined.|Phần bất công là đây. Bài đo thần kinh thông thường kiểm tra các sợi to, nên kết quả hay bình thường. Bình thường không có nghĩa là cơn đau do tưởng tượng.
+s|A tiny skin sample can count the small fibers. Then comes the search for a cause: diabetes in about a third of people, Sjögren's in nearly a tenth, and in up to half no cause is found.|Một mẫu da rất nhỏ có thể đếm được các sợi nhỏ. Rồi bác sĩ tìm nguyên nhân: tiểu đường ở khoảng một phần ba, Sjögren ở gần một phần mười, và có tới một nửa không tìm ra nguyên nhân.
+s|Treating the cause can slow it, and there are medicines for nerve pain. Gentle movement helps too. Check your feet every day, because a numb foot does not complain about a wound.|Chữa nguyên nhân có thể làm bệnh chậm lại, và có thuốc dành cho đau thần kinh. Vận động nhẹ cũng giúp. Hãy xem bàn chân mỗi ngày, vì bàn chân tê không biết kêu khi bị thương.
+v|nerve|dây thần kinh|A thread that carries messages in the body|Sợi mang tín hiệu trong cơ thể
+v|tingle|châm chích, râm ran|To feel many tiny pricks|Cảm giác như nhiều mũi kim nhỏ
+v|neuropathy|bệnh thần kinh ngoại biên|Damage to nerves outside the brain and spine|Tổn thương dây thần kinh ngoài não và tủy sống
+q|Why can the usual nerve test look normal?|Vì sao đo thần kinh thông thường có thể bình thường?|It checks thicker fibers ~ Nó kiểm tra các sợi to hơn|The pain is not real ~ Cơn đau không có thật|The machine sleeps ~ Máy ngủ quên
+q|What can show the small fibers?|Cách nào thấy được các sợi nhỏ?|A tiny skin sample ~ Một mẫu da rất nhỏ|A hearing test ~ Đo thính lực|A photo of the face ~ Chụp ảnh khuôn mặt
+r|Have you ever been told "it is normal" when it did not feel normal? What did you need to hear?|Có khi nào bạn nghe "bình thường mà" trong khi mình không thấy bình thường? Lúc đó bạn cần nghe điều gì?
+u|Cleveland Clinic Journal of Medicine: small fiber neuropathy|https://www.ccjm.org/content/85/10/801
+
+@med27|Sciatica: a nerve in a tight spot|Đau thần kinh tọa: dây thần kinh bị kẹt
+s|Between the bones of your back sit soft discs, like small cushions. When one bulges, it can press on a root of the sciatic nerve, the long nerve that runs down each leg.|Giữa các đốt sống là những đĩa đệm mềm, như chiếc gối nhỏ. Khi một đĩa phồng ra, nó có thể chèn vào rễ của dây thần kinh tọa, sợi dài chạy dọc mỗi chân.
+s|So the back causes it, but the leg feels it: a sharp or burning line from the buttock to the calf or foot, sometimes with tingling or weakness.|Vì thế nguyên nhân ở lưng, mà chân lại đau: một đường nhói hay rát từ mông xuống bắp chân hay bàn chân, đôi khi kèm tê hoặc yếu.
+s|About three in four people get better within a few weeks. Long bed rest does not speed it up. Short walks, gentle exercise, warmth or cold, and advice on pain relief usually do more.|Khoảng ba trong bốn người khá lên sau vài tuần. Nằm lâu không làm nhanh khỏi hơn. Đi bộ ngắn, tập nhẹ, chườm ấm hay lạnh, và hỏi cách giảm đau phù hợp thường có ích hơn.
+s|Some signs cannot wait. Numbness between the legs, trouble with the bladder or bowels, or sudden strong weakness in a leg: go to emergency care at once.|Có dấu hiệu không được chờ. Tê vùng giữa hai chân, khó kiểm soát tiểu tiện hay đại tiện, hoặc chân yếu hẳn đi đột ngột: hãy đi cấp cứu ngay.
+v|disc|đĩa đệm|A soft cushion between the bones of the back|Lớp đệm mềm giữa các đốt sống
+v|bulge|phồng ra|To push outward|Đẩy ra ngoài
+v|nerve root|rễ thần kinh|The place where a nerve leaves the spine|Chỗ dây thần kinh đi ra khỏi cột sống
+q|Which sign needs emergency care?|Dấu hiệu nào cần đi cấp cứu?|Numbness between the legs ~ Tê vùng giữa hai chân|A stiff neck in the morning ~ Cứng cổ buổi sáng|Tired eyes ~ Mỏi mắt
+q|What do most people experience?|Phần lớn mọi người thế nào?|They improve in a few weeks ~ Khá lên sau vài tuần|They always need surgery ~ Luôn phải mổ|They must lie still for months ~ Phải nằm yên nhiều tháng
+r|What movement feels kind to your back today?|Hôm nay cử động nào làm lưng bạn dễ chịu?
+u|Harvard Health: taming the pain of sciatica|https://www.health.harvard.edu/blog/taming-pain-sciatica-people-time-heals-less-2017071212048
+u|Harvard Health: sciatica A to Z|https://www.harvardhealth.org/pain/sciatica-a-to-z
+
+@med28|Arthritis in the lower back|Viêm khớp vùng lưng dưới
+s|Your back has small joints, just like your knees. In osteoarthritis, the most common kind, the smooth cushion inside them slowly wears down.|Lưng bạn có những khớp nhỏ, giống như đầu gối. Trong thoái hóa khớp, dạng hay gặp nhất, lớp đệm trơn bên trong mòn dần.
+s|It can bring pain and stiffness in the lower back, less bending, and sometimes a creaky feeling when you twist. Other kinds of arthritis come from the immune system and need different care.|Bệnh có thể gây đau và cứng lưng dưới, khó cúi, đôi khi nghe như kẽo kẹt lúc xoay người. Có dạng viêm khớp khác do hệ miễn dịch, và cần cách chữa khác.
+s|There is no cure, but there is a lot to do. Walking, swimming, cycling and stretching keep the back moving. A physical therapist can fit the exercises to you. Few people need surgery.|Bệnh không chữa dứt được, nhưng có nhiều việc để làm. Đi bộ, bơi, đạp xe và giãn cơ giữ cho lưng linh hoạt. Chuyên viên vật lý trị liệu có thể chỉnh bài tập cho hợp với bạn. Ít người cần mổ.
+s|Work with the pain: small steps, often, with rests. Ask before taking painkillers for more than ten days. Weak or numb legs, or pain that will not let you move, are reasons to see a doctor soon.|Hãy thương lượng với cơn đau: từng chút một, thường xuyên, có nghỉ. Hỏi ý kiến trước khi uống giảm đau quá mười ngày. Chân yếu hay tê, hoặc đau đến không cử động được, là lý do để đi khám sớm.
+v|joint|khớp|A place where two bones meet|Chỗ hai xương gặp nhau
+v|stiffness|sự cứng khớp|When a part of the body is hard to bend|Khi một phần cơ thể khó gập lại
+v|physical therapist|chuyên viên vật lý trị liệu|A person trained to help bodies move better|Người được đào tạo để giúp cơ thể vận động tốt hơn
+q|What wears down in osteoarthritis?|Trong thoái hóa khớp, cái gì mòn đi?|The cushion inside the joint ~ Lớp đệm trong khớp|The skin ~ Lớp da|The heart ~ Trái tim
+q|What usually helps a stiff back?|Điều gì thường giúp lưng bị cứng?|Regular gentle movement ~ Vận động nhẹ đều đặn|Never moving ~ Không bao giờ cử động|Lifting heavy boxes ~ Khiêng thùng nặng
+r|What small movement could you add to something you already do every day?|Bạn có thể thêm một cử động nhỏ nào vào việc vốn làm mỗi ngày?
+u|Cleveland Clinic: spinal arthritis|https://my.clevelandclinic.org/health/diseases/spinal-arthritis
 `);
