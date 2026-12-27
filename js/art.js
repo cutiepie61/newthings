@@ -21,11 +21,14 @@ const FUR = {
 };
 
 function mouth(m) {
+  if (m === 'hurt') return `<ellipse cx="100" cy="128" rx="9" ry="8" fill="#b4475f" stroke="${INK}" stroke-width="3"/>`;
+  if (m === 'brave') return `<path d="M88 122q13 9 25-3" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`;
   if (m === 'talk') return `<path d="M88 120q12 24 24 0z" fill="#b4475f"/><path d="M94 129q6 6 12 0-6-5-12 0z" fill="#ff9fb0"/>`;
   if (m === 'sad') return `<path d="M90 128q10-9 20 0" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`;
   return `<path d="M86 119q7 10 14 0q7 10 14 0" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`;
 }
 function eyes(m) {
+  if (m === 'hurt') return `<g fill="none" stroke="${INK}" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 91l18 10-18 10M140 91l-18 10 18 10"/></g>`;
   if (m === 'happy') return `<g fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"><path d="M60 104q10-14 20 0"/><path d="M120 104q10-14 20 0"/></g>`;
   if (m === 'sleepy') return `<g fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"><path d="M60 100q10 9 20 0"/><path d="M120 100q10 9 20 0"/></g>`;
   return `<g class="eyes" fill="${INK}"><ellipse cx="70" cy="101" rx="8" ry="10"/><ellipse cx="130" cy="101" rx="8" ry="10"/><g fill="#fff"><circle cx="73" cy="97" r="3"/><circle cx="133" cy="97" r="3"/></g></g>`;

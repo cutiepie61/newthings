@@ -21,6 +21,8 @@ const Sound = {
     ({ pop: () => n(520, 0, .12, .08, 'sine', 880), page: () => { n(660, 0, .14, .05); n(880, .07, .18, .05); },
       yes: () => [523, 659, 784].forEach((f, i) => n(f, i * .08, .3, .08, 'triangle')), no: () => n(300, 0, .3, .06, 'triangle', 200),
       meow: () => { n(620, 0, .16, .06, 'triangle', 980); n(960, .15, .34, .06, 'triangle', 520); }, woof: () => { n(330, 0, .1, .1, 'triangle', 190); n(360, .17, .12, .1, 'triangle', 180); },
+      punch: () => { n(170, 0, .13, .22, 'triangle', 60); n(900, 0, .05, .05, 'square', 200); }, power: () => [330, 440, 587, 880].forEach((f, i) => n(f, i * .09, .22, .07, 'triangle', f * 1.2)),
+      boom: () => { n(150, 0, .32, .28, 'triangle', 42); n(620, .02, .3, .06, 'triangle', 1500); }, bell: () => [0, .22].forEach(d => { n(1180, d, .5, .07, 'triangle'); n(1770, d, .35, .03); }),
       win: () => [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => n(f, i * .11, .5, .08, 'triangle')), beat: () => { n(90, 0, .12, .25, 'sine', 50); n(75, .16, .14, .18, 'sine', 45); } })[name]?.();
   },
   // A slow, never-repeating pentatonic music box over four soft chords
