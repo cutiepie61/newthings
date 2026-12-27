@@ -9,8 +9,8 @@ v|rule of law|pháp quyền|Everyone, including leaders, must obey the law|Mọi
 v|statute|đạo luật|A written law passed by a legislature|Luật thành văn do cơ quan lập pháp thông qua
 v|regulation|quy định|A detailed rule made by a government agency|Quy tắc chi tiết do cơ quan nhà nước ban hành
 v|precedent|tiền lệ, án lệ|An earlier decision that guides later cases|Quyết định trước đó dẫn đường cho vụ sau
-q|What sits on top of US law?|Điều gì đứng trên cùng của luật Mỹ?|The Constitution ~ Hiến pháp|Police rules ~ Nội quy cảnh sát|A mayor's order ~ Lệnh thị trưởng
-q|What is precedent?|Tiền lệ là gì?|An earlier court decision used as a guide ~ Phán quyết cũ dùng để dẫn đường|A gift to a judge ~ Món quà cho thẩm phán|A new tax ~ Một loại thuế mới
+q|What sits on top of US law?|Điều gì đứng trên cùng của luật Mỹ?|The Constitution ~ Hiến pháp|A state constitution ~ Hiến pháp tiểu bang|An order from the President ~ Lệnh của Tổng thống
+q|What is precedent?|Tiền lệ là gì?|An earlier court decision used as a guide ~ Phán quyết cũ dùng để dẫn đường|The first law on a topic ~ Đạo luật đầu tiên về một chủ đề|A judge's personal opinion ~ Ý kiến riêng của thẩm phán
 q|Which breaks the rule of law?|Điều nào vi phạm pháp quyền?|A secret law used only on enemies ~ Luật bí mật chỉ dùng với kẻ thù|A public trial ~ Phiên tòa công khai|An independent judge ~ Thẩm phán độc lập
 r|Have you ever seen a rule applied unequally? How did it change people's trust?|Bạn từng thấy một quy tắc áp dụng không công bằng chưa? Niềm tin của mọi người thay đổi ra sao?
 
@@ -24,8 +24,8 @@ v|trial court|tòa sơ thẩm|The court that hears evidence first|Tòa nghe ch�
 v|appeal|kháng cáo|Asking a higher court to review a decision|Yêu cầu tòa cấp trên xem lại phán quyết
 v|jury|bồi thẩm đoàn|Ordinary citizens who decide the facts of a case|Những công dân bình thường quyết định sự thật của vụ án
 v|jurisdiction|thẩm quyền|A court's power to hear a certain case|Quyền của tòa được xử một vụ nhất định
-q|What does an appeals court mainly check?|Tòa phúc thẩm chủ yếu kiểm tra điều gì?|Whether the law was applied correctly ~ Luật có được áp dụng đúng không|New witnesses ~ Nhân chứng mới|The lawyer's grades ~ Điểm học của luật sư
-q|Where are most US cases heard?|Đa số vụ án ở Mỹ được xử ở đâu?|State courts ~ Tòa bang|The Supreme Court ~ Tòa Tối cao|The White House ~ Nhà Trắng
+q|What does an appeals court mainly check?|Tòa phúc thẩm chủ yếu kiểm tra điều gì?|Whether the law was applied correctly ~ Luật có được áp dụng đúng không|Whether new witnesses are honest ~ Nhân chứng mới có thật thà không|Whether the jury was friendly ~ Bồi thẩm đoàn có thân thiện không
+q|Where are most US cases heard?|Đa số vụ án ở Mỹ được xử ở đâu?|State courts ~ Tòa bang|The Supreme Court ~ Tòa án Tối cao|Federal courts ~ Tòa án liên bang
 q|How many justices sit on the Supreme Court now?|Tòa Tối cao hiện có bao nhiêu ghế thẩm phán?|Nine ~ Chín|Twelve ~ Mười hai|Fifty ~ Năm mươi
 r|Federal judges can serve for life. What is good and bad about that?|Thẩm phán liên bang có thể tại vị suốt đời. Điều đó hay và dở ở đâu?
 
@@ -39,7 +39,7 @@ v|plaintiff|nguyên đơn|The person who starts a civil case|Người khởi ki�
 v|defendant|bị đơn, bị cáo|The person being sued or accused|Người bị kiện hoặc bị buộc tội
 v|settlement|thỏa thuận hòa giải|An agreement that ends a case without a trial|Thỏa thuận kết thúc vụ việc mà không cần xử
 v|plea bargain|thỏa thuận nhận tội|Pleading guilty in return for a lighter charge or sentence|Nhận tội để đổi lấy tội danh hoặc mức án nhẹ hơn
-q|Who brings a criminal case?|Ai khởi tố vụ hình sự?|The government ~ Nhà nước|Any neighbor ~ Bất kỳ hàng xóm nào|The jury ~ Bồi thẩm đoàn
+q|Who brings a criminal case?|Ai khởi tố vụ hình sự?|The government ~ Nhà nước|The victim ~ Nạn nhân|The jury ~ Bồi thẩm đoàn
 q|Which standard is higher?|Tiêu chuẩn chứng minh nào cao hơn?|Beyond a reasonable doubt ~ Vượt mọi nghi ngờ hợp lý|More likely than not ~ Khả năng đúng nhiều hơn sai|They are the same ~ Như nhau
 q|A landlord keeps your deposit unfairly. What kind of case?|Chủ nhà giữ tiền cọc của bạn vô lý. Đây là vụ gì?|Usually civil ~ Thường là dân sự|Always criminal ~ Luôn là hình sự|Not a legal matter ~ Không phải chuyện pháp lý
 r|Is it better to let ten guilty people go than to jail one innocent person? Why?|Thà tha mười người có tội còn hơn bỏ tù một người vô tội? Vì sao?
@@ -70,8 +70,8 @@ v|consent|sự đồng ý|Freely saying yes|Tự nguyện nói đồng ý
 v|custody|bị giam giữ|Being held by police and not free to leave|Bị cảnh sát giữ và không được tự do rời đi
 v|public defender|luật sư công|A free lawyer for people who cannot pay in a criminal case|Luật sư miễn phí cho người không đủ tiền trong vụ hình sự
 q|What does a warrant come from?|Lệnh khám do ai cấp?|A judge ~ Thẩm phán|A police officer ~ Một cảnh sát|A neighbor ~ Hàng xóm
-q|When must police give the Miranda warning?|Khi nào cảnh sát phải đọc cảnh báo Miranda?|Before questioning someone in custody ~ Trước khi thẩm vấn người đang bị giữ|At every traffic stop ~ Mỗi lần dừng xe|Only at trial ~ Chỉ tại phiên tòa
-q|You do not want a search. What is safest?|Bạn không muốn bị khám. Cách nào an toàn nhất?|Say so calmly and do not resist ~ Nói bình tĩnh và không chống cự|Run away ~ Bỏ chạy|Push the officer ~ Đẩy cảnh sát
+q|When must police give the Miranda warning?|Khi nào cảnh sát phải đọc cảnh báo Miranda?|Before questioning someone in custody ~ Trước khi thẩm vấn người đang bị giữ|Before every traffic ticket ~ Trước mỗi lần phạt giao thông|As soon as they say hello ~ Ngay khi vừa chào hỏi
+q|You do not want a search. What is safest?|Bạn không muốn bị khám. Cách nào an toàn nhất?|Say so calmly and do not resist ~ Nói bình tĩnh và không chống cự|Walk away without a word ~ Bỏ đi không nói gì|Block the officer with your arm ~ Lấy tay chặn cảnh sát
 r|Practice the two English sentences out loud. Which feels hardest to say, and why?|Tập nói to hai câu tiếng Anh trong bài. Câu nào khó nói nhất, và vì sao?
 
 @law6|Promises that count: contracts|Lời hứa có giá trị: hợp đồng
@@ -84,9 +84,9 @@ v|contract|hợp đồng|An agreement the law will enforce|Thỏa thuận đư�
 v|breach|vi phạm hợp đồng|Failing to do what a contract requires|Không làm điều hợp đồng yêu cầu
 v|damages|tiền bồi thường|Money paid to make up for harm|Tiền trả để bù cho thiệt hại
 v|lease|hợp đồng thuê nhà|A contract to rent a home or other property|Hợp đồng thuê nhà hoặc tài sản
-q|Which is missing: offer, acceptance, and what?|Còn thiếu gì: đề nghị, chấp nhận, và?|An exchange of value ~ Trao đổi giá trị|A notary's stamp every time ~ Luôn phải có dấu công chứng|A celebration ~ Một bữa tiệc
+q|Which is missing: offer, acceptance, and what?|Còn thiếu gì: đề nghị, chấp nhận, và?|An exchange of value ~ Trao đổi giá trị|A notary's stamp ~ Con dấu công chứng|Two witnesses ~ Hai nhân chứng
 q|Can a spoken agreement be a contract?|Thỏa thuận miệng có thể là hợp đồng không?|Often yes ~ Thường là có|Never ~ Không bao giờ|Only between companies ~ Chỉ giữa các công ty
-q|What do damages usually do?|Tiền bồi thường thường để làm gì?|Repay the loss ~ Bù lại tổn thất|Send someone to prison ~ Đưa ai đó vào tù|Cancel all laws ~ Hủy mọi luật
+q|What do damages usually do?|Tiền bồi thường thường để làm gì?|Repay the loss ~ Bù lại tổn thất|Send someone to prison ~ Đưa ai đó vào tù|Pay the judge's costs ~ Trả chi phí cho thẩm phán
 r|Think of something you signed without reading. What would you check now?|Nhớ lại thứ bạn từng ký mà không đọc. Giờ bạn sẽ kiểm tra điều gì?
 
 @law7|The 14th Amendment: equal and fair|Tu chính án 14: bình đẳng và công bằng
@@ -99,7 +99,7 @@ v|due process|thủ tục tố tụng công bằng|Fair steps the government mus
 v|equal protection|bảo vệ bình đẳng|The law must treat similar people alike|Luật phải đối xử như nhau với người có hoàn cảnh giống nhau
 v|segregation|phân biệt tách ly chủng tộc|Keeping racial groups apart by rule or practice|Tách các nhóm chủng tộc bằng luật hoặc tập quán
 v|overturn|lật lại|To cancel an earlier court decision|Hủy một phán quyết trước đó
-q|What did Brown v. Board change?|Vụ Brown thay đổi điều gì?|It ended legal school segregation ~ Chấm dứt tách biệt trường học theo luật|It created the Senate ~ Lập ra Thượng viện|It raised taxes ~ Tăng thuế
+q|What did Brown v. Board change?|Vụ Brown thay đổi điều gì?|It ended legal school segregation ~ Chấm dứt tách biệt trường học theo luật|It gave women the right to vote ~ Nó cho phụ nữ quyền bầu cử|It ended slavery ~ Nó chấm dứt chế độ nô lệ
 q|Which one is due process?|Đâu là thủ tục công bằng?|Getting notice and a hearing ~ Được thông báo và điều trần|A secret punishment ~ Hình phạt bí mật|A faster arrest ~ Bắt nhanh hơn
 q|Which amendment ended slavery?|Tu chính án nào chấm dứt chế độ nô lệ?|The 13th ~ Số 13|The 1st ~ Số 1|The 22nd ~ Số 22
 r|Is treating everyone the same always fair? Find one example for yes and one for no.|Đối xử giống hệt nhau có luôn công bằng không? Tìm một ví dụ có và một ví dụ không.
@@ -115,7 +115,7 @@ v|permanent resident|thường trú nhân|A person allowed to live in the US lon
 v|naturalization|nhập tịch|Becoming a citizen after birth|Trở thành công dân sau khi sinh ra
 v|asylum|quyền tị nạn|Protection for people who fear persecution at home|Sự bảo vệ cho người sợ bị đàn áp ở quê nhà
 q|Can a green card holder vote for president?|Người có thẻ xanh có được bầu tổng thống không?|No ~ Không|Yes ~ Có|After one year ~ Sau một năm
-q|What is the usual wait before naturalization?|Thường phải chờ bao lâu trước khi nhập tịch?|Five years as a permanent resident ~ Năm năm là thường trú nhân|Six months ~ Sáu tháng|Twenty years ~ Hai mươi năm
-q|Who should you ask about a real immigration case?|Hồ sơ nhập cư thật thì nên hỏi ai?|A licensed immigration lawyer ~ Luật sư di trú có giấy phép|Any notary ~ Bất kỳ công chứng viên nào|A stranger online ~ Người lạ trên mạng
+q|What is the usual wait before naturalization?|Thường phải chờ bao lâu trước khi nhập tịch?|Five years as a permanent resident ~ Năm năm là thường trú nhân|One year with any visa ~ Một năm với bất kỳ visa nào|Ten years after arrival ~ Mười năm sau khi đến
+q|Who should you ask about a real immigration case?|Hồ sơ nhập cư thật thì nên hỏi ai?|A licensed immigration lawyer ~ Luật sư di trú có giấy phép|A notario in your neighborhood ~ Một notario gần nhà|A friend who went through it ~ Người bạn từng làm rồi
 r|What should a country ask of new members, and what should it give them?|Một đất nước nên yêu cầu gì ở thành viên mới, và nên trao cho họ điều gì?
 `);

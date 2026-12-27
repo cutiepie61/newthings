@@ -11,7 +11,7 @@ v|diagnosis|chẩn đoán|Identifying what illness a person has|Xác định ng�
 v|chronic|mãn tính|Lasting a long time|Kéo dài lâu ngày
 q|Is pain a sign or a symptom?|Đau là dấu hiệu hay triệu chứng?|A symptom ~ Triệu chứng|A sign ~ Dấu hiệu|Neither ~ Không phải cả hai
 q|What temperature usually counts as a fever?|Nhiệt độ nào thường được coi là sốt?|38 C (100.4 F) or higher ~ Từ 38 độ C (100,4 độ F)|36 C (96.8 F) ~ 36 độ C (96,8 độ F)|37 C (98.6 F) ~ 37 độ C (98,6 độ F)
-q|What should you bring to a visit?|Nên mang gì khi đi khám?|A list of medicines and questions ~ Danh sách thuốc và câu hỏi|A diagnosis from a stranger ~ Chẩn đoán từ người lạ|Nothing ~ Không gì cả
+q|What should you bring to a visit?|Nên mang gì khi đi khám?|A list of medicines and questions ~ Danh sách thuốc và câu hỏi|Your own final diagnosis ~ Chẩn đoán do bạn tự chốt|Nothing, the doctor has it all ~ Không cần gì, bác sĩ có đủ cả
 r|Write your personal health card: medicines, allergies, conditions, emergency contact.|Viết thẻ sức khỏe của bạn: thuốc, dị ứng, bệnh nền, người liên hệ khẩn cấp.
 
 @hea2|Sleep: the night cleaning crew|Giấc ngủ: đội dọn dẹp ban đêm
@@ -26,7 +26,7 @@ v|sleep apnea|ngưng thở khi ngủ|Breathing that stops and starts during slee
 v|circadian rhythm|nhịp sinh học|The body's daily 24-hour clock|Đồng hồ 24 giờ của cơ thể
 q|How much sleep do most adults need?|Đa số người lớn cần ngủ bao nhiêu?|At least 7 hours ~ Ít nhất 7 giờ|4 hours ~ 4 giờ|Exactly 12 hours ~ Đúng 12 giờ
 q|Which habit steadies your body clock most?|Thói quen nào giúp đồng hồ sinh học ổn định nhất?|Waking at the same time ~ Dậy cùng một giờ|A late coffee ~ Cà phê khuya|Sleeping with the light on ~ Ngủ bật đèn
-q|Snoring with pauses in breathing suggests?|Ngáy kèm ngưng thở gợi ý điều gì?|Possible sleep apnea ~ Có thể là ngưng thở khi ngủ|Very deep sleep ~ Ngủ rất sâu|Good lungs ~ Phổi khỏe
+q|Snoring with pauses in breathing suggests?|Ngáy kèm ngưng thở gợi ý điều gì?|Possible sleep apnea ~ Có thể là ngưng thở khi ngủ|Very deep sleep ~ Ngủ rất sâu|A simple cold ~ Cảm lạnh thường
 r|What is the last thing you do before sleep? What could replace it for one week?|Việc cuối cùng bạn làm trước khi ngủ là gì? Điều gì có thể thay nó trong một tuần?
 
 @hea3|Food and movement, without drama|Ăn uống và vận động, không kịch tính
@@ -39,9 +39,9 @@ v|protein|chất đạm|A nutrient that builds and repairs the body|Dưỡng ch�
 v|sodium|natri|The part of salt linked with blood pressure|Thành phần của muối liên quan đến huyết áp
 v|whole grain|ngũ cốc nguyên hạt|Grain with its fiber-rich outer layer kept|Hạt còn giữ lớp vỏ giàu chất xơ
 v|moderate exercise|vận động vừa|Movement where you can talk but not sing|Vận động mà bạn nói được nhưng khó hát
-q|How much moderate activity per week for adults?|Người lớn nên vận động vừa bao nhiêu mỗi tuần?|At least 150 minutes ~ Ít nhất 150 phút|10 minutes ~ 10 phút|20 hours ~ 20 giờ
+q|How much moderate activity per week for adults?|Người lớn nên vận động vừa bao nhiêu mỗi tuần?|At least 150 minutes ~ Ít nhất 150 phút|At least 20 minutes ~ Ít nhất 20 phút|At least 15 hours ~ Ít nhất 15 tiếng
 q|Half of the easy plate is what?|Một nửa chiếc đĩa dễ nhớ là gì?|Vegetables and fruit ~ Rau và trái cây|Meat ~ Thịt|White rice ~ Cơm trắng
-q|Who gains most from ten extra minutes?|Ai được lợi nhất từ mười phút thêm?|Someone who does nothing now ~ Người hiện không vận động|A marathon runner ~ Vận động viên marathon|Nobody ~ Không ai
+q|Who gains most from ten extra minutes?|Ai được lợi nhất từ mười phút thêm?|Someone who does nothing now ~ Người hiện không vận động|Someone who already trains daily ~ Người đã tập hằng ngày|Everyone gains the same ~ Ai cũng lợi như nhau
 r|Design one 10-minute movement you would actually enjoy. When and where?|Thiết kế một bài vận động 10 phút mà bạn thật sự thích. Khi nào, ở đâu?
 
 @hea4|Germs, medicine and vaccines|Vi trùng, thuốc và vắc xin
@@ -55,8 +55,8 @@ v|antibiotic|kháng sinh|Medicine that fights bacteria|Thuốc chống vi khuẩ
 v|placebo|giả dược|A treatment with no active ingredient|Phương pháp không có hoạt chất
 v|resistance|kháng thuốc|When germs are no longer harmed by a medicine|Khi vi trùng không còn bị thuốc tiêu diệt
 q|Do antibiotics cure a cold?|Kháng sinh có chữa cảm lạnh không?|No, colds are viral ~ Không, cảm lạnh do virus|Yes ~ Có|Only at night ~ Chỉ vào ban đêm
-q|Why randomize a trial?|Vì sao phải chia ngẫu nhiên trong thử nghiệm?|To make the groups comparable ~ Để các nhóm so sánh được|To save paper ~ Để tiết kiệm giấy|To please patients ~ Để làm vui lòng bệnh nhân
-q|What should you do with leftover antibiotics?|Nên làm gì với kháng sinh thừa?|Do not share; ask a pharmacist ~ Không chia sẻ; hỏi dược sĩ|Give them to a friend ~ Cho bạn bè|Save them for the flu ~ Để dành khi bị cúm
+q|Why randomize a trial?|Vì sao phải chia ngẫu nhiên trong thử nghiệm?|To make the groups comparable ~ Để các nhóm so sánh được|To make the trial shorter ~ Để thử nghiệm ngắn hơn|To give the drug to the sickest ~ Để người bệnh nặng nhất được dùng thuốc
+q|What should you do with leftover antibiotics?|Nên làm gì với kháng sinh thừa?|Do not share; ask a pharmacist ~ Không chia sẻ; hỏi dược sĩ|Save them for the next flu ~ Để dành cho lần cúm sau|Flush them all right away ~ Xả hết xuống bồn cầu ngay
 r|What health claim did you see online lately? How would you test it?|Gần đây bạn thấy lời khẳng định sức khỏe nào trên mạng? Bạn sẽ kiểm tra nó thế nào?
 
 @hea5|The US health care maze|Mê cung y tế Mỹ
@@ -69,9 +69,9 @@ v|premium|phí bảo hiểm hằng tháng|The amount you pay each month for insu
 v|deductible|mức tự trả ban đầu|What you pay before insurance starts sharing costs|Phần bạn trả trước khi bảo hiểm bắt đầu chia chi phí
 v|copay|phí đồng chi trả|A fixed amount you pay for a visit or medicine|Khoản cố định bạn trả cho lần khám hoặc thuốc
 v|primary care|chăm sóc ban đầu|Your regular doctor for everyday health|Bác sĩ thường xuyên cho sức khỏe hằng ngày
-q|Medicare is mainly for whom?|Medicare chủ yếu dành cho ai?|People 65 and older ~ Người từ 65 tuổi|All children ~ Mọi trẻ em|Only soldiers ~ Chỉ quân nhân
-q|Your deductible is 1,000 dollars. What does it mean?|Deductible của bạn là 1.000 đô. Nghĩa là gì?|You usually pay the first 1,000 ~ Bạn thường tự trả 1.000 đầu tiên|You get 1,000 back ~ Bạn được trả lại 1.000|A monthly fee ~ Phí hằng tháng
-q|Small cut, evening, not dangerous. Where to go?|Vết cắt nhỏ, buổi tối, không nguy hiểm. Nên đi đâu?|Urgent care ~ Urgent care|The Supreme Court ~ Tòa Tối cao|An ambulance to the ER ~ Xe cứu thương đến phòng cấp cứu
+q|Medicare is mainly for whom?|Medicare chủ yếu dành cho ai?|People 65 and older ~ Người từ 65 tuổi|Children in low-income families ~ Trẻ em trong gia đình thu nhập thấp|People between two jobs ~ Người đang chuyển việc
+q|Your deductible is 1,000 dollars. What does it mean?|Deductible của bạn là 1.000 đô. Nghĩa là gì?|You usually pay the first 1,000 ~ Bạn thường tự trả 1.000 đầu tiên|You get 1,000 back each year ~ Mỗi năm được hoàn 1.000|You pay 1,000 every month ~ Mỗi tháng bạn trả 1.000
+q|Small cut, evening, not dangerous. Where to go?|Vết cắt nhỏ, buổi tối, không nguy hiểm. Nên đi đâu?|Urgent care ~ Urgent care|The emergency room by ambulance ~ Cấp cứu bằng xe cứu thương|A specialist next month ~ Bác sĩ chuyên khoa tháng sau
 r|Should health care be a right, a product, or a mix? Argue for the view you like least.|Y tế nên là quyền, là hàng hóa, hay pha trộn? Hãy lập luận cho quan điểm bạn ít thích nhất.
 
 @hea6|Emergencies: know, call, act|Khẩn cấp: nhận biết, gọi, hành động
@@ -84,8 +84,8 @@ v|stroke|đột quỵ|Loss of blood flow to part of the brain, or bleeding in it
 v|CPR|hồi sức tim phổi|Chest compressions to keep blood moving|Ép ngực để giữ máu lưu thông
 v|AED|máy khử rung tự động|A device that can shock the heart back into rhythm|Thiết bị sốc điện đưa tim về nhịp
 v|emergency|tình huống khẩn cấp|A dangerous situation that needs help now|Tình huống nguy hiểm cần giúp đỡ ngay
-q|What does the T in FAST mean?|Chữ T trong FAST nghĩa là gì?|Time to call 911 ~ Đến lúc gọi 911|Temperature ~ Nhiệt độ|Tired ~ Mệt
-q|How fast are chest compressions?|Ép ngực nhanh bao nhiêu?|100 to 120 a minute ~ 100 đến 120 lần một phút|20 a minute ~ 20 lần một phút|300 a minute ~ 300 lần một phút
-q|What should you tell 911 first?|Nên nói gì với 911 trước tiên?|Where you are ~ Bạn đang ở đâu|Your insurance company ~ Tên hãng bảo hiểm|Your job ~ Nghề nghiệp
+q|What does the T in FAST mean?|Chữ T trong FAST nghĩa là gì?|Time to call 911 ~ Đến lúc gọi 911|Take an aspirin ~ Uống một viên aspirin|Tiredness ~ Mệt mỏi
+q|How fast are chest compressions?|Ép ngực nhanh bao nhiêu?|100 to 120 a minute ~ 100 đến 120 lần một phút|About 60 a minute ~ Khoảng 60 lần một phút|As fast as you can ~ Nhanh hết sức có thể
+q|What should you tell 911 first?|Nên nói gì với 911 trước tiên?|Where you are ~ Bạn đang ở đâu|Your insurance number ~ Số bảo hiểm|Your whole medical history ~ Toàn bộ bệnh sử
 r|Say your home address in English out loud, as if you were calling. Was it easy?|Nói to địa chỉ nhà bằng tiếng Anh như đang gọi điện. Có dễ không?
 `);

@@ -9,8 +9,8 @@ v|scarcity|sự khan hiếm|Not having enough for everything we want|Không đ�
 v|opportunity cost|chi phí cơ hội|The value of the best option you did not choose|Giá trị của lựa chọn tốt nhất bạn đã bỏ qua
 v|sunk cost|chi phí chìm|Money or time already spent that cannot be recovered|Tiền hoặc thời gian đã mất, không lấy lại được
 v|trade-off|sự đánh đổi|Giving up some of one thing to get more of another|Bỏ bớt thứ này để được thêm thứ kia
-q|You skip an 80 dollar shift for a free concert. What is the cost?|Bạn bỏ ca làm 80 đô để xem nhạc miễn phí. Chi phí là gì?|80 dollars ~ 80 đô|Zero ~ Không đồng|The singer's salary ~ Lương ca sĩ
-q|A movie is awful and the ticket is paid. What should decide whether you stay?|Phim dở mà vé đã trả. Điều gì nên quyết định bạn ở lại hay không?|How you want to use the next hour ~ Bạn muốn dùng giờ tới ra sao|The ticket price ~ Giá vé|Other people's faces ~ Vẻ mặt người khác
+q|You skip an 80 dollar shift for a free concert. What is the cost?|Bạn bỏ ca làm 80 đô để xem nhạc miễn phí. Chi phí là gì?|80 dollars ~ 80 đô|Zero, because it is free ~ 0 đô, vì vé miễn phí|The usual ticket price ~ Giá vé thông thường
+q|A movie is awful and the ticket is paid. What should decide whether you stay?|Phim dở mà vé đã trả. Điều gì nên quyết định bạn ở lại hay không?|How you want to use the next hour ~ Bạn muốn dùng giờ tới ra sao|How much the ticket cost ~ Giá tấm vé|How long you have already sat there ~ Bạn đã ngồi đó bao lâu
 q|Who faces scarcity?|Ai phải đối mặt với khan hiếm?|Everyone ~ Tất cả mọi người|Only poor people ~ Chỉ người nghèo|Only governments ~ Chỉ chính phủ
 r|What did you say yes to this week, and what did that quietly cost you?|Tuần này bạn đã nhận lời điều gì, và điều đó âm thầm lấy đi của bạn thứ gì?
 
@@ -25,8 +25,8 @@ v|supply|cung|How much sellers will offer at each price|Lượng người bán s
 v|equilibrium|điểm cân bằng|The price where supply equals demand|Mức giá mà cung bằng cầu
 v|shortage|thiếu hụt|When people want more than is for sale|Khi người mua muốn nhiều hơn lượng được bán
 q|A storm destroys coffee farms. What happens to price?|Bão phá vườn cà phê. Giá sẽ thế nào?|It usually rises ~ Thường tăng|It usually falls ~ Thường giảm|It becomes free ~ Thành miễn phí
-q|A price set too low causes what?|Giá bị đặt quá thấp gây ra gì?|A shortage ~ Thiếu hụt|A surplus ~ Dư thừa|More bakers ~ Nhiều thợ bánh hơn
-q|What is equilibrium?|Điểm cân bằng là gì?|Supply equals demand ~ Cung bằng cầu|Everything is cheap ~ Mọi thứ đều rẻ|Nobody buys ~ Không ai mua
+q|A price set too low causes what?|Giá bị đặt quá thấp gây ra gì?|A shortage ~ Thiếu hụt|A surplus ~ Dư thừa|More sellers ~ Nhiều người bán hơn
+q|What is equilibrium?|Điểm cân bằng là gì?|Supply equals demand ~ Cung bằng cầu|The price is fair to everyone ~ Giá công bằng với mọi người|The government sets the price ~ Chính phủ đặt giá
 r|Rent in a city keeps rising. Which could be moving: supply, demand, or both?|Tiền thuê nhà ở một thành phố cứ tăng. Điều gì có thể đang dịch chuyển: cung, cầu, hay cả hai?
 
 @eco3|GDP: measuring the whole bakery|GDP: đo cả tiệm bánh khổng lồ
@@ -39,9 +39,9 @@ v|GDP|tổng sản phẩm quốc nội|The value of everything final produced in
 v|real GDP|GDP thực|GDP with price increases removed|GDP đã loại bỏ phần tăng giá
 v|export|xuất khẩu|Something sold to another country|Thứ bán sang nước khác
 v|standard of living|mức sống|How comfortably people can live|Mức độ thoải mái trong cuộc sống của người dân
-q|What is the biggest part of US GDP?|Phần lớn nhất của GDP Mỹ là gì?|Consumer spending ~ Chi tiêu tiêu dùng|Exports ~ Xuất khẩu|The army ~ Quân đội
+q|What is the biggest part of US GDP?|Phần lớn nhất của GDP Mỹ là gì?|Consumer spending ~ Chi tiêu tiêu dùng|Government spending ~ Chi tiêu của chính phủ|Exports ~ Xuất khẩu
 q|Which one does GDP miss?|GDP bỏ sót điều nào?|Caring for your own child ~ Chăm con của chính mình|A paid haircut ~ Một lần cắt tóc trả tiền|A new factory ~ Một nhà máy mới
-q|Why use real GDP?|Vì sao dùng GDP thực?|To remove price increases ~ Để loại phần tăng giá|To count only cash ~ Để chỉ đếm tiền mặt|To hide bad news ~ Để giấu tin xấu
+q|Why use real GDP?|Vì sao dùng GDP thực?|To remove price increases ~ Để loại phần tăng giá|To count only cash sales ~ Để chỉ tính giao dịch tiền mặt|To compare people's incomes ~ Để so thu nhập giữa mọi người
 r|If you could add one thing to GDP to measure a good life, what would it be?|Nếu được thêm một thứ vào GDP để đo cuộc sống tốt, bạn sẽ thêm gì?
 
 @eco4|Inflation: the shrinking coin|Lạm phát: đồng xu co lại
@@ -70,8 +70,8 @@ v|unemployment rate|tỷ lệ thất nghiệp|The share of the labor force witho
 v|labor force|lực lượng lao động|People working or actively looking for work|Người đang làm hoặc đang tích cực tìm việc
 v|business cycle|chu kỳ kinh doanh|The up and down pattern of an economy|Nhịp lên xuống của nền kinh tế
 q|Who is NOT counted as unemployed?|Ai KHÔNG được tính là thất nghiệp?|Someone who stopped looking ~ Người đã ngừng tìm việc|Someone who applied yesterday ~ Người nộp đơn hôm qua|A laid-off worker sending resumes ~ Người bị sa thải đang gửi hồ sơ
-q|What is a recession?|Suy thoái là gì?|A broad and lasting drop in activity ~ Sự sụt giảm rộng và kéo dài|One bad day for stocks ~ Một ngày cổ phiếu xấu|A tax increase ~ Một đợt tăng thuế
-q|What is the paradox of thrift?|Nghịch lý tiết kiệm là gì?|If all save at once, incomes fall ~ Nếu ai cũng tiết kiệm cùng lúc, thu nhập giảm|Saving is illegal ~ Tiết kiệm là phạm pháp|Rich people never save ~ Người giàu không tiết kiệm
+q|What is a recession?|Suy thoái là gì?|A broad and lasting drop in activity ~ Sự sụt giảm rộng và kéo dài|One bad day for stocks ~ Một ngày chứng khoán tệ|Any month with rising prices ~ Bất kỳ tháng nào giá tăng
+q|What is the paradox of thrift?|Nghịch lý tiết kiệm là gì?|If all save at once, incomes fall ~ Nếu ai cũng tiết kiệm cùng lúc, thu nhập giảm|Saving always makes a country richer ~ Tiết kiệm luôn làm đất nước giàu hơn|Only the rich are able to save ~ Chỉ người giàu mới tiết kiệm được
 r|Which skill of yours would still be useful in a bad economy?|Kỹ năng nào của bạn vẫn có ích khi kinh tế xấu?
 
 @eco6|The Fed: the kingdom's thermostat|Fed: máy điều nhiệt của vương quốc
@@ -84,9 +84,9 @@ v|central bank|ngân hàng trung ương|The institution that manages a country's
 v|interest rate|lãi suất|The price of borrowing money|Cái giá của việc vay tiền
 v|monetary policy|chính sách tiền tệ|Central bank actions on money and interest rates|Hành động của ngân hàng trung ương về tiền và lãi suất
 v|fiscal policy|chính sách tài khóa|Government decisions on taxes and spending|Quyết định của chính phủ về thuế và chi tiêu
-q|Inflation is too high. What does the Fed usually do?|Lạm phát quá cao. Fed thường làm gì?|Raise rates ~ Tăng lãi suất|Lower rates ~ Giảm lãi suất|Print a new flag ~ In cờ mới
-q|Who decides taxes and spending?|Ai quyết định thuế và chi tiêu?|Congress and the President ~ Quốc hội và Tổng thống|The Fed ~ Fed|Credit card companies ~ Công ty thẻ tín dụng
-q|What are the Fed's two main goals?|Hai mục tiêu chính của Fed là gì?|Stable prices and maximum employment ~ Giá ổn định và việc làm tối đa|High stocks and low taxes ~ Cổ phiếu cao và thuế thấp|More exports and gold ~ Nhiều xuất khẩu và vàng
+q|Inflation is too high. What does the Fed usually do?|Lạm phát quá cao. Fed thường làm gì?|Raise rates ~ Tăng lãi suất|Lower rates ~ Giảm lãi suất|Raise income tax ~ Tăng thuế thu nhập
+q|Who decides taxes and spending?|Ai quyết định thuế và chi tiêu?|Congress and the President ~ Quốc hội và Tổng thống|The Fed ~ Fed|The Supreme Court ~ Tòa án Tối cao
+q|What are the Fed's two main goals?|Hai mục tiêu chính của Fed là gì?|Stable prices and maximum employment ~ Giá ổn định và việc làm tối đa|Rising stocks and low taxes ~ Chứng khoán tăng và thuế thấp|More exports and a strong dollar ~ Xuất khẩu nhiều và đô la mạnh
 r|Interest rates go up. Who smiles and who cries?|Lãi suất tăng. Ai cười và ai khóc?
 
 @eco7|Taxes: slices, not cliffs|Thuế: từng lát, không phải vách đá|tax
@@ -99,9 +99,9 @@ v|tax bracket|bậc thuế|A slice of income taxed at one rate|Một lát thu nh
 v|deduction|khoản khấu trừ|An amount subtracted from income before tax|Khoản trừ khỏi thu nhập trước khi tính thuế
 v|deficit|thâm hụt|Spending more than you collect in a year|Chi nhiều hơn thu trong một năm
 v|national debt|nợ công|The total the government owes|Tổng số tiền chính phủ đang nợ
-q|A raise puts you in a higher bracket. What is taxed at the higher rate?|Tăng lương đưa bạn lên bậc cao hơn. Phần nào chịu mức cao?|Only the part above the line ~ Chỉ phần vượt vạch|All of your income ~ Toàn bộ thu nhập|Nothing ~ Không phần nào
-q|What is the difference between deficit and debt?|Thâm hụt và nợ khác nhau thế nào?|One year versus the running total ~ Một năm so với tổng cộng dồn|They are the same ~ Giống nhau|Debt is only for families ~ Nợ chỉ dành cho gia đình
-q|Why is a sales tax called regressive?|Vì sao thuế bán hàng bị gọi là lũy thoái?|It takes a bigger share of small incomes ~ Nó lấy tỷ lệ lớn hơn từ thu nhập nhỏ|It is illegal ~ Nó phạm pháp|It is paid yearly ~ Nó đóng hằng năm
+q|A raise puts you in a higher bracket. What is taxed at the higher rate?|Tăng lương đưa bạn lên bậc cao hơn. Phần nào chịu mức cao?|Only the part above the line ~ Chỉ phần vượt vạch|All of your income ~ Toàn bộ thu nhập|Only the raise, whatever its size ~ Chỉ phần tăng lương, bất kể bao nhiêu
+q|What is the difference between deficit and debt?|Thâm hụt và nợ khác nhau thế nào?|One year versus the running total ~ Một năm so với tổng cộng dồn|They are two words for one thing ~ Hai từ chỉ cùng một thứ|State money versus federal money ~ Tiền tiểu bang so với tiền liên bang
+q|Why is a sales tax called regressive?|Vì sao thuế bán hàng bị gọi là lũy thoái?|It takes a bigger share of small incomes ~ Nó lấy tỷ lệ lớn hơn từ thu nhập nhỏ|The rate falls as prices rise ~ Thuế suất giảm khi giá tăng|Only small shops must pay it ~ Chỉ cửa hàng nhỏ phải đóng
 r|If you could choose where your next tax dollar went, where would it go?|Nếu được chọn đồng thuế tiếp theo đi đâu, bạn sẽ gửi nó tới đâu?
 
 @eco8|Credit, saving and the snowball|Tín dụng, tiết kiệm và quả cầu tuyết|compound
@@ -115,7 +115,7 @@ v|credit score|điểm tín dụng|A number showing how reliably you repay debt|
 v|diversification|đa dạng hóa|Spreading money so one loss hurts less|Chia tiền ra để một khoản lỗ bớt đau
 v|index fund|quỹ chỉ số|A fund that holds a whole list of stocks or bonds|Quỹ nắm giữ cả một danh sách cổ phiếu hoặc trái phiếu
 q|Money grows at 8 percent. About how long to double?|Tiền tăng 8 phần trăm mỗi năm. Khoảng bao lâu gấp đôi?|9 years ~ 9 năm|2 years ~ 2 năm|40 years ~ 40 năm
-q|What matters most to a credit score?|Điều gì quan trọng nhất với điểm tín dụng?|Paying on time ~ Trả đúng hạn|Having many cards ~ Có nhiều thẻ|Your job title ~ Chức danh công việc
+q|What matters most to a credit score?|Điều gì quan trọng nhất với điểm tín dụng?|Paying on time ~ Trả đúng hạn|Having many cards ~ Có nhiều thẻ|Earning a high salary ~ Lương cao
 q|Someone guarantees 30 percent profit with no risk. It is probably?|Ai đó đảm bảo lời 30 phần trăm không rủi ro. Có lẽ đó là?|A scam ~ Lừa đảo|A bond ~ Trái phiếu|An index fund ~ Quỹ chỉ số
 r|What small amount could you start saving every week, and what would the snowball be for?|Mỗi tuần bạn có thể bắt đầu để dành khoản nhỏ nào, và quả cầu tuyết ấy dành cho điều gì?
 
@@ -129,7 +129,7 @@ v|tariff|thuế quan|A tax on goods from another country|Thuế đánh lên hàn
 v|comparative advantage|lợi thế so sánh|Being able to make something at a lower opportunity cost|Có thể làm ra thứ gì đó với chi phí cơ hội thấp hơn
 v|capitalism|chủ nghĩa tư bản|A system based on private ownership and markets|Hệ thống dựa trên sở hữu tư nhân và thị trường
 v|externality|ngoại ứng|A side effect on people outside a deal, such as pollution|Tác động phụ lên người ngoài cuộc, như ô nhiễm
-q|Who pays a tariff at the border?|Ai trả thuế quan tại biên giới?|The importer ~ Bên nhập khẩu|The foreign king ~ Vua nước ngoài|Nobody ~ Không ai
+q|Who pays a tariff at the border?|Ai trả thuế quan tại biên giới?|The importer ~ Bên nhập khẩu|The foreign government ~ Chính phủ nước ngoài|The ship's owner ~ Chủ tàu
 q|Who argued that governments should spend more in a slump?|Ai cho rằng chính phủ nên chi nhiều hơn khi suy thoái?|Keynes ~ Keynes|Adam Smith ~ Adam Smith|Marx ~ Marx
 q|Trade raises average income. Is everyone better off?|Thương mại nâng thu nhập trung bình. Ai cũng khá hơn không?|Not always ~ Không phải lúc nào cũng vậy|Always ~ Luôn luôn|Trade never helps ~ Thương mại không bao giờ có ích
 r|Look at five things near you. Where were they made, and why there?|Nhìn năm món đồ quanh bạn. Chúng được làm ở đâu, và vì sao ở đó?

@@ -10,9 +10,9 @@ v|social contract|khế ước xã hội|An agreement to follow shared rules in 
 v|public good|hàng hóa công cộng|Something everyone can use, and hard to keep anyone out of|Thứ ai cũng dùng được và khó ngăn ai dùng
 v|republic|nền cộng hòa|A country run by elected representatives, not a king or queen|Quốc gia do đại diện được bầu điều hành, không phải vua chúa
 v|constitution|hiến pháp|The highest set of rules, which even the government must obey|Bộ luật cao nhất mà cả chính phủ cũng phải tuân theo
-q|What do people get in a social contract?|Trong khế ước xã hội, người dân nhận lại gì?|Protection and fair rules ~ Sự bảo vệ và luật công bằng|Free money every month ~ Tiền miễn phí mỗi tháng|The right to ignore laws ~ Quyền phớt lờ luật pháp
+q|What do people get in a social contract?|Trong khế ước xã hội, người dân nhận lại gì?|Protection and fair rules ~ Sự bảo vệ và luật công bằng|A share of the taxes ~ Một phần tiền thuế|A promise of equal wealth ~ Lời hứa giàu như nhau
 q|Which one is a public good?|Đâu là hàng hóa công cộng?|Street lights ~ Đèn đường|A cup of bubble tea ~ Một ly trà sữa|A concert ticket ~ Một tấm vé ca nhạc
-q|In a representative democracy, who writes most laws?|Trong dân chủ đại diện, ai viết phần lớn luật?|People chosen by voters ~ Người được cử tri bầu ra|A royal family ~ Một hoàng gia|Every citizen votes on every law ~ Mọi công dân bỏ phiếu cho từng luật
+q|In a representative democracy, who writes most laws?|Trong dân chủ đại diện, ai viết phần lớn luật?|People chosen by voters ~ Người được cử tri bầu ra|Judges on the highest court ~ Thẩm phán tòa cao nhất|Every citizen votes on every law ~ Mọi công dân bầu từng đạo luật
 r|Which one thing would you want a government to do, and which one thing should it never do?|Bạn muốn chính phủ làm điều gì nhất, và điều gì chính phủ không bao giờ nên làm?
 
 @pol2|The rulebook: the US Constitution|Cuốn luật chơi: Hiến pháp Mỹ
@@ -25,9 +25,9 @@ v|amendment|tu chính án|An official change or addition to the Constitution|M�
 v|ratify|phê chuẩn|To approve something officially so that it counts|Chính thức chấp thuận để điều gì đó có hiệu lực
 v|delegate|đại biểu|A person sent to speak and decide for a group|Người được cử đi nói và quyết định thay một nhóm
 v|compromise|thỏa hiệp|A deal in which each side gives up something|Thỏa thuận mà mỗi bên đều nhường một phần
-q|Why was a new constitution written in 1787?|Vì sao năm 1787 phải viết hiến pháp mới?|The first system was too weak ~ Hệ thống đầu tiên quá yếu|A king asked for it ~ Một vị vua yêu cầu|The old one was lost ~ Bản cũ bị thất lạc
+q|Why was a new constitution written in 1787?|Vì sao năm 1787 phải viết hiến pháp mới?|The first system was too weak ~ Hệ thống đầu tiên quá yếu|The first system was too strong ~ Hệ thống đầu quá mạnh|Britain asked for a new one ~ Nước Anh đòi một bản mới
 q|How many amendments does it have?|Hiến pháp Mỹ có bao nhiêu tu chính án?|27 ~ 27|10 ~ 10|50 ~ 50
-q|Why is it hard to change?|Vì sao Hiến pháp khó sửa?|So basic rules do not flip with every mood ~ Để luật gốc không đổi theo cảm xúc nhất thời|Because nobody can read it ~ Vì không ai đọc được|Because changes are illegal ~ Vì sửa đổi là phạm pháp
+q|Why is it hard to change?|Vì sao Hiến pháp khó sửa?|So basic rules do not flip with every mood ~ Để luật gốc không đổi theo cảm xúc nhất thời|So that judges can write it ~ Để thẩm phán viết được nó|Because the states have no say ~ Vì các tiểu bang không có tiếng nói
 r|If your family wrote a constitution, what would rule number one be?|Nếu gia đình bạn viết một bản hiến pháp, điều số một sẽ là gì?
 
 @pol3|Three branches, one balance|Ba nhánh quyền lực, một thế cân bằng
@@ -115,9 +115,9 @@ v|liberal|người cấp tiến, tự do (ở Mỹ)|In the US, someone who favor
 v|conservative|người bảo thủ|Someone who favors tradition, limited government and free markets|Người đề cao truyền thống, chính phủ hạn chế và thị trường tự do
 v|moderate|người ôn hòa|Someone with views near the middle or mixed|Người có quan điểm ở giữa hoặc pha trộn
 v|ideology|hệ tư tưởng|A connected set of ideas about how society should work|Tập hợp ý tưởng gắn kết về cách xã hội nên vận hành
-q|Which worry is more typical of conservatives?|Nỗi lo nào điển hình hơn của phe bảo thủ?|Government grows too large ~ Chính phủ phình quá to|There are too few regulations ~ Có quá ít quy định|Taxes are too low ~ Thuế quá thấp
-q|What does a moderate often prefer?|Người ôn hòa thường thích gì?|Gradual change and compromise ~ Thay đổi dần và thỏa hiệp|No elections ~ Không bầu cử|Only extreme solutions ~ Chỉ giải pháp cực đoan
-q|What does liberal often mean outside the US?|Ngoài nước Mỹ, liberal thường chỉ điều gì?|Free markets and individual freedom ~ Thị trường tự do và tự do cá nhân|Royal rule ~ Chế độ quân chủ|Military government ~ Chính quyền quân sự
+q|Which worry is more typical of conservatives?|Nỗi lo nào điển hình hơn của phe bảo thủ?|Government grows too large ~ Chính phủ phình quá to|Companies have too much freedom ~ Doanh nghiệp quá tự do|Taxes on the rich are too low ~ Thuế người giàu quá thấp
+q|What does a moderate often prefer?|Người ôn hòa thường thích gì?|Gradual change and compromise ~ Thay đổi dần và thỏa hiệp|Fast change led by one party ~ Thay đổi nhanh do một đảng dẫn|Keeping every law as it is ~ Giữ nguyên mọi luật
+q|What does liberal often mean outside the US?|Ngoài nước Mỹ, liberal thường chỉ điều gì?|Free markets and individual freedom ~ Thị trường tự do và tự do cá nhân|A bigger state and higher taxes ~ Nhà nước lớn hơn và thuế cao hơn|Rule by the military ~ Quân đội cầm quyền
 r|Pick an issue. Can you explain each side so well that its supporters would nod?|Chọn một vấn đề. Bạn có thể giải thích mỗi bên hay đến mức người ủng hộ họ gật đầu không?
 
 @pol9|Parties, money and the news|Đảng phái, tiền bạc và tin tức
@@ -131,7 +131,7 @@ v|independent|cử tri độc lập|A voter who does not belong to a party|Cử 
 v|bias|thiên kiến|A lean toward one side, sometimes without noticing|Sự nghiêng về một phía, đôi khi không tự nhận ra
 v|lateral reading|đọc ngang, đối chiếu nguồn|Checking a claim by looking at other sources|Kiểm tra một thông tin bằng cách xem nguồn khác
 q|Which animal stands for the Republican Party?|Con vật nào là biểu tượng đảng Cộng hòa?|Elephant ~ Voi|Donkey ~ Lừa|Eagle ~ Đại bàng
-q|What makes small parties struggle?|Điều gì khiến đảng nhỏ khó phát triển?|Only the top vote-getter wins a seat ~ Chỉ người nhiều phiếu nhất có ghế|They are illegal ~ Họ bị cấm|They cannot advertise ~ Họ không được quảng cáo
+q|What makes small parties struggle?|Điều gì khiến đảng nhỏ khó phát triển?|Only the top vote-getter wins a seat ~ Chỉ người nhiều phiếu nhất có ghế|They need approval from the big ones ~ Họ cần đảng lớn cho phép|They cannot run for Congress ~ Họ không được tranh cử vào Quốc hội
 q|A headline makes you furious. Best first move?|Một tiêu đề làm bạn nổi giận. Nên làm gì trước?|Check other sources ~ Kiểm tra nguồn khác|Share it fast ~ Chia sẻ thật nhanh|Believe it ~ Tin luôn
 r|Where do you get your news, and which view do you almost never hear?|Bạn lấy tin từ đâu, và quan điểm nào bạn hầu như không bao giờ nghe?
 `);

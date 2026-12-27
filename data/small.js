@@ -8,8 +8,8 @@ s|And the nightly brain cleaning? Researchers still argue about how it works, mo
 v|regular|đều đặn|Happening at the same times|Diễn ra vào cùng giờ
 v|link|mối liên quan|Two things that appear together|Hai điều xuất hiện cùng nhau
 v|cause|nguyên nhân|What makes something happen|Điều làm việc khác xảy ra
-q|What does the 10 to 11 pm study show?|Nghiên cứu 10 đến 11 giờ đêm cho thấy gì?|A link, not a cause ~ Mối liên quan, không phải nguyên nhân|That 11:01 pm is dangerous ~ 11 giờ 01 là nguy hiểm|That sleep is useless ~ Ngủ là vô ích
-q|Which matters most for a late sleeper?|Người ngủ trễ nên chú ý nhất điều gì?|Enough sleep at steady hours ~ Ngủ đủ, giờ giấc đều|One perfect night ~ Một đêm hoàn hảo|Counting sheep ~ Đếm cừu
+q|What does the 10 to 11 pm study show?|Nghiên cứu 10 đến 11 giờ đêm cho thấy gì?|A link, not a cause ~ Mối liên quan, không phải nguyên nhân|That 11:01 pm is dangerous ~ Rằng 23:01 là nguy hiểm|That late sleep causes heart disease ~ Rằng ngủ muộn gây bệnh tim
+q|Which matters most for a late sleeper?|Người ngủ trễ nên chú ý nhất điều gì?|Enough sleep at steady hours ~ Ngủ đủ, giờ giấc đều|Being asleep by 10 pm ~ Ngủ trước 22 giờ|One very long sleep on Sunday ~ Một giấc thật dài vào chủ nhật
 r|On which days do your sleep hours jump around the most?|Ngày nào giờ ngủ của bạn nhảy lung tung nhất?
 u|SLEEP 2024: regularity and mortality (UK Biobank)|https://www.ukbiobank.ac.uk/publications/sleep-regularity-is-a-stronger-predictor-of-mortality-risk-than-sleep-duration-a-prospective-cohort-study/
 u|European Heart Journal Digital Health 2021: sleep onset and heart disease|https://academic.oup.com/ehjdh/article/2/4/658/6423198
@@ -37,8 +37,8 @@ s|Why light? Rooms are usually at least ten times dimmer than outdoors. A gray s
 v|minimum|mức tối thiểu|The least amount needed|Lượng ít nhất cần có
 v|mood|tâm trạng|How you feel for a while|Cảm xúc kéo dài một lúc
 v|dim|mờ, thiếu sáng|Not bright|Không đủ sáng
-q|What did the English study talk about?|Nghiên cứu ở Anh nói về điều gì?|120 minutes a week in nature ~ 120 phút mỗi tuần trong thiên nhiên|Two hours every morning ~ Hai tiếng mỗi sáng|Sunbathing ~ Tắm nắng
-q|Is a gray sky useful?|Trời xám có ích không?|Yes, it is still brighter than most rooms ~ Có, vẫn sáng hơn đa số căn phòng|No, not at all ~ Không hề|Only in July ~ Chỉ trong tháng Bảy
+q|What did the English study talk about?|Nghiên cứu ở Anh nói về điều gì?|120 minutes a week in nature ~ 120 phút mỗi tuần trong thiên nhiên|Two hours every morning ~ Hai tiếng mỗi sáng|120 minutes of exercise a day ~ 120 phút tập mỗi ngày
+q|Is a gray sky useful?|Trời xám có ích không?|Yes, it is still brighter than most rooms ~ Có, vẫn sáng hơn đa số căn phòng|No, only direct sun counts ~ Không, chỉ nắng trực tiếp mới tính|Yes, it is brighter than blue sky ~ Có, nó sáng hơn trời xanh
 r|Which small daily thing could you move outdoors?|Việc nhỏ nào mỗi ngày bạn có thể đem ra ngoài trời làm?
 u|Scientific Reports 2019: 120 minutes a week in nature|https://www.nature.com/articles/s41598-019-44097-3
 u|American Academy of Ophthalmology: children and time outdoors|https://aao.org/eye-health/news/prevent-childhood-myopia-sunshine-outdoors
@@ -54,7 +54,7 @@ s|Talk to a doctor if you cannot shift, feel tired despite enough sleep, or feel
 v|relative risk|nguy cơ tương đối|Risk compared with another group|Nguy cơ so với nhóm khác
 v|blood sugar|đường huyết|The amount of sugar in the blood|Lượng đường trong máu
 v|night owl|cú đêm|A person who naturally stays up late|Người có xu hướng thức khuya
-q|In the Finnish study, what explained most of the extra risk?|Trong nghiên cứu Phần Lan, điều gì giải thích phần lớn nguy cơ tăng thêm?|Smoking and alcohol ~ Thuốc lá và rượu|The moon ~ Mặt trăng|Loud music ~ Nhạc to
+q|In the Finnish study, what explained most of the extra risk?|Trong nghiên cứu Phần Lan, điều gì giải thích phần lớn nguy cơ tăng thêm?|Smoking and alcohol ~ Thuốc lá và rượu|The hour of going to bed ~ Giờ đi ngủ|Working at night ~ Làm việc ban đêm
 q|Which step comes first when shifting earlier?|Muốn ngủ sớm hơn, bước nào làm trước?|One steady wake time ~ Một giờ dậy cố định|Skipping all meals ~ Bỏ hết bữa ăn|Staying up all night ~ Thức trắng đêm
 r|Which one change would be easiest for you this week?|Thay đổi nào dễ nhất với bạn trong tuần này?
 u|European Heart Journal Digital Health 2021|https://academic.oup.com/ehjdh/article/2/4/658/6423198

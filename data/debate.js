@@ -9,9 +9,9 @@ v|claim|khẳng định, luận điểm|The statement you want people to accept|
 v|impact|tác động|Why the point matters in real life|Vì sao luận điểm quan trọng trong đời thật
 v|signpost|câu chỉ đường|Words that tell listeners where you are|Lời báo cho người nghe biết bạn đang ở đâu
 v|motion|kiến nghị tranh luận|The statement being debated|Câu được đem ra tranh luận
-q|What are the four parts?|Bốn phần là gì?|Claim, reason, evidence, impact ~ Khẳng định, lý do, bằng chứng, tác động|Joke, insult, shout, exit ~ Đùa, chê, hét, bỏ đi|Hello, story, song, goodbye ~ Chào, kể, hát, tạm biệt
-q|Why use fewer points?|Vì sao nên dùng ít luận điểm?|Opponents attack the weakest one ~ Đối phương đánh vào điểm yếu nhất|Rules forbid three ~ Luật cấm ba điểm|Listeners hate reasons ~ Người nghe ghét lý do
-q|Which sentence is a signpost?|Câu nào là câu chỉ đường?|I have two reasons ~ Tôi có hai lý do|Everyone knows this ~ Ai cũng biết điều này|You are wrong ~ Bạn sai rồi
+q|What are the four parts?|Bốn phần là gì?|Claim, reason, evidence, impact ~ Khẳng định, lý do, bằng chứng, tác động|Story, joke, statistic, slogan ~ Câu chuyện, câu đùa, số liệu, khẩu hiệu|Question, answer, question, answer ~ Hỏi, đáp, hỏi, đáp
+q|Why use fewer points?|Vì sao nên dùng ít luận điểm?|Opponents attack the weakest one ~ Đối phương đánh vào điểm yếu nhất|Judges count only the first one ~ Giám khảo chỉ tính ý đầu|Short speeches always win ~ Bài nói ngắn luôn thắng
+q|Which sentence is a signpost?|Câu nào là câu chỉ đường?|I have two reasons ~ Tôi có hai lý do|Everyone knows this is true ~ Ai cũng biết điều này đúng|You are not listening to me ~ Bạn không nghe tôi nói gì cả
 r|Build one four-part point about something you want changed at home or work.|Dựng một luận điểm bốn phần về điều bạn muốn thay đổi ở nhà hoặc chỗ làm.
 
 @deb2|Answer without attacking|Phản biện mà không công kích
@@ -24,8 +24,8 @@ v|rebuttal|lời phản biện|An answer that weakens the other side's point|Câ
 v|concede|thừa nhận, nhường điểm|To admit that something is true|Thừa nhận điều gì đó là đúng
 v|counterexample|phản ví dụ|One case that breaks a general claim|Một trường hợp phá vỡ khẳng định chung
 v|burden of proof|nghĩa vụ chứng minh|The duty of the person who claims to show evidence|Trách nhiệm đưa bằng chứng của người khẳng định
-q|What comes after they say, but, because?|Sau họ nói, nhưng, bởi vì là gì?|Therefore ~ Do đó|Anyway ~ Thôi kệ|Sorry ~ Xin lỗi
-q|Why restate their point first?|Vì sao nhắc lại ý họ trước?|To show you listened ~ Để chứng tỏ bạn đã nghe|To waste time ~ Để câu giờ|To mock them ~ Để chế giễu
+q|What comes after they say, but, because?|Sau họ nói, nhưng, bởi vì là gì?|Therefore ~ Do đó|However ~ Tuy nhiên|For example ~ Ví dụ
+q|Why restate their point first?|Vì sao nhắc lại ý họ trước?|To show you listened ~ Để chứng tỏ bạn đã nghe|To gain time to think ~ Để có thêm giờ suy nghĩ|To show that it is silly ~ Để cho thấy nó ngớ ngẩn
 q|It is true, but something matters more. Which move is it?|Đúng, nhưng có điều quan trọng hơn. Đó là cách nào?|Weighing ~ Cân tầm quan trọng|Denying the fact ~ Phủ nhận sự thật|A personal attack ~ Công kích cá nhân
 r|Write a they say, but, because, therefore answer to an opinion you met this week.|Viết câu trả lời họ nói, nhưng, bởi vì, do đó cho một ý kiến bạn gặp tuần này.
 
@@ -39,9 +39,9 @@ v|premise|tiền đề|An idea a question or argument is built on|Ý nền tản
 v|clarify|làm rõ|To make the meaning clear|Làm cho ý nghĩa rõ ràng
 v|loaded question|câu hỏi gài bẫy|A question that hides an accusation|Câu hỏi giấu sẵn lời buộc tội
 v|open question|câu hỏi mở|A question that cannot be answered yes or no|Câu hỏi không thể trả lời có hoặc không
-q|Which question invites thinking?|Câu nào mời gọi suy nghĩ?|What would change your mind? ~ Điều gì sẽ làm bạn đổi ý?|Are you blind? ~ Bạn mù à?|Why do you lie? ~ Sao bạn nói dối?
-q|When did you stop wasting money? How do you answer?|Bạn thôi phí tiền từ khi nào? Trả lời sao?|Reject the premise calmly ~ Bình tĩnh bác tiền đề|Say last week ~ Nói tuần trước|Shout ~ Hét lên
-q|Why define words first?|Vì sao cần định nghĩa từ trước?|People may mean different things ~ Mỗi người có thể hiểu khác nhau|To sound rich ~ Để nghe sang|To avoid the topic ~ Để né chủ đề
+q|Which question invites thinking?|Câu nào mời gọi suy nghĩ?|What would change your mind? ~ Điều gì sẽ làm bạn đổi ý?|Do you really believe that? ~ Bạn tin điều đó thật à?|Don't you agree with me? ~ Bạn không đồng ý với tôi sao?
+q|When did you stop wasting money? How do you answer?|Bạn thôi phí tiền từ khi nào? Trả lời sao?|Reject the premise calmly ~ Bình tĩnh bác tiền đề|Say about last week ~ Nói là khoảng tuần trước|Ask them the same question back ~ Hỏi ngược lại y câu đó
+q|Why define words first?|Vì sao cần định nghĩa từ trước?|People may mean different things ~ Mỗi người có thể hiểu khác nhau|It uses up the other side's time ~ Để chiếm giờ của bên kia|Judges give points for long words ~ Giám khảo cho điểm từ dài
 r|Write three open questions you could ask someone who disagrees with you.|Viết ba câu hỏi mở bạn có thể hỏi người không đồng ý với mình.
 
 @deb4|Calm body, clear voice|Cơ thể bình tĩnh, giọng nói rõ
@@ -54,9 +54,9 @@ v|confidence|sự tự tin|Trust in your own ability|Niềm tin vào khả năng
 v|interrupt|ngắt lời|To speak before someone has finished|Nói chen khi người khác chưa nói xong
 v|emphasis|sự nhấn mạnh|Extra force on an important word|Nhấn giọng vào từ quan trọng
 v|common ground|điểm chung|Something both sides agree on|Điều cả hai bên cùng đồng ý
-q|Your heart is racing. What helps most here?|Tim bạn đập nhanh. Theo bài, điều gì giúp nhất?|Tell yourself you are excited ~ Tự nhủ mình đang hào hứng|Speak twice as fast ~ Nói nhanh gấp đôi|Hide ~ Trốn đi
-q|How do you become clearer with an accent?|Làm sao nói rõ hơn khi có giọng địa phương?|Slower, shorter, stress key words ~ Chậm, ngắn, nhấn từ khóa|Louder and faster ~ To và nhanh hơn|Never speak ~ Không nói
-q|Someone interrupts. What do you say?|Ai đó ngắt lời. Bạn nói gì?|Please let me finish, then I want to hear you ~ Cho tôi nói hết, rồi tôi muốn nghe bạn|Shut up ~ Im đi|Nothing ever ~ Không bao giờ nói gì
+q|Your heart is racing. What helps most here?|Tim bạn đập nhanh. Theo bài, điều gì giúp nhất?|Tell yourself you are excited ~ Tự nhủ mình đang hào hứng|Tell yourself to stop feeling nervous ~ Bảo mình đừng hồi hộp nữa|Speak faster to finish sooner ~ Nói nhanh hơn cho mau xong
+q|How do you become clearer with an accent?|Làm sao nói rõ hơn khi có giọng địa phương?|Slower, shorter, stress key words ~ Chậm, ngắn, nhấn từ khóa|Louder, faster, longer words ~ To hơn, nhanh hơn, từ dài hơn|Copy a native speaker exactly ~ Bắt chước y hệt người bản xứ
+q|Someone interrupts. What do you say?|Ai đó ngắt lời. Bạn nói gì?|Please let me finish, then I want to hear you ~ Cho tôi nói hết, rồi tôi muốn nghe bạn|You always interrupt people ~ Bạn lúc nào cũng ngắt lời|Say nothing and give up your point ~ Im lặng và bỏ luôn ý của mình
 r|Record or say one minute about something you love. Which sentence sounded most like you?|Nói một phút về điều bạn yêu thích. Câu nào nghe giống bạn nhất?
 `);
 

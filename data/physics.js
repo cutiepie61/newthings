@@ -8,7 +8,7 @@ s|That makes every telescope a kind of time machine. The farther you look, the o
 v|light-year|năm ánh sáng|How far light travels in one year|Quãng đường ánh sáng đi được trong một năm
 v|telescope|kính thiên văn|A tool that gathers light from far things|Dụng cụ gom ánh sáng từ vật ở xa
 v|distance|khoảng cách|How far apart two things are|Hai vật cách nhau bao xa
-q|How old is the sunlight on your hand?|Ánh nắng trên tay bạn bao nhiêu tuổi?|About 8 minutes ~ Khoảng 8 phút|It is instant ~ Tới ngay tức thì|About 8 years ~ Khoảng 8 năm
+q|How old is the sunlight on your hand?|Ánh nắng trên tay bạn bao nhiêu tuổi?|About 8 minutes ~ Khoảng 8 phút|No time, light is instant ~ Không mất giây nào, ánh sáng tức thì|About one day ~ Khoảng một ngày
 q|What does a light-year measure?|Năm ánh sáng đo cái gì?|Distance ~ Khoảng cách|Time ~ Thời gian|Brightness ~ Độ sáng
 r|A star's light left it in the year you were born. What would you tell that star has happened since?|Có ngôi sao mà ánh sáng rời nó vào năm bạn sinh ra. Bạn sẽ kể cho nó nghe chuyện gì từ đó đến nay?
 u|Space.com: how fast is light?|https://www.space.com/15830-light-speed.html
@@ -21,8 +21,8 @@ s|It is small, but it is real. Satellite navigation has to correct its clocks fo
 v|gravity|trọng lực, lực hấp dẫn|The pull between things that have mass|Lực kéo giữa các vật có khối lượng
 v|clock|đồng hồ|A tool that counts something regular|Dụng cụ đếm một thứ lặp lại đều đặn
 v|relativity|thuyết tương đối|Einstein's theory of space, time and gravity|Lý thuyết của Einstein về không gian, thời gian và hấp dẫn
-q|Which clock runs faster?|Đồng hồ nào chạy nhanh hơn?|The higher one ~ Cái ở cao hơn|The lower one ~ Cái ở thấp hơn|The more expensive one ~ Cái đắt tiền hơn
-q|Can you feel this difference in daily life?|Bạn có cảm thấy khác biệt này hằng ngày không?|No, it is far too small ~ Không, nó quá nhỏ|Yes, on every staircase ~ Có, ở mọi cầu thang|Only in winter ~ Chỉ vào mùa đông
+q|Which clock runs faster?|Đồng hồ nào chạy nhanh hơn?|The higher one ~ Cái ở cao hơn|The lower one ~ Đồng hồ ở thấp hơn|Neither, they always agree ~ Không cái nào, chúng luôn khớp
+q|Can you feel this difference in daily life?|Bạn có cảm thấy khác biệt này hằng ngày không?|No, it is far too small ~ Không, nó quá nhỏ|Yes, on a tall building ~ Có, trên tòa nhà cao|No, it does not really happen ~ Không, nó không thật sự xảy ra
 r|When does time feel slow to you, even though the clock says otherwise?|Khi nào bạn thấy thời gian trôi chậm, dù đồng hồ không nói vậy?
 u|NIST: two clocks and Einstein's relativity on a personal scale|https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal
 
@@ -34,8 +34,8 @@ s|So each one arrives like a particle but spreads its chances like a wave. Physi
 v|wave|sóng|A pattern of ups and downs that travels|Một dạng lên xuống lan truyền đi
 v|particle|hạt|A tiny piece of matter or light|Một mẩu rất nhỏ của vật chất hay ánh sáng
 v|pattern|hoa văn, quy luật|Something arranged in a regular way|Sự sắp xếp có quy luật
-q|What did single electrons build after two hours?|Sau hai tiếng, từng electron tạo thành gì?|Stripes, like waves ~ Các sọc, như sóng|One big dot ~ Một chấm lớn|Nothing ~ Không gì cả
-q|What is still debated?|Điều gì vẫn còn tranh luận?|What the result means ~ Kết quả đó có nghĩa gì|Whether the stripes appear ~ Có sọc hay không|Whether electrons exist ~ Có electron hay không
+q|What did single electrons build after two hours?|Sau hai tiếng, từng electron tạo thành gì?|Stripes, like waves ~ Các sọc, như sóng|Two lines, one behind each slit ~ Hai vạch, mỗi vạch sau một khe|One spot in the middle ~ Một đốm ở giữa
+q|What is still debated?|Điều gì vẫn còn tranh luận?|What the result means ~ Kết quả đó có nghĩa gì|Whether the stripes appear ~ Các vạch có xuất hiện không|Whether electrons exist ~ Electron có tồn tại không
 r|Can you enjoy a question that has no agreed answer yet?|Bạn có thấy vui với một câu hỏi chưa có lời giải chung không?
 u|Physics World: double slits with single atoms|https://physicsworld.com/a/double-slits-with-single-atoms
 
@@ -47,8 +47,8 @@ s|That "nothing" was a treasure. Light has the same speed in every direction, an
 v|liquid|chất lỏng|Something that flows, like water|Thứ có thể chảy, như nước
 v|patience|sự kiên nhẫn|Being able to wait calmly|Khả năng chờ đợi bình tĩnh
 v|null result|kết quả không|An experiment that finds no effect|Thí nghiệm không tìm thấy hiệu ứng nào
-q|What did the pitch show?|Hắc ín cho thấy điều gì?|It is a very slow liquid ~ Nó là chất lỏng rất chậm|It is a metal ~ Nó là kim loại|It is alive ~ Nó còn sống
-q|Why was finding nothing useful in 1887?|Vì sao năm 1887 "chẳng thấy gì" lại có ích?|It showed the old idea was wrong ~ Nó cho thấy ý cũ sai|It saved money ~ Nó đỡ tốn tiền|It proved ether exists ~ Nó chứng minh có ête
+q|What did the pitch show?|Hắc ín cho thấy điều gì?|It is a very slow liquid ~ Nó là chất lỏng rất chậm|It is a solid that never moves ~ Nó là chất rắn không bao giờ chảy|It melts only in summer ~ Nó chỉ chảy vào mùa hè
+q|Why was finding nothing useful in 1887?|Vì sao năm 1887 "chẳng thấy gì" lại có ích?|It showed the old idea was wrong ~ Nó cho thấy ý cũ sai|It proved that ether exists ~ Nó chứng minh ê-te tồn tại|It showed the tools were broken ~ Nó cho thấy dụng cụ bị hỏng
 r|What in your life moves like pitch: slowly, but it moves?|Điều gì trong đời bạn giống hắc ín: rất chậm, nhưng vẫn đang chảy?
 u|University of Queensland: the pitch drop experiment|https://news.uq.edu.au/2014-11-10-explainer-pitch-drop-experiment
 u|Smithsonian Science Education Center: the most famous failed experiment|https://ssec.si.edu/stemvisions-blog/most-famous-failed-experiment
@@ -61,8 +61,8 @@ s|Until then we had mostly looked at the sky. Now we can also listen, and hear t
 v|ripple|gợn sóng|A small wave that spreads out|Con sóng nhỏ lan ra
 v|black hole|lỗ đen|A place where gravity is so strong that light cannot leave|Nơi lực hấp dẫn mạnh đến mức ánh sáng không thoát ra được
 v|detector|máy dò|A tool that notices something we cannot sense|Dụng cụ nhận ra thứ ta không cảm thấy được
-q|What made the first ripple LIGO felt?|Điều gì tạo ra gợn sóng đầu tiên LIGO bắt được?|Two black holes merging ~ Hai lỗ đen nhập vào nhau|An airplane ~ Một chiếc máy bay|The moon ~ Mặt trăng
-q|How long after Einstein's theory was it found?|Tìm thấy sau lý thuyết của Einstein bao lâu?|About 100 years ~ Khoảng 100 năm|One week ~ Một tuần|10 years ~ 10 năm
+q|What made the first ripple LIGO felt?|Điều gì tạo ra gợn sóng đầu tiên LIGO bắt được?|Two black holes merging ~ Hai lỗ đen nhập vào nhau|A star exploding nearby ~ Một ngôi sao nổ ở gần|The moon passing overhead ~ Mặt trăng đi ngang qua
+q|How long after Einstein's theory was it found?|Tìm thấy sau lý thuyết của Einstein bao lâu?|About 100 years ~ Khoảng 100 năm|About 10 years ~ Khoảng 10 năm|About 30 years ~ Khoảng 30 năm
 r|What would you keep looking for, even if it took a hundred years?|Điều gì bạn vẫn muốn đi tìm, dù mất cả trăm năm?
 u|LIGO Caltech: what are gravitational waves?|https://ligo.caltech.edu/page/what-are-gw
 `);

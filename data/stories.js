@@ -9,8 +9,8 @@ s|Read Dune as a question about systems: who controls the water, the food and th
 v|dune|đồi cát|A hill of sand made by wind|Đồi cát do gió tạo nên
 v|ecology|sinh thái học|The study of how living things and places fit together|Ngành học về cách sinh vật và nơi sống gắn với nhau
 v|reject|từ chối|To say no to something offered|Nói không với điều được đưa ra
-q|What gave Herbert the first idea?|Điều gì cho Herbert ý tưởng đầu tiên?|Grass planted to hold back sand ~ Cỏ trồng để giữ cát|A trip to the moon ~ Một chuyến lên mặt trăng|A cooking show ~ Một chương trình nấu ăn
-q|How did publishers first react to Dune?|Lúc đầu các nhà xuất bản phản ứng ra sao?|Many said no ~ Nhiều nơi từ chối|All of them fought over it ~ Nơi nào cũng giành|They made it a film at once ~ Họ làm phim ngay
+q|What gave Herbert the first idea?|Điều gì cho Herbert ý tưởng đầu tiên?|Grass planted to hold back sand ~ Cỏ trồng để giữ cát|A storm he saw at sea ~ Cơn bão ông thấy ngoài biển|A dream about giant worms ~ Giấc mơ về sâu khổng lồ
+q|How did publishers first react to Dune?|Lúc đầu các nhà xuất bản phản ứng ra sao?|Many said no ~ Nhiều nơi từ chối|They asked for a shorter one ~ Họ xin một bản ngắn hơn|They fought over it ~ Họ tranh nhau in
 r|What small thing near your home could grow into a whole world?|Điều nhỏ bé nào gần nhà bạn có thể lớn thành cả một thế giới?
 u|Oregon Encyclopedia: Frank Herbert and the Dune series|https://www.oregonencyclopedia.org/articles/herbert-frank-and-the-dune-series/
 
@@ -22,8 +22,8 @@ s|There is no simple formula that works for every case. But computers can follow
 v|orbit|quỹ đạo|The path of one body around another in space|Đường đi của một vật quanh vật khác trong không gian
 v|chaos|hỗn độn|When tiny changes lead to very different results|Khi thay đổi rất nhỏ dẫn tới kết quả rất khác
 v|formula|công thức|A short rule for working out an answer|Quy tắc ngắn gọn để tính ra đáp án
-q|Why are three bodies so hard?|Vì sao ba vật thể lại khó thế?|Tiny changes grow into big ones ~ Thay đổi nhỏ lớn thành khác biệt lớn|Gravity switches off ~ Lực hấp dẫn bị tắt|The third one is invisible ~ Vật thứ ba tàng hình
-q|How do scientists handle it?|Nhà khoa học xử lý ra sao?|Computers follow it step by step ~ Máy tính đi theo từng bước|They guess ~ Họ đoán bừa|They ignore gravity ~ Họ bỏ qua lực hấp dẫn
+q|Why are three bodies so hard?|Vì sao ba vật thể lại khó thế?|Tiny changes grow into big ones ~ Thay đổi nhỏ lớn thành khác biệt lớn|No one knows how gravity works ~ Không ai biết trọng lực vận hành ra sao|The third body has no weight ~ Vật thứ ba không có khối lượng
+q|How do scientists handle it?|Nhà khoa học xử lý ra sao?|Computers follow it step by step ~ Máy tính đi theo từng bước|One short formula gives the answer ~ Một công thức ngắn cho ra đáp án|They leave out the smallest body ~ Họ bỏ qua vật nhỏ nhất
 r|If you lived under three suns, what would you still plan for?|Nếu sống dưới ba mặt trời, bạn vẫn sẽ lên kế hoạch cho điều gì?
 u|Live Science: what is the 3-body problem?|https://www.livescience.com/physics-mathematics/what-is-the-3-body-problem-and-is-it-really-unsolvable
 
@@ -35,7 +35,7 @@ s|The film's boldest idea is fiction: learning a language lets you see the futur
 v|alien|người ngoài hành tinh|A living thing from another world|Sinh vật đến từ thế giới khác
 v|decode|giải mã|To work out the meaning of signs|Tìm ra nghĩa của các ký hiệu
 v|fieldwork|công việc thực địa|Research done where people live, not at a desk|Nghiên cứu ngay nơi người ta sống, không phải ở bàn giấy
-q|How does a linguist start with an unknown language?|Nhà ngôn ngữ học bắt đầu với một thứ tiếng lạ ra sao?|Small questions, then testing guesses ~ Hỏi điều nhỏ, rồi thử lại phỏng đoán|By shouting ~ Bằng cách hét to|By reading minds ~ Bằng cách đọc ý nghĩ
+q|How does a linguist start with an unknown language?|Nhà ngôn ngữ học bắt đầu với một thứ tiếng lạ ra sao?|Small questions, then testing guesses ~ Hỏi điều nhỏ, rồi thử lại phỏng đoán|A dictionary, then long texts ~ Từ điển, rồi văn bản dài|Grammar rules from English ~ Quy tắc ngữ pháp tiếng Anh
 q|Which part of Arrival is fiction?|Phần nào trong Arrival là hư cấu?|A language that shows the future ~ Ngôn ngữ cho thấy tương lai|Linguists doing fieldwork ~ Nhà ngôn ngữ học đi thực địa|Asking simple questions first ~ Hỏi câu đơn giản trước
 r|What is the first word you would teach a visitor from another world?|Từ đầu tiên bạn sẽ dạy cho vị khách từ thế giới khác là gì?
 u|Popular Science: how would we talk to aliens?|https://www.popsci.com/how-would-we-talk-to-aliens/
@@ -48,8 +48,8 @@ s|Did the writers see the future? Mostly they inspired the readers who built it.
 v|inspire|truyền cảm hứng|To make someone want to do something|Khiến ai đó muốn làm điều gì
 v|invention|phát minh|A new thing that someone made|Một thứ mới do ai đó làm ra
 v|prediction|dự đoán|A statement about what will happen|Lời nói về điều sẽ xảy ra
-q|What did stories often do for inventors?|Truyện thường làm gì cho các nhà phát minh?|Gave them a dream to build ~ Cho họ một giấc mơ để dựng nên|Gave them full plans ~ Đưa sẵn bản vẽ|Paid them ~ Trả lương cho họ
-q|Why do old predictions look so good?|Vì sao các dự đoán cũ trông tài thế?|We forget the wrong ones ~ Ta quên những lần sai|Writers never miss ~ Nhà văn không bao giờ sai|Books change by themselves ~ Sách tự thay đổi
+q|What did stories often do for inventors?|Truyện thường làm gì cho các nhà phát minh?|Gave them a dream to build ~ Cho họ một giấc mơ để dựng nên|Gave them working plans ~ Đưa bản vẽ dùng được|Paid for their laboratories ~ Trả tiền phòng thí nghiệm
+q|Why do old predictions look so good?|Vì sao các dự đoán cũ trông tài thế?|We forget the wrong ones ~ Ta quên những lần sai|Writers are usually right ~ Nhà văn thường đoán đúng|Old books are quietly rewritten ~ Sách cũ bị lặng lẽ viết lại
 r|What do you wish someone would invent after reading your story?|Bạn mong ai đó đọc truyện của bạn rồi phát minh ra điều gì?
 u|Smithsonian: ten inventions inspired by science fiction|https://www.smithsonianmag.com/science-nature/ten-inventions-inspired-by-science-fiction-128080674/
 
@@ -61,8 +61,8 @@ s|Hemingway began again, and wrote the books we know. Would the lost ones have b
 v|manuscript|bản thảo|A book before it is printed|Cuốn sách trước khi được in
 v|draft|bản nháp|An early version of a piece of writing|Phiên bản đầu của một bài viết
 v|backup|bản dự phòng|An extra copy kept somewhere safe|Bản sao cất ở nơi an toàn
-q|Why was the theft so complete?|Vì sao mất gần như sạch?|Copies and originals were together ~ Bản sao và bản gốc để chung|He wrote in sand ~ Ông viết trên cát|The thief was a writer ~ Tên trộm là nhà văn
-q|What did Hemingway do afterward?|Sau đó Hemingway làm gì?|He started writing again ~ Ông viết lại từ đầu|He never wrote again ~ Ông không viết nữa|He bought a train ~ Ông mua một con tàu
+q|Why was the theft so complete?|Vì sao mất gần như sạch?|Copies and originals were together ~ Bản sao và bản gốc để chung|He never made any copies ~ Ông chưa từng chép bản nào|The police closed the case early ~ Cảnh sát đóng án sớm
+q|What did Hemingway do afterward?|Sau đó Hemingway làm gì?|He started writing again ~ Ông viết lại từ đầu|He rewrote every page from memory ~ Ông viết lại từng trang theo trí nhớ|He left writing for ten years ~ Ông bỏ viết mười năm
 r|What have you lost that later made room for something new?|Bạn từng mất điều gì mà sau đó lại chừa chỗ cho điều mới?
 u|MPR News: books that have been permanently lost|https://www.mprnews.org/story/2015/05/12/books-book-question-lost
 
@@ -74,8 +74,8 @@ s|Her family spoke of memory loss. One biographer suggests a rare state brought 
 v|vanish|biến mất|To disappear suddenly|Mất đi đột ngột
 v|biographer|người viết tiểu sử|A person who writes the story of someone's life|Người viết về cuộc đời của ai đó
 v|distress|nỗi đau khổ|Great worry, sadness or pain|Nỗi lo, buồn hay đau rất lớn
-q|Where was she found?|Người ta tìm thấy bà ở đâu?|In a hotel ~ Trong một khách sạn|On a ship ~ Trên một con tàu|In her garden ~ Trong vườn nhà
-q|Do we know for sure what happened?|Ta có biết chắc chuyện gì đã xảy ra không?|No, it is still open ~ Không, vẫn còn bỏ ngỏ|Yes, she told everyone ~ Có, bà kể cho mọi người|Yes, it was filmed ~ Có, đã quay phim lại
+q|Where was she found?|Người ta tìm thấy bà ở đâu?|In a hotel ~ Trong một khách sạn|On a ship ~ Trên một con tàu|At her mother's house ~ Ở nhà mẹ
+q|Do we know for sure what happened?|Ta có biết chắc chuyện gì đã xảy ra không?|No, it is still open ~ Không, vẫn còn bỏ ngỏ|Yes, she explained it later ~ Có, sau này bà đã giải thích|Yes, her husband knew all along ~ Có, chồng bà biết từ đầu
 r|When you need to disappear for a while, where do you go?|Khi cần biến mất một lúc, bạn đi đâu?
 u|UK National Archives: the strange disappearance of Mrs Agatha Christie|https://blog.nationalarchives.gov.uk/20speople-investigating-the-strange-disappearance-of-mrs-agatha-christie/
 
@@ -87,8 +87,8 @@ s|Why do it? It is funny, and it asks who is telling you this and why. That is a
 v|narrator|người kể chuyện|The voice that tells the story|Giọng kể câu chuyện
 v|fiction|hư cấu|Stories that are made up|Những câu chuyện được tưởng tượng ra
 v|metafiction|siêu hư cấu|Fiction that shows it is fiction|Truyện tự cho thấy mình là truyện
-q|What is strange in part two of Don Quixote?|Phần hai Don Quixote có gì lạ?|Characters have read part one ~ Nhân vật đã đọc phần một|It has no words ~ Nó không có chữ|It is set on Mars ~ Bối cảnh ở sao Hỏa
-q|What good question does metafiction teach?|Siêu hư cấu dạy ta câu hỏi hay nào?|Who is telling this, and why? ~ Ai đang kể, và vì sao?|How heavy is the book? ~ Sách nặng bao nhiêu?|Is it raining? ~ Trời có mưa không?
+q|What is strange in part two of Don Quixote?|Phần hai Don Quixote có gì lạ?|Characters have read part one ~ Nhân vật đã đọc phần một|The story is told backward ~ Câu chuyện kể ngược|Don Quixote is not in it ~ Không có Don Quixote trong đó
+q|What good question does metafiction teach?|Siêu hư cấu dạy ta câu hỏi hay nào?|Who is telling this, and why? ~ Ai đang kể, và vì sao?|How many copies were sold? ~ Bán được bao nhiêu bản?|Does it end happily? ~ Kết có hậu không?
 r|If you met the narrator of your life, what would you ask them to change?|Nếu gặp người kể chuyện của đời mình, bạn sẽ xin họ sửa điều gì?
 u|Wikipedia: Metafiction|https://en.wikipedia.org/wiki/Metafiction
 
@@ -100,8 +100,8 @@ s|So a novel is not a kindness pill. It is a place to practice: for a few hours 
 v|empathy|sự đồng cảm|Feeling or understanding what another person feels|Cảm hay hiểu được điều người khác cảm
 v|replicate|làm lại để kiểm chứng|To repeat a study to see if it holds|Lặp lại nghiên cứu xem có đúng không
 v|average|trung bình|The middle level when many results are put together|Mức chung khi gộp nhiều kết quả
-q|What happened when other labs repeated the 2013 test?|Khi nơi khác làm lại thí nghiệm năm 2013 thì sao?|The results were mixed ~ Kết quả lẫn lộn|It grew ten times ~ Nó mạnh gấp mười|Nobody was allowed to ~ Không ai được phép làm
-q|What does the bigger picture say?|Nhìn rộng ra thì sao?|A small positive effect ~ Có tác dụng tốt nhưng nhỏ|Novels are harmful ~ Tiểu thuyết có hại|Novels replace friends ~ Tiểu thuyết thay được bạn bè
+q|What happened when other labs repeated the 2013 test?|Khi nơi khác làm lại thí nghiệm năm 2013 thì sao?|The results were mixed ~ Kết quả lẫn lộn|Every lab found a bigger effect ~ Nơi nào cũng thấy tác động lớn hơn|No lab ever tried again ~ Chưa nơi nào thử lại
+q|What does the bigger picture say?|Nhìn rộng ra thì sao?|A small positive effect ~ Có tác dụng tốt nhưng nhỏ|A very large effect ~ Một tác động rất lớn|No effect of any kind ~ Không có tác động nào
 r|Which character do you understand better than some people you know?|Nhân vật nào bạn hiểu rõ hơn cả vài người quen của mình?
 u|Dodell-Feder and Tamir 2018: a meta-analysis of 14 studies|https://collaborate.princeton.edu/en/publications/fiction-reading-has-a-small-positive-impact-on-social-cognition-a/
 u|British Psychological Society: three labs could not repeat the finding|https://www.bps.org.uk/research-digest/three-labs-just-failed-replicate-finding-quick-read-literary-fiction-boosts-your

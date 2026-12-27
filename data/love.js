@@ -9,8 +9,8 @@ s|Dopamine does many other jobs too, such as helping you move. So nobody is simp
 v|dopamine|dopamine|A brain messenger tied to wanting, learning and movement|Chất truyền tin trong não, gắn với ham muốn, học hỏi và cử động
 v|craving|sự thèm muốn|A strong pull toward something|Lực kéo mạnh về phía một thứ gì đó
 v|pleasure|sự thích thú, khoái cảm|The good feeling while you enjoy something|Cảm giác dễ chịu khi đang tận hưởng
-q|What happened to rats with almost no dopamine?|Chuột gần như không có dopamine thì sao?|They liked sugar but did not go for it ~ Vẫn thích đường nhưng không đi lấy|They hated sugar ~ Chúng ghét đường|They ate all day ~ Chúng ăn cả ngày
-q|You keep scrolling and feel bored. Which words fit?|Bạn cứ lướt mà thấy chán. Cụm từ nào hợp?|Wanting without liking ~ Muốn mà không thích|Liking without wanting ~ Thích mà không muốn|Deep sleep ~ Ngủ sâu
+q|What happened to rats with almost no dopamine?|Chuột gần như không có dopamine thì sao?|They liked sugar but did not go for it ~ Vẫn thích đường nhưng không đi lấy|They stopped liking sugar ~ Chúng thôi thích đường|They ate much more than before ~ Chúng ăn nhiều hơn trước
+q|You keep scrolling and feel bored. Which words fit?|Bạn cứ lướt mà thấy chán. Cụm từ nào hợp?|Wanting without liking ~ Muốn mà không thích|Liking without wanting ~ Thích mà không muốn|Neither wanting nor liking ~ Không muốn cũng không thích
 r|What do you often want, but no longer enjoy much?|Có điều gì bạn hay muốn, nhưng không còn thấy vui mấy?
 u|Berridge and Robinson 2016: liking, wanting and addiction|https://pmc.ncbi.nlm.nih.gov/articles/PMC5171207
 
@@ -22,8 +22,8 @@ s|This helps explain why the tenth bubble tea is less exciting than the first, a
 v|reward|phần thưởng|Something good that makes you act again|Điều tốt khiến bạn muốn làm lại
 v|prediction error|sai số dự đoán|The gap between what you expected and what happened|Khoảng chênh giữa điều bạn chờ và điều xảy ra
 v|expectation|sự mong đợi|What you think will happen|Điều bạn nghĩ sẽ xảy ra
-q|A treat arrives exactly as expected. What does the signal do?|Phần thưởng tới đúng như chờ đợi. Tín hiệu thế nào?|It hardly changes ~ Gần như không đổi|It jumps very high ~ Vọt lên rất cao|It stops forever ~ Tắt vĩnh viễn
-q|Why is this signal useful?|Tín hiệu này có ích gì?|It teaches the brain to guess better ~ Dạy não đoán tốt hơn|It cools the blood ~ Làm mát máu|It makes bones ~ Tạo ra xương
+q|A treat arrives exactly as expected. What does the signal do?|Phần thưởng tới đúng như chờ đợi. Tín hiệu thế nào?|It hardly changes ~ Gần như không đổi|It jumps very high ~ Nó vọt lên rất cao|It drops far below normal ~ Nó tụt xuống dưới mức thường
+q|Why is this signal useful?|Tín hiệu này có ích gì?|It teaches the brain to guess better ~ Dạy não đoán tốt hơn|It keeps you happy all day ~ Nó giữ bạn vui cả ngày|It stores old memories safely ~ Nó cất ký ức cũ thật kỹ
 r|What small surprise made you happy lately?|Gần đây điều bất ngờ nhỏ nào làm bạn vui?
 u|Reward prediction error: a review|https://pmc.ncbi.nlm.nih.gov/articles/PMC7804370
 
@@ -35,8 +35,8 @@ s|Try making the pull weaker: turn off most notifications, make the screen gray,
 v|notification|thông báo|A message that asks for your attention|Tin nhắn đòi bạn chú ý
 v|compulsive|khó cưỡng lại|Done again and again, even when you want to stop|Cứ làm đi làm lại dù muốn dừng
 v|trigger|tác nhân khơi gợi|Something that starts a habit|Điều làm một thói quen bắt đầu
-q|Can a quiet weekend reset your dopamine?|Một cuối tuần im lặng có cài lại dopamine không?|No, but a break from a habit can help ~ Không, nhưng nghỉ một thói quen thì có thể có ích|Yes, to zero ~ Có, về số không|Only on Sunday ~ Chỉ chủ nhật
-q|Which step makes the pull weaker?|Bước nào làm lực kéo yếu đi?|Fewer notifications ~ Bớt thông báo|A louder ringtone ~ Chuông to hơn|The phone under the pillow ~ Để điện thoại dưới gối
+q|Can a quiet weekend reset your dopamine?|Một cuối tuần im lặng có cài lại dopamine không?|No, but a break from a habit can help ~ Không, nhưng nghỉ một thói quen thì có thể có ích|Yes, it goes back to zero ~ Có, nó về lại số 0|Yes, if you avoid all music and food ~ Có, nếu tránh hết nhạc và đồ ăn
+q|Which step makes the pull weaker?|Bước nào làm lực kéo yếu đi?|Fewer notifications ~ Bớt thông báo|Checking at midnight only ~ Chỉ xem lúc nửa đêm|A phone with a brighter screen ~ Điện thoại màn hình sáng hơn
 r|Which one habit would you like to give a small break?|Bạn muốn cho thói quen nào nghỉ một chút?
 u|Harvard Health: the dopamine fasting fad|https://www.health.harvard.edu/blog/dopamine-fasting-misunderstanding-science-spawns-a-maladaptive-fad-2020022618917
 u|Harvard SITN: dopamine and smartphones|https://sitn.hms.harvard.edu/flash/2018/dopamine-smartphones-battle-time
@@ -49,8 +49,8 @@ s|Can the spark last? In one small study, 17 people married about 21 years, who 
 v|infatuation|say nắng, mê đắm|Strong early love that fills your thoughts|Tình cảm mạnh lúc đầu, chiếm hết ý nghĩ
 v|intimacy|sự gần gũi, thân mật|Feeling close, known and safe with someone|Cảm giác gần gũi, được hiểu và an toàn bên ai đó
 v|attachment|sự gắn bó|A lasting bond with a person|Mối gắn kết lâu bền với một người
-q|What often happens as love grows older?|Khi tình yêu lâu hơn, điều gì thường xảy ra?|The storm calms and closeness grows ~ Cơn bão dịu, sự gần gũi lớn lên|The brain forgets the person ~ Não quên người ấy|Love always ends ~ Tình yêu luôn kết thúc
-q|Why be careful with the 21 year study?|Vì sao nên cẩn thận với nghiên cứu 21 năm?|Only 17 people took part ~ Chỉ có 17 người tham gia|It was about cats ~ Nó nói về mèo|It had no photos ~ Nó không có ảnh
+q|What often happens as love grows older?|Khi tình yêu lâu hơn, điều gì thường xảy ra?|The storm calms and closeness grows ~ Cơn bão dịu, sự gần gũi lớn lên|The storm grows every year ~ Cơn bão lớn dần mỗi năm|All feelings slowly disappear ~ Mọi cảm xúc dần biến mất
+q|Why be careful with the 21 year study?|Vì sao nên cẩn thận với nghiên cứu 21 năm?|Only 17 people took part ~ Chỉ có 17 người tham gia|Everyone in it was divorced ~ Ai trong đó cũng đã ly hôn|It only used old letters ~ Nó chỉ dùng thư cũ
 r|For you, what is the difference between excitement and love?|Với bạn, háo hức khác tình yêu ở chỗ nào?
 u|Harvard Medical School: love and the brain|https://hms.harvard.edu/news/science-love
 u|Acevedo and others 2012: long-term intense love|https://pubmed.ncbi.nlm.nih.gov/21208991/
@@ -63,8 +63,8 @@ s|It works for parents, friends and roommates too. Put the phone down, look up, 
 v|bid|lời mời gọi kết nối|A small try to get attention or care|Một cố gắng nhỏ để được chú ý hay quan tâm
 v|affection|tình cảm trìu mến|Gentle love shown in small ways|Tình thương dịu dàng thể hiện qua điều nhỏ
 v|appreciation|sự trân trọng|Noticing and valuing what someone does|Nhận ra và quý điều ai đó làm
-q|Your friend shows you a silly video. What is turning toward?|Bạn bè đưa bạn xem một video ngớ ngẩn. Đáp lại là thế nào?|Look and react ~ Nhìn và phản ứng|Say nothing ~ Không nói gì|Say it is a waste of time ~ Bảo là phí thời gian
-q|What is the big idea?|Ý chính là gì?|Small answers add up ~ Những lần đáp nhỏ cộng dồn|Only big gifts matter ~ Chỉ quà lớn mới quan trọng|Never be busy ~ Không bao giờ được bận
+q|Your friend shows you a silly video. What is turning toward?|Bạn bè đưa bạn xem một video ngớ ngẩn. Đáp lại là thế nào?|Look and react ~ Nhìn và phản ứng|Keep typing and say nothing ~ Gõ tiếp và không nói gì|Say it is a waste of time ~ Nói rằng phí thời gian
+q|What is the big idea?|Ý chính là gì?|Small answers add up ~ Những lần đáp nhỏ cộng dồn|One big gift fixes everything ~ Một món quà lớn sửa được tất cả|Good couples never miss one ~ Cặp đôi tốt không bao giờ bỏ lỡ lần nào
 r|Who reached out to you in a small way today?|Hôm nay ai đã tìm tới bạn bằng một điều nhỏ?
 u|Psychotherapy Networker: the art and science of love|https://www.psychotherapynetworker.org/article/art-and-science-love/
 
@@ -76,8 +76,8 @@ s|When your heart is racing, you cannot listen well. Ask for a break of 20 to 30
 v|contempt|sự khinh thường|Treating someone as below you|Coi ai đó thấp hơn mình
 v|defensive|chống chế, phòng thủ|Protecting yourself instead of listening|Lo bảo vệ mình thay vì lắng nghe
 v|compromise|sự nhượng bộ đôi bên|Each side gives a little|Mỗi bên nhường một chút
-q|Which one is a gentle start?|Câu nào là mở lời nhẹ nhàng?|I felt alone. Can we eat together tomorrow? ~ Em thấy cô đơn. Mai mình ăn cùng nhau nhé?|You are so selfish ~ Anh thật ích kỷ|Forget it ~ Thôi quên đi
-q|Both of you are shaking with anger. What helps?|Cả hai đang run vì giận. Điều gì có ích?|A short break, then come back ~ Nghỉ ngắn rồi quay lại|Shouting louder ~ Hét to hơn|Leaving for a week without a word ~ Bỏ đi một tuần không nói
+q|Which one is a gentle start?|Câu nào là mở lời nhẹ nhàng?|I felt alone. Can we eat together tomorrow? ~ Em thấy cô đơn. Mai mình ăn cùng nhau nhé?|You never think about me ~ Bạn chẳng bao giờ nghĩ tới tôi|Fine, forget it ~ Thôi, bỏ đi
+q|Both of you are shaking with anger. What helps?|Cả hai đang run vì giận. Điều gì có ích?|A short break, then come back ~ Nghỉ ngắn rồi quay lại|Keep going until someone wins ~ Cãi tiếp tới khi có người thắng|Leave for a week without a word ~ Bỏ đi một tuần không một lời
 r|Rewrite one complaint of yours as a feeling and a wish.|Viết lại một lời than phiền của bạn thành một cảm xúc và một mong muốn.
 u|Greater Good Berkeley: how to fight without hurting your relationship|https://greatergood.berkeley.edu/article/item/how_to_fight_without_hurting_your_relationship
 
@@ -102,8 +102,8 @@ s|Sleep, food, sunlight, friends and one small plan a day are not clichés here,
 v|heartbreak|nỗi đau thất tình|Deep sadness after losing a love|Nỗi buồn sâu sau khi mất một tình yêu
 v|rejection|sự từ chối|Being told no by someone you want|Bị người mình muốn nói không
 v|grief|nỗi đau mất mát|The feelings that follow a loss|Những cảm xúc theo sau một mất mát
-q|What did the brain scans suggest?|Ảnh chụp não gợi ý điều gì?|The wanting system is still active ~ Hệ thống ham muốn vẫn hoạt động|The brain is damaged ~ Não bị hỏng|Love was fake ~ Tình yêu là giả
-q|What may give your brain some quiet?|Điều gì có thể cho não bạn được yên?|Muting their page for a while ~ Tạm ẩn trang của họ|Checking it every hour ~ Vào xem mỗi giờ|Skipping sleep ~ Bỏ ngủ
+q|What did the brain scans suggest?|Ảnh chụp não gợi ý điều gì?|The wanting system is still active ~ Hệ thống ham muốn vẫn hoạt động|The brain is damaged for good ~ Não hỏng vĩnh viễn|The love was never real ~ Tình yêu đó chưa từng có thật
+q|What may give your brain some quiet?|Điều gì có thể cho não bạn được yên?|Muting their page for a while ~ Tạm ẩn trang của họ|Checking it only at night ~ Chỉ xem vào ban đêm|Reading the old messages again ~ Đọc lại tin nhắn cũ
 r|What would you tell a friend whose heart is broken?|Bạn sẽ nói gì với một người bạn đang thất tình?
 u|Scientific American: the brain and a breakup|https://www.scientificamerican.com/article/how-does-the-brain-react-to-a-romantic-breakup/
 u|988 Lifeline: call or text, day and night|https://988lifeline.org/
@@ -116,8 +116,8 @@ s|Repeat beats perfect. The same class, the same walk, the same Tuesday soup. In
 v|acquaintance|người quen|Someone you know a little|Người bạn biết sơ sơ
 v|loneliness|sự cô đơn|Feeling you have less connection than you need|Cảm thấy ít kết nối hơn mình cần
 v|hang out|đi chơi cùng, tụ tập|To spend relaxed time together|Dành thời gian thoải mái bên nhau
-q|About how long to become close friends?|Khoảng bao lâu để thành bạn thân?|More than 200 hours ~ Hơn 200 giờ|One coffee ~ Một ly cà phê|Exactly one year ~ Đúng một năm
-q|Which hour counts most?|Giờ nào có giá trị nhất?|A relaxed dinner together ~ Bữa tối thoải mái bên nhau|Silent work side by side ~ Lặng lẽ làm việc cạnh nhau|Following each other online ~ Theo dõi nhau trên mạng
+q|About how long to become close friends?|Khoảng bao lâu để thành bạn thân?|More than 200 hours ~ Hơn 200 giờ|About 10 hours ~ Khoảng 10 giờ|About 40 hours ~ Khoảng 40 giờ
+q|Which hour counts most?|Giờ nào có giá trị nhất?|A relaxed dinner together ~ Bữa tối thoải mái bên nhau|Working in the same room ~ Làm việc cùng phòng|Following each other online ~ Theo dõi nhau trên mạng
 r|Who could you invite for something small this week?|Tuần này bạn có thể rủ ai làm một điều nho nhỏ?
 u|University of Kansas: hours to make a friend|https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend
 u|CBS News: the Surgeon General on loneliness|https://www.cbsnews.com/news/loneliness-surgeon-general-epidemic-covid
@@ -130,8 +130,8 @@ s|Give the feeling a name: "This is envy." "This is shame." In a brain study of 
 v|self-compassion|lòng trắc ẩn với bản thân|Treating yourself as you would treat a friend|Đối xử với mình như với một người bạn
 v|self-esteem|lòng tự trọng|How much value you feel you have|Mức bạn thấy mình có giá trị
 v|envy|sự ghen tị|Pain at what someone else has|Nỗi khó chịu trước điều người khác có
-q|What did kindness do after a failed test?|Sau bài thi trượt, sự tử tế làm gì?|People studied longer ~ Người ta học lâu hơn|People gave up ~ Người ta bỏ cuộc|Nothing was measured ~ Không đo gì cả
-q|A post makes you feel small. What is a good first step?|Một bài đăng làm bạn thấy nhỏ bé. Bước đầu nào tốt?|Name the feeling ~ Gọi tên cảm xúc|Scroll for another hour ~ Lướt thêm một giờ|Call yourself a failure ~ Tự gọi mình là kẻ thất bại
+q|What did kindness do after a failed test?|Sau bài thi trượt, sự tử tế làm gì?|People studied longer ~ Người ta học lâu hơn|People studied less ~ Người ta học ít hơn|It made no difference ~ Không có gì khác
+q|A post makes you feel small. What is a good first step?|Một bài đăng làm bạn thấy nhỏ bé. Bước đầu nào tốt?|Name the feeling ~ Gọi tên cảm xúc|Look at more posts like it ~ Xem thêm bài tương tự|Tell yourself not to feel it ~ Bảo mình đừng cảm thấy vậy
 r|Write one kind sentence to yourself, as if to a friend.|Viết một câu tử tế cho chính mình, như viết cho một người bạn.
 u|Breines and Chen 2012: self-compassion and improvement|https://pubmed.ncbi.nlm.nih.gov/22645164/
 u|PsyPost: review of upward comparison online|https://www.psypost.org/upward-comparison-on-social-media-harms-body-image-self-esteem-and-psychological-well-being/
@@ -145,8 +145,8 @@ s|Read with care: the first Harvard group was all men, and good health can also 
 v|satisfaction|sự hài lòng|Feeling that something is good enough|Cảm thấy điều gì đó đã đủ tốt
 v|well-being|sự an lành|A good state of body, mind and life|Trạng thái tốt của thân, tâm và cuộc sống
 v|correlation|sự tương quan|Two things that move together, cause unknown|Hai thứ đi cùng nhau, chưa rõ cái nào gây ra
-q|What at 50 pointed to good health at 80?|Điều gì ở tuổi 50 báo trước sức khỏe tuổi 80?|Warm relationships ~ Những mối quan hệ ấm áp|A famous name ~ Tên tuổi nổi tiếng|A big car ~ Một chiếc xe to
-q|What changed most for lottery winners?|Người trúng số thay đổi nhiều nhất ở điều gì?|Overall satisfaction with life ~ Hài lòng chung về cuộc sống|They never felt sad ~ Họ không bao giờ buồn nữa|They grew taller ~ Họ cao lên
+q|What at 50 pointed to good health at 80?|Điều gì ở tuổi 50 báo trước sức khỏe tuổi 80?|Warm relationships ~ Những mối quan hệ ấm áp|A high income ~ Thu nhập cao|Low cholesterol at 50 ~ Cholesterol thấp ở tuổi 50
+q|What changed most for lottery winners?|Người trúng số thay đổi nhiều nhất ở điều gì?|Overall satisfaction with life ~ Hài lòng chung về cuộc sống|How happy they felt each day ~ Niềm vui mỗi ngày|How many friends they had ~ Số bạn bè
 r|Which relationship would you like to make a little warmer?|Bạn muốn làm ấm thêm mối quan hệ nào?
 u|Harvard Gazette: a study of nearly 80 years|https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/
 u|NBER: long-run effects of lottery wealth|https://nber.org/papers/w24667
@@ -159,8 +159,8 @@ s|You do not need one grand purpose. Meaning also grows from watering a plant, t
 v|regret|sự tiếc nuối|Sadness about what you did or did not do|Nỗi buồn về điều đã làm hoặc không làm
 v|purpose|mục đích sống|A direction that matters to you|Một hướng đi quan trọng với bạn
 v|postpone|trì hoãn, dời lại|To move something to a later time|Dời một việc sang lúc khác
-q|What did most people regret most?|Đa số người tiếc điều gì nhất?|Not becoming who they hoped to be ~ Không trở thành người mình mong|Breaking a small rule ~ Phá một quy tắc nhỏ|Eating dessert ~ Ăn món ngọt
-q|Which is one of the three parts of meaning?|Đâu là một trong ba phần của ý nghĩa?|Feeling that you matter ~ Cảm thấy mình quan trọng với ai đó|Being famous ~ Nổi tiếng|Never changing your mind ~ Không bao giờ đổi ý
+q|What did most people regret most?|Đa số người tiếc điều gì nhất?|Not becoming who they hoped to be ~ Không trở thành người mình mong|Breaking a promise ~ Thất hứa|Working too little ~ Làm việc quá ít
+q|Which is one of the three parts of meaning?|Đâu là một trong ba phần của ý nghĩa?|Feeling that you matter ~ Cảm thấy mình quan trọng với ai đó|Being admired by many ~ Được nhiều người ngưỡng mộ|Never having doubts ~ Không bao giờ nghi ngờ
 r|What dream could you start in a tiny, slightly silly way this week?|Tuần này bạn có thể bắt đầu ước mơ nào theo cách thật nhỏ và hơi ngớ ngẩn?
 u|Cornell: the regret of failing our ideal selves|https://as.cornell.edu/news/woulda-coulda-shoulda-haunting-regret-failing-our-ideal-selves
 u|Cambridge: purpose, coherence and mattering|https://www.cambridge.org/core/product/38FD156D163767B578ED8E68169D1064/core-reader

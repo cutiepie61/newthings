@@ -9,7 +9,7 @@ v|dendrite|sợi nhánh|The branch that receives messages|Nhánh nhận tin
 v|axon|sợi trục|The long fiber that sends messages|Sợi dài gửi tin đi
 v|synapse|xi-náp|The tiny gap where cells pass messages|Khe nhỏ nơi tế bào chuyển tin
 q|Which part listens?|Phần nào lắng nghe?|Dendrites ~ Sợi nhánh|The axon ~ Sợi trục|The skull ~ Hộp sọ
-q|What happens at a synapse?|Chuyện gì xảy ra ở xi-náp?|Chemicals carry the message ~ Hóa chất mang tin sang|The cells melt together ~ Hai tế bào tan vào nhau|Nothing at all ~ Không có gì
+q|What happens at a synapse?|Chuyện gì xảy ra ở xi-náp?|Chemicals carry the message ~ Hóa chất mang tin sang|The two cells join into one ~ Hai tế bào nhập làm một|Electricity jumps straight across, always ~ Điện luôn nhảy thẳng qua
 r|If your day were a forest of messages, which one was the loudest today?|Nếu một ngày của bạn là khu rừng đầy tin nhắn, hôm nay tin nào ồn nhất?
 u|NINDS: The Life and Death of a Neuron|https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron
 u|BrainFacts: How many neurons are in the brain?|https://www.brainfacts.org/in-the-lab/meet-the-researcher/2018/how-many-neurons-are-in-the-brain-120418
@@ -23,8 +23,8 @@ s|Many long axons wear a fatty coat called myelin. It lets the signal jump ahead
 v|threshold|ngưỡng|The level that must be reached to fire|Mức phải đạt tới thì mới phóng xung
 v|spike|xung thần kinh|A brief electric signal of a neuron|Tín hiệu điện rất ngắn của nơ-ron
 v|myelin|myelin, bao mỡ|A fatty coat that speeds up signals|Lớp áo mỡ giúp tín hiệu đi nhanh
-q|How do neurons often show that something is stronger?|Nơ-ron thường báo điều gì đó mạnh hơn bằng cách nào?|More spikes each second ~ Nhiều xung hơn mỗi giây|Bigger half spikes ~ Nửa xung to hơn|Changing color ~ Đổi màu
-q|What does myelin do?|Myelin làm gì?|Speeds signals up ~ Giúp tín hiệu nhanh hơn|Stores memories ~ Cất ký ức|Makes blood ~ Tạo máu
+q|How do neurons often show that something is stronger?|Nơ-ron thường báo điều gì đó mạnh hơn bằng cách nào?|More spikes each second ~ Nhiều xung hơn mỗi giây|Each spike grows taller ~ Mỗi xung cao hơn|Each spike travels faster ~ Mỗi xung chạy nhanh hơn
+q|What does myelin do?|Myelin làm gì?|Speeds signals up ~ Giúp tín hiệu nhanh hơn|Stores memories ~ Lưu ký ức|Carries oxygen to the cell ~ Chở oxy tới tế bào
 r|What pushes you over your own threshold on a busy day?|Điều gì khiến bạn vượt ngưỡng trong một ngày bận rộn?
 u|NINDS: The Life and Death of a Neuron|https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron
 b|Dale Purves and others, Neuroscience
@@ -37,8 +37,8 @@ s|A colored brain scan shows where activity changed compared with something else
 v|region|vùng não|An area of the brain with its own specialties|Khu vực trong não có sở trường riêng
 v|network|mạng lưới|Regions that work together|Các vùng cùng làm việc với nhau
 v|brain scan|ảnh chụp não|A picture of brain structure or activity|Hình ảnh cấu trúc hoặc hoạt động của não
-q|How much of your brain do you use?|Bạn dùng bao nhiêu phần não?|Nearly all of it over a day ~ Gần như toàn bộ trong một ngày|Ten percent ~ Mười phần trăm|Only one side ~ Chỉ một bên
-q|What does a colored scan show?|Ảnh não có màu cho biết điều gì?|Where activity changed in a comparison ~ Nơi hoạt động thay đổi khi so sánh|A picture of a thought ~ Ảnh của một ý nghĩ|How clever you are ~ Bạn thông minh cỡ nào
+q|How much of your brain do you use?|Bạn dùng bao nhiêu phần não?|Nearly all of it over a day ~ Gần như toàn bộ trong một ngày|About ten percent ~ Khoảng mười phần trăm|One half at a time ~ Mỗi lúc một nửa
+q|What does a colored scan show?|Ảnh não có màu cho biết điều gì?|Where activity changed in a comparison ~ Nơi hoạt động thay đổi khi so sánh|What the person is thinking ~ Người đó đang nghĩ gì|Which parts are switched off ~ Phần nào đang tắt hẳn
 r|Which popular "brain fact" have you believed until now?|Bạn từng tin "sự thật về não" phổ biến nào?
 u|Scientific American: 5 common myths about the brain|https://www.scientificamerican.com/article/5-common-myths-about-the-brain/
 u|Northwestern Medicine: facts about your brain|https://www.nm.org/healthbeat/healthy-tips/ten-surprising-facts-about-your-brain
@@ -52,8 +52,8 @@ s|This is why two honest people can see one event differently. Seeing is partly 
 v|perception|tri giác|How the brain makes sense of signals|Cách não hiểu các tín hiệu
 v|blind spot|điểm mù|A place in the eye with no light sensors|Chỗ trong mắt không có tế bào nhận ánh sáng
 v|prediction|dự đoán|A guess about what comes next|Phỏng đoán điều sắp tới
-q|Why do you not notice your blind spot?|Vì sao bạn không thấy điểm mù?|The brain fills it in ~ Não tự lấp vào|It closes at night ~ Ban đêm nó đóng lại|Only children have it ~ Chỉ trẻ em mới có
-q|Is the prediction idea fully proven?|Ý tưởng về dự đoán đã được chứng minh hoàn toàn chưa?|It is useful and still being tested ~ Hữu ích và vẫn đang kiểm chứng|Yes, completely ~ Rồi, hoàn toàn|No one studies it ~ Không ai nghiên cứu
+q|Why do you not notice your blind spot?|Vì sao bạn không thấy điểm mù?|The brain fills it in ~ Não tự lấp vào|The spot is too small to matter ~ Điểm đó nhỏ tới mức không đáng kể|The eyes take turns closing it ~ Hai mắt thay nhau che nó
+q|Is the prediction idea fully proven?|Ý tưởng về dự đoán đã được chứng minh hoàn toàn chưa?|It is useful and still being tested ~ Hữu ích và vẫn đang kiểm chứng|Yes, every scientist agrees ~ Rồi, mọi nhà khoa học đều đồng ý|No, it has been disproved ~ Chưa, nó đã bị bác bỏ
 r|When did you see something that was not really there, or miss something that was?|Khi nào bạn thấy điều không thật sự có, hoặc bỏ lỡ điều đang ở đó?
 u|Exploratorium: find your blind spot|https://annex.exploratorium.edu/xref/exhibits/blind_spot.html
 u|UCSF: the role of expectation in what we see|https://www.ucsf.edu/news/2020/06/417661/role-expectation-what-we-see-stronger-previously-thought-study-finds
@@ -67,8 +67,8 @@ s|Adults keep this ability, though change is usually slower than in childhood. N
 v|plasticity|tính dẻo của não|The ability of the brain to change|Khả năng thay đổi của não
 v|connection|kết nối|A link between two neurons|Mối nối giữa hai nơ-ron
 v|spaced practice|luyện tập ngắt quãng|Learning in short sessions with breaks|Học từng đợt ngắn có nghỉ
-q|What usually happens to a connection that is used often?|Kết nối được dùng thường xuyên thường ra sao?|It gets stronger ~ Mạnh lên|It disappears ~ Biến mất|It turns into bone ~ Biến thành xương
-q|Which plan is best for remembering?|Kế hoạch nào nhớ tốt nhất?|Ten minutes on many days ~ Mười phút trong nhiều ngày|Five hours in one night ~ Năm tiếng trong một đêm|Reading while asleep ~ Đọc khi đang ngủ
+q|What usually happens to a connection that is used often?|Kết nối được dùng thường xuyên thường ra sao?|It gets stronger ~ Mạnh lên|It gets tired and weaker ~ Nó mệt và yếu đi|It stays exactly the same ~ Nó giữ y như cũ
+q|Which plan is best for remembering?|Kế hoạch nào nhớ tốt nhất?|Ten minutes on many days ~ Mười phút trong nhiều ngày|Five hours in one night ~ Năm tiếng trong một đêm|Reading the page again and again ~ Đọc đi đọc lại một trang
 r|Which path in your forest would you like to walk more often?|Lối mòn nào trong khu rừng của bạn mà bạn muốn đi nhiều hơn?
 u|BrainFacts: the spacing effect|https://www.brainfacts.org/thinking-sensing-and-behaving/learning-and-memory/2021/the-neuroscience-behind-the-spacing-effect-030421
 b|Dale Purves and others, Neuroscience
@@ -81,8 +81,8 @@ s|Computer "neural networks" borrowed this idea. They are inspired by the brain,
 v|model|mô hình|A simple version used to understand something|Phiên bản đơn giản để hiểu một điều
 v|weight|trọng số|How much one input counts|Mức nặng ký của một tín hiệu vào
 v|inhibition|ức chế|A signal that says "stay quiet"|Tín hiệu bảo "im lặng"
-q|In this picture, what changes when we learn?|Trong bức tranh này, điều gì đổi khi ta học?|How much each input counts ~ Mức nặng ký của từng tín hiệu|The size of the head ~ Kích thước cái đầu|The color of the axon ~ Màu sợi trục
-q|Are computer neural networks copies of the brain?|Mạng nơ-ron máy tính có phải bản sao của não?|No, only inspired by it ~ Không, chỉ lấy cảm hứng|Yes, exact copies ~ Đúng, y hệt|They contain real cells ~ Chúng có tế bào thật
+q|In this picture, what changes when we learn?|Trong bức tranh này, điều gì đổi khi ta học?|How much each input counts ~ Mức nặng ký của từng tín hiệu|How many neurons there are ~ Số lượng nơ-ron|How fast light reaches the eye ~ Tốc độ ánh sáng tới mắt
+q|Are computer neural networks copies of the brain?|Mạng nơ-ron máy tính có phải bản sao của não?|No, only inspired by it ~ Không, chỉ lấy cảm hứng|Yes, they copy each neuron ~ Đúng, chúng chép từng nơ-ron|No, the two have nothing in common ~ Không, hai thứ chẳng liên quan gì
 r|Think of one decision. Which voice counted most in your vote?|Nghĩ về một quyết định. Tiếng nói nào nặng ký nhất trong bạn?
 b|Peter Dayan and Laurence Abbott, Theoretical Neuroscience (needs calculus and linear algebra)
 
@@ -94,7 +94,7 @@ s|In a study published in 2025, rival teams tested both on 256 people. Each theo
 v|consciousness|ý thức|Having an inner experience|Có trải nghiệm bên trong
 v|neural correlate|tương quan thần kinh|Brain activity that goes with an experience|Hoạt động não đi cùng một trải nghiệm
 v|theory|lý thuyết|An explanation that can be tested|Lời giải thích có thể kiểm chứng
-q|What does a neural correlate tell us?|Tương quan thần kinh cho biết điều gì?|What goes together with an experience ~ Điều gì đi cùng trải nghiệm|Exactly why we feel ~ Chính xác vì sao ta cảm nhận|That the mind is fake ~ Rằng tâm trí là giả
+q|What does a neural correlate tell us?|Tương quan thần kinh cho biết điều gì?|What goes together with an experience ~ Điều gì đi cùng trải nghiệm|Exactly why the experience feels that way ~ Chính xác vì sao trải nghiệm có cảm giác như vậy|That the experience is an illusion ~ Rằng trải nghiệm đó là ảo giác
 q|Who won the test of the two theories?|Thuyết nào thắng trong cuộc kiểm tra?|Neither one ~ Không bên nào|The first ~ Thuyết đầu|The second ~ Thuyết sau
 r|Which moment this week felt most vivid from the inside?|Khoảnh khắc nào tuần này bạn cảm nhận rõ nhất từ bên trong?
 u|Nature 2025: testing two theories of consciousness|https://www.nature.com/articles/s41586-025-08888-1
@@ -107,7 +107,7 @@ s|What can this tell us? How an experience appears in the brain. What it cannot 
 v|awe|sự kinh ngạc, choáng ngợp|A feeling before something vast|Cảm giác trước điều gì đó lớn lao
 v|spirituality|đời sống tâm linh|A sense of connection beyond oneself|Cảm giác gắn kết vượt ra ngoài bản thân
 v|evidence|bằng chứng|What supports or weakens a claim|Điều ủng hộ hoặc làm yếu một khẳng định
-q|Did the study with nuns find one "God spot"?|Nghiên cứu với các nữ tu có tìm ra một "điểm Chúa" không?|No, many regions took part ~ Không, nhiều vùng tham gia|Yes, in the ear ~ Có, ở tai|Yes, in the heart ~ Có, ở tim
+q|Did the study with nuns find one "God spot"?|Nghiên cứu với các nữ tu có tìm ra một "điểm Chúa" không?|No, many regions took part ~ Không, nhiều vùng tham gia|Yes, one small region lit up ~ Có, một vùng nhỏ sáng lên|No, nothing changed in the brain ~ Không, não chẳng thay đổi gì
 q|What can a brain scan not decide?|Ảnh chụp não không thể quyết định điều gì?|Whether a belief is true ~ Niềm tin có đúng không|Which regions were active ~ Vùng nào hoạt động|Whether activity changed ~ Hoạt động có thay đổi không
 r|When have you felt awe? What was around you?|Bạn từng thấy choáng ngợp khi nào? Lúc đó quanh bạn có gì?
 u|Scientific American: Searching for God in the Brain|https://www.scientificamerican.com/article/searching-for-god-in-the-brain/

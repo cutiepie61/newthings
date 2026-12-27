@@ -8,8 +8,8 @@ s|The new script stayed mostly inside the Catholic community for about 200 years
 v|script|hệ chữ viết|A set of signs used to write a language|Bộ ký hiệu dùng để ghi một thứ tiếng
 v|character|chữ, ký tự|One written sign, as in Chinese|Một ký hiệu viết, như trong chữ Hán
 v|dictionary|từ điển|A book that lists words and what they mean|Cuốn sách liệt kê từ và nghĩa của chúng
-q|What was chữ Nôm used for?|Chữ Nôm dùng để làm gì?|Writing Vietnamese words ~ Ghi tiếng Việt|Writing Portuguese ~ Ghi tiếng Bồ Đào Nha|Counting money ~ Đếm tiền
-q|Did Alexandre de Rhodes invent the alphabet alone?|Có phải Alexandre de Rhodes một mình tạo ra chữ quốc ngữ?|No, he built on earlier work ~ Không, ông tiếp nối người đi trước|Yes, in one night ~ Phải, trong một đêm|Yes, in Hanoi in 1945 ~ Phải, ở Hà Nội năm 1945
+q|What was chữ Nôm used for?|Chữ Nôm dùng để làm gì?|Writing Vietnamese words ~ Ghi tiếng Việt|Writing Portuguese prayers ~ Viết kinh tiếng Bồ Đào Nha|Writing official Chinese ~ Viết chữ Hán hành chính
+q|Did Alexandre de Rhodes invent the alphabet alone?|Có phải Alexandre de Rhodes một mình tạo ra chữ quốc ngữ?|No, he built on earlier work ~ Không, ông tiếp nối người đi trước|Yes, in 1651 ~ Đúng, vào năm 1651|No, a Vietnamese king ordered it ~ Không, một vị vua Việt ra lệnh làm
 r|If you could write one letter in chữ Nôm, who would you send it to?|Nếu viết được một lá thư bằng chữ Nôm, bạn sẽ gửi cho ai?
 u|Wikipedia: Vietnamese alphabet|https://en.wikipedia.org/wiki/Vietnamese_alphabet
 u|Wikipedia: Alexandre de Rhodes|https://en.wikipedia.org/wiki/Alexandre_de_Rhodes
@@ -22,8 +22,8 @@ s|Later each of the three tones split into a high one and a low one, depending o
 v|tone|thanh điệu|The pitch of the voice that changes a word's meaning|Độ cao của giọng làm đổi nghĩa của từ
 v|consonant|phụ âm|A sound made by blocking the air a little, like t or s|Âm tạo ra khi hơi bị chặn một chút, như t hay s
 v|linguist|nhà ngôn ngữ học|A person who studies how languages work|Người nghiên cứu cách ngôn ngữ vận hành
-q|What left tones behind when it disappeared?|Thứ gì biến mất và để lại thanh điệu?|Old consonants ~ Các phụ âm cũ|Old songs ~ Các bài hát cũ|Punctuation ~ Dấu câu
-q|How did three tones become six?|Ba thanh thành sáu bằng cách nào?|Each split into high and low ~ Mỗi thanh tách thành cao và thấp|A king ordered it ~ Vua ra lệnh|They were copied from English ~ Chép từ tiếng Anh
+q|What left tones behind when it disappeared?|Thứ gì biến mất và để lại thanh điệu?|Old consonants ~ Các phụ âm cũ|Long vowels ~ Nguyên âm dài|Borrowed words ~ Từ vay mượn
+q|How did three tones become six?|Ba thanh thành sáu bằng cách nào?|Each split into high and low ~ Mỗi thanh tách thành cao và thấp|Two were borrowed from Chinese songs ~ Hai thanh mượn từ bài hát Trung Hoa|Each split into long and short ~ Mỗi thanh tách thành dài và ngắn
 r|Say one word in all six tones. How many of them mean something to you?|Đọc một tiếng đủ sáu thanh. Có mấy tiếng có nghĩa với bạn?
 u|Wikipedia: Tonogenesis|https://en.wikipedia.org/wiki/Tonogenesis
 
@@ -35,8 +35,8 @@ s|Meanings move because people stretch words, joke with them and soften them. No
 v|meaning|nghĩa|What a word makes people think of|Điều một từ gợi ra trong đầu người nghe
 v|insult|lời xúc phạm|Words said to hurt or put someone down|Lời nói để làm tổn thương hay hạ thấp ai
 v|clue|manh mối|A small thing that helps you find an answer|Chi tiết nhỏ giúp tìm ra câu trả lời
-q|What did "nice" once mean in English?|Ngày xưa "nice" nghĩa là gì?|Foolish ~ Khờ dại|Expensive ~ Đắt tiền|Tall ~ Cao
-q|Is the oldest meaning the only correct one?|Nghĩa cổ nhất có phải là nghĩa đúng duy nhất không?|No, meaning follows use ~ Không, nghĩa đi theo cách dùng|Yes, always ~ Có, luôn luôn|Only on Mondays ~ Chỉ vào thứ Hai
+q|What did "nice" once mean in English?|Ngày xưa "nice" nghĩa là gì?|Foolish ~ Khờ dại|Beautiful ~ Đẹp|Quiet ~ Im lặng
+q|Is the oldest meaning the only correct one?|Nghĩa cổ nhất có phải là nghĩa đúng duy nhất không?|No, meaning follows use ~ Không, nghĩa đi theo cách dùng|Yes, the first use is the true one ~ Đúng, cách dùng đầu mới là thật|No, dictionaries decide it ~ Không, từ điển quyết định
 r|Which word do you use differently from your parents?|Từ nào bạn dùng khác với ba mẹ mình?
 u|Merriam-Webster: words that used to mean something different|https://www.merriam-webster.com/wordplay/words-that-used-to-mean-something-different
 
@@ -48,8 +48,8 @@ s|So language can nudge attention. It does not lock you in. English speakers sti
 v|boundary|ranh giới|The line where one thing ends and another begins|Đường nơi thứ này hết và thứ kia bắt đầu
 v|nudge|hích nhẹ|To push gently in a direction|Đẩy nhẹ về một hướng
 v|attention|sự chú ý|What your mind is pointed at right now|Điều mà tâm trí đang hướng vào lúc này
-q|When did the Russian speakers lose their advantage?|Khi nào người nói tiếng Nga mất lợi thế?|When their inner words were busy ~ Khi lời nói thầm bị bận|When it rained ~ Khi trời mưa|When they wore glasses ~ Khi đeo kính
-q|Which sentence is fair?|Câu nào nói cho đúng mức?|Language can nudge what we notice ~ Ngôn ngữ có thể hích nhẹ điều ta để ý|Without a word, a color is invisible ~ Không có từ thì không thấy màu|Language has no effect at all ~ Ngôn ngữ chẳng ảnh hưởng gì
+q|When did the Russian speakers lose their advantage?|Khi nào người nói tiếng Nga mất lợi thế?|When their inner words were busy ~ Khi lời nói thầm bị bận|When the light was dimmer ~ Khi đèn tối hơn|When they were shown the colors twice ~ Khi được xem màu hai lần
+q|Which sentence is fair?|Câu nào nói cho đúng mức?|Language can nudge what we notice ~ Ngôn ngữ có thể hích nhẹ điều ta để ý|Without a word, a color is invisible ~ Không có từ thì không thấy được màu|Language has no effect at all ~ Ngôn ngữ không có tác động nào
 r|Which feeling do you have a word for in one language but not in the other?|Cảm xúc nào bạn có từ để gọi ở tiếng này mà không có ở tiếng kia?
 u|Scientific American: our language affects what we see|https://www.scientificamerican.com/article/our-language-affects-what-we-see/
 
@@ -61,8 +61,8 @@ s|In New Zealand, "language nests" let small children spend the day in Māori wi
 v|speaker|người nói|A person who uses a language|Người sử dụng một ngôn ngữ
 v|revive|hồi sinh|To bring something back to life or use|Làm cho sống lại, được dùng lại
 v|elder|người lớn tuổi, bậc cao niên|An older, respected person in a community|Người lớn tuổi được kính trọng trong cộng đồng
-q|When does a language usually fade?|Ngôn ngữ thường tàn khi nào?|When children stop hearing it ~ Khi trẻ em không còn nghe nó|When it has too many songs ~ Khi có quá nhiều bài hát|When it gets a dictionary ~ Khi nó có từ điển
-q|What is a language nest?|Tổ ngôn ngữ là gì?|A place where small children live in the language ~ Nơi trẻ nhỏ sống trong ngôn ngữ đó|A box for old books ~ Thùng đựng sách cũ|A phone app for birds ~ Ứng dụng cho chim
+q|When does a language usually fade?|Ngôn ngữ thường tàn khi nào?|When children stop hearing it ~ Khi trẻ em không còn nghe nó|When its speakers learn a second one ~ Khi người nói học thêm tiếng khác|When it has no writing ~ Khi nó không có chữ viết
+q|What is a language nest?|Tổ ngôn ngữ là gì?|A place where small children live in the language ~ Nơi trẻ nhỏ sống trong ngôn ngữ đó|A museum of old recordings ~ Bảo tàng băng ghi âm cũ|A class where adults learn grammar ~ Lớp ngữ pháp cho người lớn
 r|Which word from your grandparents do you want to keep?|Từ nào của ông bà mà bạn muốn giữ lại?
 u|Wikipedia: Language revitalization|https://en.wikipedia.org/wiki/Language_revitalization
 `);

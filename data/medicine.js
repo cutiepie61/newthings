@@ -11,8 +11,8 @@ s|Link the same glucose in another way and you get cellulose, a plant fiber. We 
 v|glucose|glucose, đường glucose|The sugar that cells use most for energy|Loại đường tế bào dùng nhiều nhất để lấy năng lượng
 v|starch|tinh bột|A long chain of glucose from plants|Chuỗi dài glucose từ thực vật
 v|fiber|chất xơ|Plant material we cannot fully digest|Phần thực vật ta không tiêu hóa hết được
-q|What is table sugar made of?|Đường trắng gồm những gì?|Glucose and fructose ~ Glucose và fructose|Only starch ~ Chỉ tinh bột|Salt and water ~ Muối và nước
-q|Why does cellulose not give us energy?|Vì sao cellulose không cho ta năng lượng?|We cannot cut its links ~ Ta không cắt được mối nối của nó|It has no glucose ~ Nó không có glucose|It is a metal ~ Nó là kim loại
+q|What is table sugar made of?|Đường trắng gồm những gì?|Glucose and fructose ~ Glucose và fructose|Only glucose ~ Chỉ glucose|Starch and fiber ~ Tinh bột và chất xơ
+q|Why does cellulose not give us energy?|Vì sao cellulose không cho ta năng lượng?|We cannot cut its links ~ Ta không cắt được mối nối của nó|It contains no glucose at all ~ Nó hoàn toàn không có glucose|It leaves the body too fast ~ Nó ra khỏi cơ thể quá nhanh
 r|Which food today was a long chain of glucose?|Hôm nay món nào của bạn là một chuỗi dài glucose?
 u|OpenStax Biology: carbohydrates|https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
 
@@ -24,8 +24,8 @@ s|High fructose corn syrup sounds scary, but it is about 55% fructose, and table
 v|fructose|fructose, đường trái cây|A simple sugar found in fruit, honey and added sugar|Loại đường đơn có trong trái cây, mật ong và đường thêm vào
 v|fatty liver|gan nhiễm mỡ|Too much fat stored in the liver|Quá nhiều mỡ tích trong gan
 v|added sugar|đường thêm vào|Sugar put into food or drinks|Đường được cho vào đồ ăn, thức uống
-q|What did the trials suggest?|Các thử nghiệm gợi ý điều gì?|Extra sugary drinks raise liver fat ~ Uống thêm nước ngọt làm tăng mỡ gan|One apple harms the liver ~ Một quả táo hại gan|Glucose is not a sugar ~ Glucose không phải đường
-q|Which is the better first step?|Bước đầu nào tốt hơn?|Fewer sugary drinks ~ Bớt nước ngọt|No more fruit ~ Bỏ hẳn trái cây|Only corn syrup ~ Chỉ dùng si-rô bắp
+q|What did the trials suggest?|Các thử nghiệm gợi ý điều gì?|Extra sugary drinks raise liver fat ~ Uống thêm nước ngọt làm tăng mỡ gan|Any fruit harms the liver ~ Trái cây nào cũng hại gan|Fructose does nothing to the liver ~ Fructose không ảnh hưởng gì tới gan
+q|Which is the better first step?|Bước đầu nào tốt hơn?|Fewer sugary drinks ~ Bớt nước ngọt|No more fruit ~ Bỏ hẳn trái cây|Swap sugar for honey ~ Đổi đường sang mật ong
 r|Where does added sugar hide in your usual day?|Đường thêm vào đang trốn ở đâu trong một ngày của bạn?
 u|Nutrients 2022: review of 51 feeding trials|https://pmc.ncbi.nlm.nih.gov/articles/PMC9325155
 u|Harvard Health: fructose, liver and heart|https://www.health.harvard.edu/heart-health/abundance-of-fructose-not-good-for-the-liver-heart
@@ -39,8 +39,8 @@ s|Get help soon for strong thirst, passing a lot of urine, blurry vision or weig
 v|insulin resistance|kháng insulin|When cells answer weakly to insulin|Khi tế bào đáp lại insulin yếu đi
 v|prediabetes|tiền tiểu đường|Blood sugar above normal, not yet diabetes|Đường huyết cao hơn bình thường, chưa tới tiểu đường
 v|autoimmune|tự miễn|When the immune system attacks the body itself|Khi hệ miễn dịch tấn công chính cơ thể
-q|Can a thin person have type 2 diabetes?|Người gầy có thể bị tiểu đường loại 2 không?|Yes ~ Có|Never ~ Không bao giờ|Only in summer ~ Chỉ vào mùa hè
-q|How do most people learn they have prediabetes?|Người ta thường biết mình bị tiền tiểu đường bằng cách nào?|A blood test ~ Xét nghiệm máu|A rash ~ Nổi ban|Looking in the mirror ~ Soi gương
+q|Can a thin person have type 2 diabetes?|Người gầy có thể bị tiểu đường loại 2 không?|Yes ~ Có|No, never ~ Không, không bao giờ|Only after age 60 ~ Chỉ sau tuổi 60
+q|How do most people learn they have prediabetes?|Người ta thường biết mình bị tiền tiểu đường bằng cách nào?|A blood test ~ Xét nghiệm máu|They feel thirsty all day ~ Họ khát nước cả ngày|They faint after sweets ~ Họ ngất sau khi ăn ngọt
 r|Does anyone in your family have diabetes? Would you like to ask?|Trong gia đình bạn có ai bị tiểu đường không? Bạn có muốn hỏi không?
 u|CDC: type 2 diabetes|https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html
 u|CDC: prediabetes|https://www.cdc.gov/diabetes/prevention-type-2/truth-about-prediabetes.html
@@ -54,7 +54,7 @@ s|These signs do not fit IBS alone, so see a doctor: blood in the stool or black
 v|bowel|ruột|The long tube that finishes digestion|Ống dài hoàn tất việc tiêu hóa
 v|bloating|đầy hơi, chướng bụng|A tight, swollen feeling in the belly|Cảm giác căng, phình trong bụng
 v|trigger|yếu tố kích hoạt|Something that starts a symptom|Điều làm triệu chứng xuất hiện
-q|Tests are normal. Is the pain imagined?|Xét nghiệm bình thường. Cơn đau có phải tưởng tượng?|No, the pain is real ~ Không, đau là thật|Yes, always ~ Đúng, luôn luôn|Only on Mondays ~ Chỉ vào thứ Hai
+q|Tests are normal. Is the pain imagined?|Xét nghiệm bình thường. Cơn đau có phải tưởng tượng?|No, the pain is real ~ Không, đau là thật|Yes, normal tests prove it ~ Đúng, xét nghiệm tốt chứng minh vậy|Yes, it comes only from stress ~ Đúng, nó chỉ do căng thẳng
 q|Which sign needs a doctor soon?|Dấu hiệu nào cần đi khám sớm?|Blood in the stool ~ Phân có máu|Gas after beans ~ Đầy hơi sau khi ăn đậu|Feeling full after dinner ~ No sau bữa tối
 r|When does a belly tend to complain: after certain foods, or before stressful days?|Bụng hay lên tiếng khi nào: sau món nào đó, hay trước ngày căng thẳng?
 u|NIDDK: irritable bowel syndrome|https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/all-content
@@ -68,8 +68,8 @@ s|Colon cancer under 50 is still uncommon, but it is rising. A US study named fo
 v|intolerance|không dung nạp|When the body handles a food badly|Khi cơ thể xử lý kém một món ăn
 v|gluten|gluten|A protein in wheat, barley and rye|Chất đạm trong lúa mì, lúa mạch và lúa mạch đen
 v|colon|đại tràng, ruột già|The large bowel|Phần ruột lớn
-q|When should you test for celiac disease?|Nên xét nghiệm celiac khi nào?|Before stopping gluten ~ Trước khi bỏ gluten|After a year without gluten ~ Sau một năm bỏ gluten|Never ~ Không bao giờ
-q|You are 24 and see blood in the stool for weeks. What now?|Bạn 24 tuổi và thấy máu trong phân nhiều tuần. Làm gì?|See a doctor ~ Đi khám|Wait until 50 ~ Chờ tới 50 tuổi|Only drink tea ~ Chỉ uống trà
+q|When should you test for celiac disease?|Nên xét nghiệm celiac khi nào?|Before stopping gluten ~ Trước khi bỏ gluten|After a month without gluten ~ Sau một tháng bỏ gluten|Any time, diet does not matter ~ Lúc nào cũng được, ăn gì không quan trọng
+q|You are 24 and see blood in the stool for weeks. What now?|Bạn 24 tuổi và thấy máu trong phân nhiều tuần. Làm gì?|See a doctor ~ Đi khám|Wait, you are too young for it ~ Chờ, bạn còn quá trẻ|Buy a hemorrhoid cream and wait ~ Mua kem trĩ rồi chờ
 r|Which small sign do people around you tend to explain away?|Người quanh bạn hay bỏ qua dấu hiệu nhỏ nào?
 u|NIDDK: testing for celiac disease|https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis
 u|National Cancer Institute: warning signs in younger people|https://www.cancer.gov/news-events/cancer-currents-blog/2023/colorectal-cancer-young-people-warning-signs
@@ -82,8 +82,8 @@ s|Common reasons are heavy periods, a diet low in iron, pregnancy, or slow bleed
 v|anemia|thiếu máu|Too few healthy red blood cells|Quá ít hồng cầu khỏe mạnh
 v|ferritin|ferritin, kho sắt|A protein that stores iron|Chất đạm cất giữ sắt
 v|fatigue|mệt mỏi kéo dài|Tiredness that rest does not fix|Mệt mà nghỉ vẫn không hết
-q|Which test shows the iron store?|Xét nghiệm nào cho biết kho sắt?|Ferritin ~ Ferritin|A hearing test ~ Đo thính lực|An eye test ~ Đo mắt
-q|What should come before iron pills?|Trước khi uống viên sắt nên làm gì?|A test and a reason ~ Xét nghiệm và tìm lý do|Double the dose ~ Uống gấp đôi|Nothing ~ Không cần gì
+q|Which test shows the iron store?|Xét nghiệm nào cho biết kho sắt?|Ferritin ~ Ferritin|Blood sugar ~ Đường huyết|Cholesterol ~ Cholesterol
+q|What should come before iron pills?|Trước khi uống viên sắt nên làm gì?|A test and a reason ~ Xét nghiệm và tìm lý do|Feeling tired is enough ~ Chỉ cần thấy mệt là đủ|A double dose to be safe ~ Uống gấp đôi cho chắc
 r|How long has "I am just tired" been your answer?|Câu "mình chỉ hơi mệt" đã là câu trả lời của bạn bao lâu rồi?
 u|Michigan Medicine: iron in teens and young women|https://medschool.umich.edu/health-lab/study-suggests-need-iron-tests-teen-girls-young-women
 u|UCLA Health: why low iron is overlooked|https://www.uclahealth.org/news/article/why-iron-deficiency-women-often-overlooked-and-how-recognize
@@ -96,8 +96,8 @@ s|Salt, alcohol, smoking or vaping, little movement and family history raise it.
 v|hypertension|tăng huyết áp|The medical word for high blood pressure|Từ y khoa của huyết áp cao
 v|reading|chỉ số đo|The number a device shows|Con số máy đo hiện ra
 v|risk factor|yếu tố nguy cơ|Something that makes a disease more likely|Điều làm bệnh dễ xảy ra hơn
-q|How do you find high blood pressure?|Làm sao phát hiện huyết áp cao?|By measuring it ~ Bằng cách đo|By waiting for pain ~ Chờ tới khi đau|By eye color ~ Nhìn màu mắt
-q|One high reading after running upstairs means what?|Một lần đo cao sau khi chạy lên cầu thang nghĩa là gì?|Rest and measure again ~ Nghỉ rồi đo lại|You are surely ill ~ Chắc chắn bị bệnh|The arm is broken ~ Gãy tay
+q|How do you find high blood pressure?|Làm sao phát hiện huyết áp cao?|By measuring it ~ Bằng cách đo|By waiting for a headache ~ Chờ khi đau đầu|By feeling your heart race ~ Khi thấy tim đập nhanh
+q|One high reading after running upstairs means what?|Một lần đo cao sau khi chạy lên cầu thang nghĩa là gì?|Rest and measure again ~ Nghỉ rồi đo lại|You have high blood pressure ~ Bạn bị cao huyết áp|You need a pill today ~ Bạn cần uống thuốc hôm nay
 r|When was your blood pressure last measured?|Lần cuối bạn đo huyết áp là khi nào?
 u|CDC: about high blood pressure|https://www.cdc.gov/high-blood-pressure/about/index.html
 u|CDC: people who do not know they have it|https://www.cdc.gov/nchs/products/databriefs/db278.htm
@@ -110,8 +110,8 @@ s|Fever, chills, back or side pain, or vomiting can mean the infection has reach
 v|bladder|bàng quang|The bag that holds urine|Túi chứa nước tiểu
 v|urine|nước tiểu|Liquid waste made by the kidneys|Chất thải lỏng do thận tạo ra
 v|infection|nhiễm trùng|Germs growing where they should not|Vi trùng phát triển ở nơi không nên có
-q|Burning when passing urine, plus fever and back pain?|Tiểu rát kèm sốt và đau lưng?|Get care today ~ Đi khám ngay hôm nay|Wait a month ~ Chờ một tháng|Take someone else's pills ~ Uống thuốc của người khác
-q|What are the main causes of kidney disease?|Nguyên nhân chính gây bệnh thận là gì?|Diabetes and high blood pressure ~ Tiểu đường và huyết áp cao|Cold water ~ Nước lạnh|Reading at night ~ Đọc sách ban đêm
+q|Burning when passing urine, plus fever and back pain?|Tiểu rát kèm sốt và đau lưng?|Get care today ~ Đi khám ngay hôm nay|Drink more water and wait a week ~ Uống thêm nước rồi chờ một tuần|Take pills left from last time ~ Uống thuốc còn dư lần trước
+q|What are the main causes of kidney disease?|Nguyên nhân chính gây bệnh thận là gì?|Diabetes and high blood pressure ~ Tiểu đường và huyết áp cao|Drinking cold water ~ Uống nước lạnh|Sitting for too long ~ Ngồi quá lâu
 r|Which body signal do you put off because it feels embarrassing?|Tín hiệu nào của cơ thể bạn hay trì hoãn vì ngại?
 u|CDC: chronic kidney disease|https://www.cdc.gov/kidney-disease/about/index.html
 u|CDC: urinary tract infection|https://www.cdc.gov/uti/about/index.html
@@ -124,8 +124,8 @@ s|These feelings have many causes, so guessing does not work. A blood test does.
 v|gland|tuyến|An organ that makes hormones or fluids|Cơ quan tạo hormone hoặc chất dịch
 v|metabolism|sự trao đổi chất|How the body turns food into energy|Cách cơ thể biến thức ăn thành năng lượng
 v|constipation|táo bón|Hard or rare bowel movements|Đi tiêu khó hoặc ít
-q|What does the thyroid set?|Tuyến giáp chỉnh điều gì?|The speed of the body ~ Tốc độ của cơ thể|The color of the eyes ~ Màu mắt|The length of the legs ~ Chiều dài chân
-q|You feel tired and cold. Is it surely the thyroid?|Bạn mệt và sợ lạnh. Chắc chắn là tuyến giáp?|No, a blood test can tell ~ Không, xét nghiệm máu mới biết|Yes, surely ~ Chắc chắn rồi|Only if you sneeze ~ Chỉ khi hắt hơi
+q|What does the thyroid set?|Tuyến giáp chỉnh điều gì?|The speed of the body ~ Tốc độ của cơ thể|How well you can see ~ Độ tinh của mắt|How well you can hear ~ Độ thính của tai
+q|You feel tired and cold. Is it surely the thyroid?|Bạn mệt và sợ lạnh. Chắc chắn là tuyến giáp?|No, a blood test can tell ~ Không, xét nghiệm máu mới biết|Yes, those signs prove it ~ Chắc, các dấu hiệu đó đủ chứng minh|No, the thyroid never causes that ~ Không, tuyến giáp không bao giờ gây vậy
 r|Has your body lately felt too fast, too slow or just right?|Gần đây cơ thể bạn thấy quá nhanh, quá chậm hay vừa vặn?
 u|NIDDK: hypothyroidism|https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism
 
@@ -137,7 +137,7 @@ s|See a doctor if you soak a pad every hour, if periods stop for three months, o
 v|period|kỳ kinh nguyệt|Monthly bleeding from the womb|Máu ra hằng tháng từ tử cung
 v|cramp|cơn co thắt|A tight, painful squeeze of a muscle|Cơn bóp chặt gây đau của cơ
 v|ovary|buồng trứng|An organ that makes eggs and hormones|Cơ quan tạo trứng và hormone
-q|Pain makes you miss work every month. What is a good plan?|Đau làm bạn nghỉ làm mỗi tháng. Nên làm gì?|Write it down and see a doctor ~ Ghi lại và đi khám|Hide it ~ Giấu đi|Wait ten years ~ Chờ mười năm
+q|Pain makes you miss work every month. What is a good plan?|Đau làm bạn nghỉ làm mỗi tháng. Nên làm gì?|Write it down and see a doctor ~ Ghi lại và đi khám|Bear it, all periods hurt like that ~ Chịu đựng, kỳ nào cũng đau vậy|Wait until you want children ~ Chờ tới khi muốn có con
 q|What is the new name of PCOS?|Tên mới của PCOS là gì?|PMOS ~ PMOS|IBS ~ IBS|CPR ~ CPR
 r|What did people around you teach you about pain: to speak or to stay quiet?|Người quanh bạn dạy bạn điều gì về cơn đau: nói ra hay im lặng?
 u|WHO: endometriosis|https://who.int/news-room/fact-sheets/detail/endometriosis
@@ -152,8 +152,8 @@ s|Call emergency services for the worst headache of your life, one that strikes 
 v|migraine|migraine, đau nửa đầu|A brain condition with strong headaches|Bệnh của não gây những cơn đau đầu mạnh
 v|nausea|buồn nôn|Feeling that you may vomit|Cảm giác sắp nôn
 v|aura|tiền triệu|Warning signs before a migraine|Dấu hiệu báo trước cơn migraine
-q|What can too many pain pills do?|Uống quá nhiều thuốc giảm đau có thể gây gì?|Cause more headaches ~ Gây thêm đau đầu|Cure migraine forever ~ Chữa khỏi mãi mãi|Improve hearing ~ Nghe rõ hơn
-q|Which headache is an emergency?|Đau đầu nào là cấp cứu?|Sudden and the worst ever ~ Đột ngột và dữ dội nhất đời|Mild, after a long movie ~ Nhẹ, sau phim dài|One that fades with water ~ Uống nước là đỡ
+q|What can too many pain pills do?|Uống quá nhiều thuốc giảm đau có thể gây gì?|Cause more headaches ~ Gây thêm đau đầu|Stop every future attack ~ Chặn mọi cơn đau sau này|Nothing, they are always safe ~ Không gì cả, thuốc luôn an toàn
+q|Which headache is an emergency?|Đau đầu nào là cấp cứu?|Sudden and the worst ever ~ Đột ngột và dữ dội nhất đời|Dull, after a long screen day ~ Âm ỉ, sau cả ngày nhìn màn hình|One that fades after water ~ Cơn dịu đi sau khi uống nước
 r|What usually comes a few hours before your headaches?|Vài giờ trước khi đau đầu, thường có chuyện gì?
 u|MedlinePlus: migraine|https://medlineplus.gov/ency/article/000709.htm
 
@@ -166,7 +166,7 @@ v|decibel|decibel|A unit for how loud a sound is|Đơn vị đo độ to của �
 v|tinnitus|ù tai|Ringing with no outside sound|Tiếng ù khi bên ngoài không có âm thanh
 v|earplug|nút tai|A soft piece that blocks sound|Miếng mềm chặn bớt âm thanh
 q|Going from 80 to 90 decibels, the weekly time becomes...|Từ 80 lên 90 decibel, thời gian mỗi tuần còn...|Ten times shorter ~ Ngắn hơn mười lần|The same ~ Như cũ|Twice as long ~ Dài gấp đôi
-q|Do lost hair cells grow back?|Tế bào lông đã mất có mọc lại không?|No ~ Không|Yes, every night ~ Có, mỗi đêm|Only in children ~ Chỉ ở trẻ em
+q|Do lost hair cells grow back?|Tế bào lông đã mất có mọc lại không?|No ~ Không|Yes, within a few weeks ~ Có, trong vài tuần|Yes, if you rest your ears ~ Có, nếu cho tai nghỉ
 r|Where is the loudest place in your week?|Nơi ồn nhất trong tuần của bạn là đâu?
 u|WHO: safe listening|https://who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening
 
@@ -178,8 +178,8 @@ s|Gums that bleed when you brush are often inflamed. It is common, not normal. G
 v|saliva|nước bọt|The liquid in your mouth|Chất lỏng trong miệng
 v|enamel|men răng|The hard outer layer of a tooth|Lớp cứng ngoài cùng của răng
 v|gum|nướu, lợi|The soft pink tissue around teeth|Mô mềm màu hồng quanh răng
-q|Which is harder on teeth?|Điều nào hại răng hơn?|Sipping soda for hours ~ Nhấp nước ngọt nhiều giờ|One dessert with a meal ~ Một món tráng miệng trong bữa|Drinking water ~ Uống nước lọc
-q|Bleeding gums usually mean what?|Nướu chảy máu thường nghĩa là gì?|Inflamed gums ~ Nướu đang viêm|Very clean teeth ~ Răng rất sạch|Strong bones ~ Xương chắc
+q|Which is harder on teeth?|Điều nào hại răng hơn?|Sipping soda for hours ~ Nhấp nước ngọt nhiều giờ|One dessert with dinner ~ Một món ngọt trong bữa tối|Cheese after a meal ~ Phô mai sau bữa ăn
+q|Bleeding gums usually mean what?|Nướu chảy máu thường nghĩa là gì?|Inflamed gums ~ Nướu đang viêm|You brushed for too long ~ Bạn chải răng quá lâu|You need a harder brush ~ Bạn cần bàn chải cứng hơn
 r|Which drink do you sip the longest?|Bạn nhấp món nước nào lâu nhất trong ngày?
 u|NIDCR: how tooth decay works|https://nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process
 u|NIDCR: gum disease|https://www.nidcr.nih.gov/health-info/gum-disease
@@ -193,7 +193,7 @@ v|mole|nốt ruồi|A small dark spot on the skin|Đốm sẫm nhỏ trên da
 v|melanoma|ung thư hắc tố|A serious skin cancer of pigment cells|Ung thư da nghiêm trọng của tế bào sắc tố
 v|sunscreen|kem chống nắng|A cream that blocks part of the sun's rays|Kem chặn bớt tia nắng
 q|Which mole should be checked?|Nốt ruồi nào nên đi khám?|One that is changing ~ Nốt đang thay đổi|One you had since birth, unchanged ~ Nốt có từ nhỏ, không đổi|Any brown one ~ Mọi nốt màu nâu
-q|Where does melanoma often hide in darker skin?|Ở da sẫm màu, ung thư hắc tố hay trốn ở đâu?|Palms, soles and nails ~ Lòng bàn tay, bàn chân và móng|Only the nose ~ Chỉ ở mũi|Only the hair ~ Chỉ ở tóc
+q|Where does melanoma often hide in darker skin?|Ở da sẫm màu, ung thư hắc tố hay trốn ở đâu?|Palms, soles and nails ~ Lòng bàn tay, bàn chân và móng|The scalp only ~ Chỉ da đầu|The shoulders ~ Vai
 r|Is there a spot on your skin you could photograph today and compare later?|Có đốm nào trên da bạn muốn chụp hôm nay để so sánh sau này?
 u|American Academy of Dermatology: melanoma|https://www.aad.org/media/stats/conditions/melanoma-faqs
 
@@ -205,8 +205,8 @@ s|Go to emergency care for numbness between the legs, new trouble holding urine 
 v|posture|tư thế|The way you hold your body|Cách bạn giữ cơ thể
 v|numbness|tê, mất cảm giác|Loss of feeling in a part of the body|Mất cảm giác ở một phần cơ thể
 v|spine|cột sống|The line of bones in the back|Hàng xương dọc lưng
-q|What usually helps an ordinary sore back?|Điều gì thường giúp lưng đau thông thường?|Gentle movement ~ Cử động nhẹ nhàng|A month in bed ~ Nằm một tháng|Lifting heavier things ~ Nâng đồ nặng hơn
-q|Which sign means emergency care?|Dấu hiệu nào cần cấp cứu?|Numbness between the legs ~ Tê vùng giữa hai chân|A stiff morning ~ Buổi sáng hơi cứng lưng|A yawn ~ Một cái ngáp
+q|What usually helps an ordinary sore back?|Điều gì thường giúp lưng đau thông thường?|Gentle movement ~ Cử động nhẹ nhàng|A few weeks in bed ~ Vài tuần nằm yên|A scan on the first day ~ Chụp chiếu ngay ngày đầu
+q|Which sign means emergency care?|Dấu hiệu nào cần cấp cứu?|Numbness between the legs ~ Tê vùng giữa hai chân|Pain after moving house ~ Đau sau khi dọn nhà|Stiffness in the morning ~ Cứng lưng buổi sáng
 r|What could remind you to stand up every hour?|Điều gì có thể nhắc bạn đứng dậy mỗi giờ?
 u|MedlinePlus: low back pain|https://medlineplus.gov/ency/article/007425.htm
 
@@ -218,8 +218,8 @@ s|Anaphylaxis is the dangerous one: hives, a swollen throat, trouble breathing, 
 v|airway|đường thở|The path air takes to the lungs|Đường không khí đi vào phổi
 v|inhaler|bình xịt hen|A small device to breathe in medicine|Dụng cụ nhỏ để hít thuốc
 v|anaphylaxis|sốc phản vệ|A sudden, life-threatening allergic reaction|Phản ứng dị ứng đột ngột, đe dọa tính mạng
-q|A friend has hives, a swollen throat and cannot breathe well. First step?|Bạn của bạn nổi mề đay, sưng họng, khó thở. Bước đầu tiên?|Epinephrine and call for help ~ Epinephrine và gọi cấp cứu|Wait an hour ~ Chờ một tiếng|Offer cake ~ Mời ăn bánh
-q|Can a cough be the only sign of asthma?|Ho có thể là dấu hiệu duy nhất của hen không?|Yes ~ Có|No, never ~ Không bao giờ|Only in fish ~ Chỉ ở cá
+q|A friend has hives, a swollen throat and cannot breathe well. First step?|Bạn của bạn nổi mề đay, sưng họng, khó thở. Bước đầu tiên?|Epinephrine and call for help ~ Epinephrine và gọi cấp cứu|An allergy pill, then wait ~ Uống thuốc dị ứng rồi chờ|Lie down and drink water ~ Nằm nghỉ và uống nước
+q|Can a cough be the only sign of asthma?|Ho có thể là dấu hiệu duy nhất của hen không?|Yes ~ Có|No, there is always a whistle ~ Không, luôn có tiếng khò khè|Only in small children ~ Chỉ ở trẻ nhỏ
 r|Do you know where someone close to you keeps their emergency medicine?|Bạn có biết người thân để thuốc khẩn cấp ở đâu không?
 u|American Academy of Allergy, Asthma and Immunology: anaphylaxis|https://www.aaaai.org/Conditions-Treatments/Allergies/Anaphylaxis
 u|MSD Manual: asthma|https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma
@@ -232,8 +232,8 @@ s|The HPV vaccine works best before contact, usually at age 11 to 12, and many o
 v|screening|tầm soát|Testing people who feel well|Xét nghiệm người đang thấy khỏe
 v|contagious|dễ lây|Able to pass from person to person|Có thể lây từ người này sang người khác
 v|infertility|vô sinh, hiếm muộn|Difficulty having a baby|Khó có con
-q|You feel fine. Can you still have chlamydia?|Bạn thấy khỏe. Vẫn có thể bị chlamydia không?|Yes, a test can tell ~ Có, xét nghiệm mới biết|No ~ Không|Only with a fever ~ Chỉ khi sốt
-q|What happens to most HPV infections?|Đa số lần nhiễm HPV thì sao?|They clear within two years ~ Tự hết trong hai năm|They all become cancer ~ Đều thành ung thư|They turn into flu ~ Thành cúm
+q|You feel fine. Can you still have chlamydia?|Bạn thấy khỏe. Vẫn có thể bị chlamydia không?|Yes, a test can tell ~ Có, xét nghiệm mới biết|No, it always burns ~ Không, luôn thấy rát|Only if you had it before ~ Chỉ khi từng bị rồi
+q|What happens to most HPV infections?|Đa số lần nhiễm HPV thì sao?|They clear within two years ~ Tự hết trong hai năm|They stay for life in everyone ~ Ai cũng mang suốt đời|Most become cancer ~ Đa số thành ung thư
 r|What would make asking for a test feel easier?|Điều gì khiến việc đi xét nghiệm dễ mở lời hơn?
 u|CDC: about chlamydia|https://cdc.gov/chlamydia/about/
 u|CDC: about HPV|https://www.cdc.gov/hpv/about
@@ -246,8 +246,8 @@ s|For a visit, bring one page: what you feel, when it started, what makes it bet
 v|dose|liều|How much medicine is taken at one time|Lượng thuốc dùng một lần
 v|side effect|tác dụng phụ|An unwanted effect of a medicine|Tác động không mong muốn của thuốc
 v|supplement|thực phẩm bổ sung|Vitamins or extras added to food|Vitamin hay chất thêm ngoài bữa ăn
-q|You took a cold mix. What do you check before a painkiller?|Bạn đã uống thuốc cảm. Trước khi uống giảm đau, cần xem gì?|If both contain acetaminophen ~ Cả hai có acetaminophen không|The color of the box ~ Màu hộp|The price ~ Giá tiền
-q|Do antibiotics help a cold?|Kháng sinh có giúp hết cảm không?|No, a cold is a virus ~ Không, cảm là do virus|Yes, faster ~ Có, nhanh hơn|Only the pink ones ~ Chỉ loại màu hồng
+q|You took a cold mix. What do you check before a painkiller?|Bạn đã uống thuốc cảm. Trước khi uống giảm đau, cần xem gì?|If both contain acetaminophen ~ Cả hai có acetaminophen không|If both are the same brand ~ Hai loại có cùng hãng không|If both are for night use ~ Hai loại có dùng ban đêm không
+q|Do antibiotics help a cold?|Kháng sinh có giúp hết cảm không?|No, a cold is a virus ~ Không, cảm là do virus|Yes, they shorten it ~ Có, bệnh ngắn lại|Yes, if you have a fever ~ Có, nếu bạn sốt
 r|If you had ten minutes with a doctor tomorrow, what would you ask first?|Nếu ngày mai có mười phút với bác sĩ, bạn sẽ hỏi gì trước?
 u|FDA: do not overuse acetaminophen|https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen
 u|CDC: antibiotic do's and don'ts|https://www.cdc.gov/antibiotic-use/about/index.html
@@ -261,8 +261,8 @@ s|If thoughts of dying or of hurting yourself come, tell someone now. In the US,
 v|depression|trầm cảm|A treatable illness of mood, energy and interest|Bệnh chữa được, ảnh hưởng tâm trạng, sức lực và hứng thú
 v|therapy|trị liệu tâm lý|Treatment through guided talking and practice|Điều trị bằng trò chuyện và luyện tập có hướng dẫn
 v|appetite|sự thèm ăn|The wish to eat|Cảm giác muốn ăn
-q|How long do the signs last before doctors think of depression?|Dấu hiệu kéo dài bao lâu thì bác sĩ nghĩ tới trầm cảm?|At least two weeks ~ Ít nhất hai tuần|One bad afternoon ~ Một buổi chiều tệ|Exactly a year ~ Đúng một năm
-q|The medicine has not helped after five days. What is fair to think?|Uống thuốc năm ngày chưa đỡ. Nghĩ sao cho đúng?|It often needs weeks, so ask the doctor ~ Thuốc thường cần vài tuần, hỏi bác sĩ nhé|Nothing will ever help ~ Chẳng gì giúp được|Take ten at once ~ Uống mười viên một lúc
+q|How long do the signs last before doctors think of depression?|Dấu hiệu kéo dài bao lâu thì bác sĩ nghĩ tới trầm cảm?|At least two weeks ~ Ít nhất hai tuần|Three days in a row ~ Ba ngày liên tiếp|At least six months ~ Ít nhất sáu tháng
+q|The medicine has not helped after five days. What is fair to think?|Uống thuốc năm ngày chưa đỡ. Nghĩ sao cho đúng?|It often needs weeks, so ask the doctor ~ Thuốc thường cần vài tuần, hỏi bác sĩ nhé|It has failed, so stop today ~ Nó thất bại, dừng ngay hôm nay|Take two pills instead of one ~ Uống hai viên thay vì một
 r|Who could you send one honest sentence to on a hard day?|Vào một ngày khó khăn, bạn có thể gửi một câu thật lòng cho ai?
 u|National Institute of Mental Health: depression|https://www.nimh.nih.gov/health/publications/depression
 
@@ -274,8 +274,8 @@ s|Treatment usually helps. Cognitive behavioral therapy teaches new ways to answ
 v|anxiety|lo âu|Worry or fear about what may happen|Nỗi lo hay sợ về điều có thể xảy ra
 v|panic attack|cơn hoảng loạn|A sudden wave of strong fear in the body|Đợt sợ hãi dữ dội ập đến trong cơ thể
 v|disorder|chứng rối loạn|A health problem that disturbs normal life|Vấn đề sức khỏe làm xáo trộn cuộc sống
-q|When does worry become a disorder?|Khi nào nỗi lo thành rối loạn?|It lasts for months and blocks daily life ~ Kéo dài nhiều tháng và cản trở cuộc sống|It happens before an exam ~ Có trước kỳ thi|It comes once ~ Chỉ đến một lần
-q|What does cognitive behavioral therapy teach?|Liệu pháp nhận thức hành vi dạy điều gì?|New ways to respond to fear ~ Cách mới để đáp lại nỗi sợ|How to never feel fear ~ Cách không bao giờ sợ|How to sleep all day ~ Cách ngủ cả ngày
+q|When does worry become a disorder?|Khi nào nỗi lo thành rối loạn?|It lasts for months and blocks daily life ~ Kéo dài nhiều tháng và cản trở cuộc sống|It comes before every exam ~ Nó đến trước mỗi kỳ thi|It makes your heart beat faster ~ Nó làm tim đập nhanh hơn
+q|What does cognitive behavioral therapy teach?|Liệu pháp nhận thức hành vi dạy điều gì?|New ways to respond to fear ~ Cách mới để đáp lại nỗi sợ|How to never feel fear again ~ Cách không bao giờ sợ nữa|How to avoid every scary place ~ Cách tránh mọi nơi đáng sợ
 r|What does your body do first when you are worried?|Khi bạn lo, cơ thể bạn phản ứng ở đâu trước tiên?
 u|NIH News in Health: understanding anxiety disorders|https://newsinhealth.nih.gov/2016/03/understanding-anxiety-disorders
 
@@ -287,8 +287,8 @@ s|There is good news. A therapy called DBT was made for it. It teaches noticing,
 v|personality|nhân cách|A person's usual way of feeling and acting|Cách cảm và cách làm quen thuộc của một người
 v|abandonment|sự bị bỏ rơi|Being left by someone you need|Bị người mình cần rời bỏ
 v|stigma|sự kỳ thị|Unfair shame attached to a condition|Sự xấu hổ bất công gắn vào một căn bệnh
-q|What was DBT made for?|DBT được tạo ra cho bệnh nào?|Borderline personality disorder ~ Rối loạn nhân cách ranh giới|A broken arm ~ Gãy tay|A cold ~ Cảm lạnh
-q|Which sentence is true?|Câu nào đúng?|Many people improve with treatment ~ Nhiều người khá lên khi điều trị|It is a choice ~ Đó là do mình chọn|It never changes ~ Nó không bao giờ thay đổi
+q|What was DBT made for?|DBT được tạo ra cho bệnh nào?|Borderline personality disorder ~ Rối loạn nhân cách ranh giới|Schizophrenia ~ Tâm thần phân liệt|Dementia ~ Sa sút trí tuệ
+q|Which sentence is true?|Câu nào đúng?|Many people improve with treatment ~ Nhiều người khá lên khi điều trị|People choose to feel this way ~ Người ta tự chọn cảm thấy vậy|It never changes with age or care ~ Nó không bao giờ đổi dù có tuổi hay chữa trị
 r|What helps a strong feeling pass through you without burning anything?|Điều gì giúp một cảm xúc mạnh đi qua bạn mà không làm cháy thứ gì?
 u|National Institute of Mental Health: borderline personality disorder|https://nimh.nih.gov/health/publications/borderline-personality-disorder
 
@@ -300,8 +300,8 @@ s|Some manuals list it as its own diagnosis and others do not, so names may diff
 v|trauma|sang chấn|A deep wound left by something overwhelming|Vết thương sâu do điều quá sức chịu đựng để lại
 v|on guard|cảnh giác|Always watching for danger|Luôn canh chừng nguy hiểm
 v|diagnosis|chẩn đoán|The name a professional gives to a health problem|Tên mà người có chuyên môn đặt cho vấn đề sức khỏe
-q|What is CPTSD usually linked to?|CPTSD thường gắn với điều gì?|Harm that lasted a long time ~ Tổn hại kéo dài|One bad film ~ Một bộ phim dở|Too much coffee ~ Uống nhiều cà phê
-q|Why might two doctors use different names?|Vì sao hai bác sĩ có thể gọi tên khác nhau?|Their manuals differ ~ Sổ tay chẩn đoán khác nhau|One is lying ~ Một người nói dối|It is not real ~ Bệnh không có thật
+q|What is CPTSD usually linked to?|CPTSD thường gắn với điều gì?|Harm that lasted a long time ~ Tổn hại kéo dài|One very stressful week ~ Một tuần rất căng thẳng|A worry about the future ~ Nỗi lo về tương lai
+q|Why might two doctors use different names?|Vì sao hai bác sĩ có thể gọi tên khác nhau?|Their manuals differ ~ Sổ tay chẩn đoán khác nhau|One of them has not listened ~ Một người đã không lắng nghe|The condition is not real ~ Bệnh này không có thật
 r|Where do you feel safe enough to put your shoulders down?|Ở đâu bạn thấy đủ an toàn để buông lỏng đôi vai?
 u|US Department of Veterans Affairs: complex PTSD|https://www.ptsd.va.gov/understand/what/complex_ptsd.asp
 
@@ -313,8 +313,8 @@ s|Early treatment calms the attack and lowers the risk of scars in the liver. Ne
 v|autoimmune|tự miễn|When the body's defense attacks the body itself|Khi hệ phòng thủ tấn công chính cơ thể
 v|liver|gan|The organ that cleans the blood and stores energy|Cơ quan lọc máu và dự trữ năng lượng
 v|jaundice|vàng da, vàng mắt|Yellow skin or eyes from a liver problem|Da hay mắt vàng do gan có vấn đề
-q|What attacks the liver here?|Ở đây cái gì tấn công gan?|The body's own immune system ~ Hệ miễn dịch của chính cơ thể|A worm ~ Một con giun|Cold weather ~ Trời lạnh
-q|You feel fine and want to stop the medicine. What is safest?|Bạn thấy khỏe và muốn ngưng thuốc. Cách nào an toàn nhất?|Ask the doctor first ~ Hỏi bác sĩ trước|Stop today ~ Ngưng ngay hôm nay|Swap it for herbs ~ Đổi sang thảo dược
+q|What attacks the liver here?|Ở đây cái gì tấn công gan?|The body's own immune system ~ Hệ miễn dịch của chính cơ thể|A virus from food ~ Virus từ thức ăn|Too much alcohol, always ~ Luôn là do rượu quá nhiều
+q|You feel fine and want to stop the medicine. What is safest?|Bạn thấy khỏe và muốn ngưng thuốc. Cách nào an toàn nhất?|Ask the doctor first ~ Hỏi bác sĩ trước|Stop, since the test is normal ~ Dừng, vì xét nghiệm đã tốt|Take it only on bad days ~ Chỉ uống vào ngày mệt
 r|What routine check have you been putting off?|Bạn đang hoãn lần kiểm tra định kỳ nào?
 u|NIDDK: autoimmune hepatitis, symptoms and causes|https://www.niddk.nih.gov/health-information/liver-disease/autoimmune-hepatitis/symptoms-causes
 
@@ -326,8 +326,8 @@ s|There is no cure yet, but much can be eased: eye drops, sips of water, sugar-f
 v|gland|tuyến|A small organ that makes a fluid or hormone|Cơ quan nhỏ tạo ra chất lỏng hay hormone
 v|saliva|nước bọt|The water in your mouth|Chất lỏng trong miệng
 v|fatigue|sự mệt mỏi kéo dài|Tiredness that rest does not fix|Cơn mệt mà nghỉ ngơi không hết
-q|Which glands are hit first?|Tuyến nào bị ảnh hưởng trước?|Tears and saliva ~ Nước mắt và nước bọt|Sweat only ~ Chỉ mồ hôi|None ~ Không tuyến nào
-q|Why does the dentist matter here?|Vì sao nha sĩ quan trọng ở đây?|A dry mouth gets more cavities ~ Miệng khô dễ sâu răng|Teeth make tears ~ Răng tạo nước mắt|It is a tooth disease ~ Đây là bệnh răng
+q|Which glands are hit first?|Tuyến nào bị ảnh hưởng trước?|Tears and saliva ~ Nước mắt và nước bọt|Sweat glands ~ Tuyến mồ hôi|The thyroid ~ Tuyến giáp
+q|Why does the dentist matter here?|Vì sao nha sĩ quan trọng ở đây?|A dry mouth gets more cavities ~ Miệng khô dễ sâu răng|The disease starts in the teeth ~ Bệnh bắt đầu từ răng|Clean teeth bring tears back ~ Răng sạch làm nước mắt trở lại
 r|Which small sign do you keep calling "nothing"?|Dấu hiệu nhỏ nào bạn cứ bảo là "không có gì"?
 u|NIAMS: Sjögren's disease|https://niams.nih.gov/health-topics/sjogrens-disease
 
@@ -339,8 +339,8 @@ s|Warm the whole body, not only the hands: hat, layers, gloves before you go out
 v|blood vessel|mạch máu|A tube that carries blood|Ống dẫn máu trong cơ thể
 v|numb|tê|Without feeling|Mất cảm giác
 v|trigger|yếu tố khởi phát|Something that starts an attack|Điều làm một cơn bắt đầu
-q|What starts most attacks?|Điều gì thường gây cơn?|Cold or stress ~ Lạnh hoặc căng thẳng|Loud music ~ Nhạc to|Sugar ~ Đường
-q|What keeps fingers warmer?|Điều gì giữ ngón tay ấm hơn?|Warming the whole body ~ Giữ ấm cả người|Only rubbing one hand ~ Chỉ xoa một bàn tay|Smoking ~ Hút thuốc
+q|What starts most attacks?|Điều gì thường gây cơn?|Cold or stress ~ Lạnh hoặc căng thẳng|Heat or sunlight ~ Nóng hoặc nắng|Salty food ~ Đồ ăn mặn
+q|What keeps fingers warmer?|Điều gì giữ ngón tay ấm hơn?|Warming the whole body ~ Giữ ấm cả người|Gloves that fit very tightly ~ Găng tay thật chật|Hot water on the fingers ~ Dội nước nóng lên ngón tay
 r|What is your favorite way to get warm?|Cách làm ấm người bạn thích nhất là gì?
 u|Cleveland Clinic: Raynaud's phenomenon|https://my.clevelandclinic.org/health/diseases/9849-raynauds-phenomenon
 
@@ -352,8 +352,8 @@ s|Treating the cause can slow it, and there are medicines for nerve pain. Gentle
 v|nerve|dây thần kinh|A thread that carries messages in the body|Sợi mang tín hiệu trong cơ thể
 v|tingle|châm chích, râm ran|To feel many tiny pricks|Cảm giác như nhiều mũi kim nhỏ
 v|neuropathy|bệnh thần kinh ngoại biên|Damage to nerves outside the brain and spine|Tổn thương dây thần kinh ngoài não và tủy sống
-q|Why can the usual nerve test look normal?|Vì sao đo thần kinh thông thường có thể bình thường?|It checks thicker fibers ~ Nó kiểm tra các sợi to hơn|The pain is not real ~ Cơn đau không có thật|The machine sleeps ~ Máy ngủ quên
-q|What can show the small fibers?|Cách nào thấy được các sợi nhỏ?|A tiny skin sample ~ Một mẫu da rất nhỏ|A hearing test ~ Đo thính lực|A photo of the face ~ Chụp ảnh khuôn mặt
+q|Why can the usual nerve test look normal?|Vì sao đo thần kinh thông thường có thể bình thường?|It checks thicker fibers ~ Nó kiểm tra các sợi to hơn|The pain comes from the muscles ~ Cơn đau đến từ cơ|The test was done too early in the day ~ Xét nghiệm làm quá sớm trong ngày
+q|What can show the small fibers?|Cách nào thấy được các sợi nhỏ?|A tiny skin sample ~ Một mẫu da rất nhỏ|A scan of the whole brain ~ Chụp toàn bộ não|A blood pressure reading ~ Đo huyết áp
 r|Have you ever been told "it is normal" when it did not feel normal? What did you need to hear?|Có khi nào bạn nghe "bình thường mà" trong khi mình không thấy bình thường? Lúc đó bạn cần nghe điều gì?
 u|Cleveland Clinic Journal of Medicine: small fiber neuropathy|https://www.ccjm.org/content/85/10/801
 
@@ -365,8 +365,8 @@ s|Some signs cannot wait. Numbness between the legs, trouble with the bladder or
 v|disc|đĩa đệm|A soft cushion between the bones of the back|Lớp đệm mềm giữa các đốt sống
 v|bulge|phồng ra|To push outward|Đẩy ra ngoài
 v|nerve root|rễ thần kinh|The place where a nerve leaves the spine|Chỗ dây thần kinh đi ra khỏi cột sống
-q|Which sign needs emergency care?|Dấu hiệu nào cần đi cấp cứu?|Numbness between the legs ~ Tê vùng giữa hai chân|A stiff neck in the morning ~ Cứng cổ buổi sáng|Tired eyes ~ Mỏi mắt
-q|What do most people experience?|Phần lớn mọi người thế nào?|They improve in a few weeks ~ Khá lên sau vài tuần|They always need surgery ~ Luôn phải mổ|They must lie still for months ~ Phải nằm yên nhiều tháng
+q|Which sign needs emergency care?|Dấu hiệu nào cần đi cấp cứu?|Numbness between the legs ~ Tê vùng giữa hai chân|A stiff neck in the morning ~ Cứng cổ buổi sáng|Pain when you bend forward ~ Đau khi cúi người
+q|What do most people experience?|Phần lớn mọi người thế nào?|They improve in a few weeks ~ Khá lên sau vài tuần|They need surgery soon ~ Họ cần mổ sớm|They must lie still for months ~ Họ phải nằm yên nhiều tháng
 r|What movement feels kind to your back today?|Hôm nay cử động nào làm lưng bạn dễ chịu?
 u|Harvard Health: taming the pain of sciatica|https://www.health.harvard.edu/blog/taming-pain-sciatica-people-time-heals-less-2017071212048
 u|Harvard Health: sciatica A to Z|https://www.harvardhealth.org/pain/sciatica-a-to-z
@@ -379,8 +379,8 @@ s|Work with the pain: small steps, often, with rests. Ask before taking painkill
 v|joint|khớp|A place where two bones meet|Chỗ hai xương gặp nhau
 v|stiffness|sự cứng khớp|When a part of the body is hard to bend|Khi một phần cơ thể khó gập lại
 v|physical therapist|chuyên viên vật lý trị liệu|A person trained to help bodies move better|Người được đào tạo để giúp cơ thể vận động tốt hơn
-q|What wears down in osteoarthritis?|Trong thoái hóa khớp, cái gì mòn đi?|The cushion inside the joint ~ Lớp đệm trong khớp|The skin ~ Lớp da|The heart ~ Trái tim
-q|What usually helps a stiff back?|Điều gì thường giúp lưng bị cứng?|Regular gentle movement ~ Vận động nhẹ đều đặn|Never moving ~ Không bao giờ cử động|Lifting heavy boxes ~ Khiêng thùng nặng
+q|What wears down in osteoarthritis?|Trong thoái hóa khớp, cái gì mòn đi?|The cushion inside the joint ~ Lớp đệm trong khớp|The bone marrow ~ Tủy xương|The nerve in the joint ~ Dây thần kinh trong khớp
+q|What usually helps a stiff back?|Điều gì thường giúp lưng bị cứng?|Regular gentle movement ~ Vận động nhẹ đều đặn|Rest until the stiffness is gone ~ Nằm nghỉ tới khi hết cứng|Lifting something heavy each morning ~ Mỗi sáng nâng một vật nặng
 r|What small movement could you add to something you already do every day?|Bạn có thể thêm một cử động nhỏ nào vào việc vốn làm mỗi ngày?
 u|Cleveland Clinic: spinal arthritis|https://my.clevelandclinic.org/health/diseases/spinal-arthritis
 `);

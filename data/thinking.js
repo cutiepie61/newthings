@@ -11,7 +11,7 @@ v|interleaving|học đan xen|Mixing different topics while studying|Trộn các
 v|insight|sự thấu hiểu bất chợt|A sudden, clear understanding|Khoảnh khắc chợt hiểu rõ
 q|Which study plan wins?|Kế hoạch học nào thắng?|Short visits over many days ~ Ngắn, trải nhiều ngày|One long night ~ Một đêm dài|Highlighting only ~ Chỉ tô màu
 q|What is retrieval practice?|Luyện tự nhớ lại là gì?|Recalling without looking ~ Nhớ lại mà không nhìn|Reading again and again ~ Đọc đi đọc lại|Copying notes ~ Chép lại ghi chú
-q|You cannot explain it simply. What does it mean?|Bạn không giải thích đơn giản được. Nghĩa là gì?|You found a gap ~ Bạn vừa tìm ra lỗ hổng|You are not smart ~ Bạn không thông minh|The topic is useless ~ Chủ đề vô ích
+q|You cannot explain it simply. What does it mean?|Bạn không giải thích đơn giản được. Nghĩa là gì?|You found a gap ~ Bạn vừa tìm ra lỗ hổng|You need longer words ~ Bạn cần dùng từ dài hơn|The topic is too hard for you ~ Chủ đề quá khó với bạn
 r|Without looking, explain one lesson from this kingdom in three sentences.|Không nhìn lại, hãy giải thích một bài trong vương quốc này bằng ba câu.
 
 @thi2|Good arguments, bad arguments|Lập luận tốt, lập luận tệ
@@ -25,8 +25,8 @@ v|fallacy|ngụy biện|An error in reasoning|Lỗi trong lập luận
 v|straw man|người rơm|A weak, false version of someone's idea|Phiên bản yếu và sai của ý người khác
 v|assumption|giả định|Something believed without checking|Điều được tin mà chưa kiểm tra
 q|You are too young to understand taxes. Which fallacy?|Bạn còn trẻ, hiểu gì về thuế. Đó là ngụy biện nào?|Ad hominem ~ Công kích cá nhân|Straw man ~ Người rơm|Steel man ~ Người thép
-q|Either you support this law or you hate children. Which fallacy?|Hoặc bạn ủng hộ luật này hoặc bạn ghét trẻ em. Đó là gì?|False dilemma ~ Lưỡng nan giả|Good evidence ~ Bằng chứng tốt|Steel man ~ Người thép
-q|What does steel-manning mean?|Dựng người thép nghĩa là gì?|Stating the other side at its best ~ Nêu ý bên kia ở dạng tốt nhất|Shouting louder ~ Hét to hơn|Wearing armor ~ Mặc áo giáp
+q|Either you support this law or you hate children. Which fallacy?|Hoặc bạn ủng hộ luật này hoặc bạn ghét trẻ em. Đó là gì?|False dilemma ~ Lưỡng nan giả|Ad hominem ~ Ad hominem|Slippery slope ~ Dốc trượt
+q|What does steel-manning mean?|Dựng người thép nghĩa là gì?|Stating the other side at its best ~ Nêu ý bên kia ở dạng tốt nhất|Repeating your point more strongly ~ Lặp lại ý mình mạnh hơn|Finding their weakest sentence ~ Tìm câu yếu nhất của họ
 r|Take an opinion you dislike and write its strongest version in two sentences.|Chọn một ý kiến bạn không thích và viết phiên bản mạnh nhất của nó trong hai câu.
 
 @thi3|Numbers that fool us|Những con số đánh lừa ta
@@ -39,7 +39,7 @@ v|correlation|tương quan|Two things changing together|Hai thứ thay đổi c�
 v|causation|quan hệ nhân quả|One thing making another happen|Điều này làm điều kia xảy ra
 v|median|trung vị|The middle value in a sorted list|Giá trị ở giữa khi xếp theo thứ tự
 v|sample|mẫu khảo sát|A small group studied to learn about a big one|Nhóm nhỏ được khảo sát để hiểu nhóm lớn
-q|Ice cream and drownings rise together. Why?|Kem và đuối nước cùng tăng. Vì sao?|Summer causes both ~ Mùa hè gây ra cả hai|Ice cream is poison ~ Kem có độc|Swimmers sell ice cream ~ Người bơi bán kem
+q|Ice cream and drownings rise together. Why?|Kem và đuối nước cùng tăng. Vì sao?|Summer causes both ~ Mùa hè gây ra cả hai|Ice cream makes swimming harder ~ Kem làm bơi khó hơn|Sad people buy ice cream ~ Người buồn mua kem
 q|Which is best for typical income?|Con số nào tốt nhất cho thu nhập điển hình?|Median ~ Trung vị|Mean ~ Trung bình|Maximum ~ Lớn nhất
 q|Risk doubles! What is your first question?|Nguy cơ tăng gấp đôi! Câu hỏi đầu tiên của bạn là?|From what to what? ~ Từ bao nhiêu lên bao nhiêu?|Where can I share it? ~ Chia sẻ ở đâu?|Who is the author's friend? ~ Bạn của tác giả là ai?
 r|Find one number in today's news. What is it hiding?|Tìm một con số trong tin tức hôm nay. Nó đang giấu điều gì?
@@ -55,7 +55,7 @@ v|first principles|nguyên lý gốc|The basic truths a problem is built on|Nh�
 v|probability|xác suất|How likely something is|Khả năng xảy ra của điều gì đó
 v|humility|sự khiêm tốn|Knowing the limits of what you know|Biết giới hạn hiểu biết của mình
 q|How would I surely fail? Which tool is that?|Làm sao chắc chắn thất bại? Đó là công cụ nào?|Inversion ~ Đảo ngược|Occam's razor ~ Dao cạo Occam|Anchoring ~ Mỏ neo
-q|New evidence appears. What does a Bayesian do?|Bằng chứng mới xuất hiện. Người theo Bayes làm gì?|Adjusts the probability ~ Điều chỉnh xác suất|Ignores it ~ Bỏ qua|Gets angry ~ Nổi giận
+q|New evidence appears. What does a Bayesian do?|Bằng chứng mới xuất hiện. Người theo Bayes làm gì?|Adjusts the probability ~ Điều chỉnh xác suất|Keeps the first belief ~ Giữ niềm tin ban đầu|Starts again from nothing ~ Bắt đầu lại từ số không
 q|And then what? belongs to which tool?|Rồi sao nữa? thuộc về công cụ nào?|Second-order thinking ~ Suy nghĩ bậc hai|First principles ~ Nguyên lý gốc|A fallacy ~ Ngụy biện
 r|What did you believe before this journey that you now see differently?|Trước hành trình này bạn tin điều gì mà giờ nhìn khác đi?
 `);

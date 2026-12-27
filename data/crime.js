@@ -8,8 +8,8 @@ s|Simple rules help. Tell the witness the person may not be there. Let someone r
 v|witness|nhân chứng|A person who saw or heard something happen|Người thấy hay nghe chuyện xảy ra
 v|suspect|nghi phạm|A person who may have done a crime, not proven|Người có thể đã phạm tội, chưa được chứng minh
 v|lineup|buổi nhận diện|A row of people or photos shown to a witness|Hàng người hay ảnh cho nhân chứng xem
-q|Why can a confident witness be wrong?|Vì sao nhân chứng tự tin vẫn có thể sai?|Memory is rebuilt each time ~ Trí nhớ được dựng lại mỗi lần|They always lie ~ Họ luôn nói dối|Faces never change ~ Gương mặt không bao giờ đổi
-q|What makes a lineup fairer?|Điều gì làm buổi nhận diện công bằng hơn?|The person running it does not know the suspect ~ Người điều khiển không biết ai là nghi phạm|Giving hints ~ Gợi ý cho nhân chứng|Showing one photo only ~ Chỉ đưa một tấm ảnh
+q|Why can a confident witness be wrong?|Vì sao nhân chứng tự tin vẫn có thể sai?|Memory is rebuilt each time ~ Trí nhớ được dựng lại mỗi lần|Confident people usually lie ~ Người tự tin thường nói dối|Memory works only in daylight ~ Trí nhớ chỉ rõ vào ban ngày
+q|What makes a lineup fairer?|Điều gì làm buổi nhận diện công bằng hơn?|The person running it does not know the suspect ~ Người điều khiển không biết ai là nghi phạm|The suspect stands out from the others ~ Nghi phạm khác hẳn những người còn lại|The witness hears that they chose well ~ Nhân chứng được khen là chọn đúng
 r|Which of your memories have you told so often that it may have changed?|Ký ức nào bạn kể nhiều đến mức có khi nó đã khác đi?
 u|Innocence Project: DNA exonerations in the United States|https://innocenceproject.org/dna-exonerations-in-the-united-states/
 u|American Psychological Association: eyewitness identification|https://www.apa.org/monitor/2013/05/identity
@@ -22,8 +22,8 @@ s|Researchers suggest recording every interview from start to end. In the United
 v|confess|thú nhận|To say that you did something wrong|Nói rằng mình đã làm điều sai
 v|innocent|vô tội|Not having done the crime|Không phạm tội
 v|pressure|áp lực|A force that pushes you to do something|Sức ép đẩy bạn làm điều gì
-q|What raised false confessions in the lab study?|Điều gì làm tăng lời nhận sai trong thí nghiệm?|A night without sleep ~ Một đêm không ngủ|A good breakfast ~ Một bữa sáng ngon|Loud music ~ Nhạc to
-q|What could protect people?|Điều gì có thể bảo vệ người ta?|Recording the whole interview ~ Ghi hình trọn buổi hỏi cung|Longer nights ~ Hỏi cung lâu hơn|Fewer lawyers ~ Ít luật sư hơn
+q|What raised false confessions in the lab study?|Điều gì làm tăng lời nhận sai trong thí nghiệm?|A night without sleep ~ Một đêm không ngủ|Watching a recording of themselves ~ Xem lại băng ghi hình chính mình|Sitting next to a friend ~ Ngồi cạnh một người bạn
+q|What could protect people?|Điều gì có thể bảo vệ người ta?|Recording the whole interview ~ Ghi hình trọn buổi hỏi cung|Letting police say the evidence is certain ~ Cho cảnh sát nói bằng chứng đã chắc chắn|Holding the interview late at night ~ Thẩm vấn lúc khuya
 r|When did you last say "yes, my fault" only to end an argument?|Lần gần nhất bạn nói "ừ, lỗi của mình" chỉ để hết cãi nhau là khi nào?
 u|Smithsonian: sleepy suspects and false confessions|https://www.smithsonianmag.com/science-nature/sleepy-suspects-are-way-more-likely-falsely-confess-crime-180958073/
 
@@ -36,7 +36,7 @@ v|scam|trò lừa đảo|A trick to take money or information|Mánh khóe để 
 v|deadline|hạn chót|The last moment to do something|Thời điểm cuối cùng để làm việc gì
 v|official|quan chức|A person who works for the government|Người làm việc cho chính quyền
 q|Which is a sign of a scam?|Đâu là dấu hiệu lừa đảo?|"Pay now with gift cards" ~ "Trả ngay bằng thẻ quà tặng"|"Take your time" ~ "Cứ từ từ nhé"|"Please check our website" ~ "Mời xem trang web của chúng tôi"
-q|A caller says your bank has a problem. What first?|Có người gọi nói ngân hàng của bạn gặp sự cố. Làm gì trước?|Hang up and call the bank yourself ~ Cúp máy và tự gọi ngân hàng|Read out your code ~ Đọc mã cho họ|Send money fast ~ Chuyển tiền thật nhanh
+q|A caller says your bank has a problem. What first?|Có người gọi nói ngân hàng của bạn gặp sự cố. Làm gì trước?|Hang up and call the bank yourself ~ Cúp máy và tự gọi ngân hàng|Give the caller the code they ask for ~ Đọc mã mà họ yêu cầu|Press a button to reach their manager ~ Bấm phím để gặp quản lý của họ
 r|Who is the one person you would call before sending money in a hurry?|Trước khi vội chuyển tiền, bạn sẽ gọi cho ai?
 u|Smithsonian: the man who sold the Eiffel Tower. Twice.|https://www.smithsonianmag.com/history/man-who-sold-eiffel-tower-twice-180958370/
 u|Federal Trade Commission: how to avoid a scam|https://consumer.ftc.gov/articles/how-avoid-scam
@@ -49,8 +49,8 @@ s|Science can fail too. In 43% of the 375 DNA cases, forensic science had been m
 v|evidence|bằng chứng|Facts or things that help show what is true|Sự việc hay đồ vật giúp cho thấy điều gì là thật
 v|forensic|pháp y, giám định hình sự|Using science to help a legal case|Dùng khoa học để giúp một vụ án
 v|jury|bồi thẩm đoàn|A group of citizens who decide a case|Nhóm công dân quyết định một vụ án
-q|What did the survey find about crime shows?|Khảo sát thấy gì về phim hình sự?|No clear effect on verdicts ~ Không thấy ảnh hưởng rõ tới phán quyết|Everyone was set free ~ Ai cũng được thả|Juries stopped listening ~ Bồi thẩm thôi lắng nghe
-q|What should you ask about any forensic method?|Nên hỏi gì về một phương pháp giám định?|How often is it wrong? ~ Nó sai bao nhiêu lần?|Is it on TV? ~ Nó có trên TV không?|Is the machine new? ~ Máy có mới không?
+q|What did the survey find about crime shows?|Khảo sát thấy gì về phim hình sự?|No clear effect on verdicts ~ Không thấy ảnh hưởng rõ tới phán quyết|Jurors who watch them always acquit ~ Bồi thẩm xem phim luôn tha bổng|Jurors who watch them always convict ~ Bồi thẩm xem phim luôn kết tội
+q|What should you ask about any forensic method?|Nên hỏi gì về một phương pháp giám định?|How often is it wrong? ~ Nó sai bao nhiêu lần?|Has a jury seen it before? ~ Bồi thẩm đoàn từng thấy chưa?|Is the expert confident? ~ Chuyên gia có tự tin không?
 r|What did a film teach you that turned out not to be true?|Có điều gì phim dạy bạn mà hóa ra không đúng?
 u|National Institute of Justice: does the "CSI effect" really exist?|https://nij.ojp.gov/topics/articles/csi-effect-does-it-really-exist
 u|Innocence Project: DNA exonerations in the United States|https://innocenceproject.org/dna-exonerations-in-the-united-states/
@@ -63,8 +63,8 @@ s|Understanding why crime happens is not excusing it. It is how a town chooses w
 v|punishment|hình phạt|Something unpleasant given for doing wrong|Điều khó chịu phải nhận vì làm sai
 v|victim|nạn nhân|A person who is hurt by a crime|Người bị tội phạm làm hại
 v|prevent|ngăn ngừa|To stop something before it happens|Chặn điều gì trước khi nó xảy ra
-q|What discourages crime more?|Điều gì khiến người ta chùn tay hơn?|A high chance of being caught ~ Khả năng bị bắt cao|A much longer sentence ~ Án tù dài hơn nhiều|A scary film ~ Một bộ phim đáng sợ
-q|Since 1993, what has happened to US violent crime overall?|Từ 1993, nhìn chung tội phạm bạo lực ở Mỹ ra sao?|It fell a lot ~ Giảm nhiều|It doubled ~ Tăng gấp đôi|It ended ~ Hết hẳn
+q|What discourages crime more?|Điều gì khiến người ta chùn tay hơn?|A high chance of being caught ~ Khả năng bị bắt cao|A much longer sentence ~ Bản án dài hơn nhiều|A new law with a famous name ~ Một đạo luật mới có tên nổi tiếng
+q|Since 1993, what has happened to US violent crime overall?|Từ 1993, nhìn chung tội phạm bạo lực ở Mỹ ra sao?|It fell a lot ~ Giảm nhiều|It rose a little every year ~ Mỗi năm tăng một ít|It stayed about the same ~ Gần như giữ nguyên
 r|What makes a street feel safe to you?|Điều gì khiến một con phố cho bạn cảm giác an toàn?
 u|Pew Research Center: what the data says about crime in the US|https://www.pewresearch.org/short-reads/2024/04/24/what-the-data-says-about-crime-in-the-us/
 u|National Institute of Justice: five things about deterrence|https://nij.ojp.gov/topics/articles/five-things-about-deterrence

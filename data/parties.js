@@ -9,9 +9,9 @@ v|Democrat|người theo đảng Dân chủ|A member or supporter of the Democra
 v|safety net|lưới an sinh|Public programs that catch people in hard times|Chương trình công đỡ người dân lúc khó khăn
 v|progressive|người tiến bộ|Someone who wants faster, larger social reform|Người muốn cải cách xã hội nhanh và lớn hơn
 v|coalition|liên minh cử tri|Different groups that support one party|Những nhóm khác nhau cùng ủng hộ một đảng
-q|What is the party's central idea about government?|Ý tưởng trung tâm của đảng về chính phủ là gì?|A tool to make life fairer ~ Công cụ làm cuộc sống công bằng hơn|Something to abolish ~ Thứ nên bãi bỏ|A royal family ~ Một hoàng gia
-q|Which policy fits its usual platform?|Chính sách nào khớp cương lĩnh thường thấy của đảng?|Wider public health coverage ~ Mở rộng bảo hiểm y tế công|Ending all gun rules ~ Bỏ mọi luật súng|Less climate action ~ Bớt hành động vì khí hậu
-q|What is a fair criticism from opponents?|Đâu là phê bình công tâm từ phía đối lập?|Its programs can be costly ~ Chương trình có thể tốn kém|All its voters are the same ~ Cử tri của đảng giống hệt nhau|It has no history ~ Đảng không có lịch sử
+q|What is the party's central idea about government?|Ý tưởng trung tâm của đảng về chính phủ là gì?|A tool to make life fairer ~ Công cụ làm cuộc sống công bằng hơn|Something to keep as small as possible ~ Thứ nên giữ càng nhỏ càng tốt|Something to leave to each state ~ Thứ nên để từng tiểu bang lo
+q|Which policy fits its usual platform?|Chính sách nào khớp cương lĩnh thường thấy của đảng?|Wider public health coverage ~ Mở rộng bảo hiểm y tế công|A lower corporate tax ~ Giảm thuế doanh nghiệp|Fewer rules on oil drilling ~ Ít quy định về khoan dầu hơn
+q|What is a fair criticism from opponents?|Đâu là phê bình công tâm từ phía đối lập?|Its programs can be costly ~ Chương trình có thể tốn kém|It never wins big cities ~ Nó không bao giờ thắng ở thành phố lớn|All its voters think the same ~ Cử tri của họ đều nghĩ giống nhau
 r|Which Democratic idea do you find strongest, and what is the best question against it?|Ý tưởng nào của đảng Dân chủ bạn thấy mạnh nhất, và câu hỏi phản biện hay nhất là gì?
 
 @par2|The Republican Party|Đảng Cộng hòa
@@ -24,9 +24,9 @@ v|Republican|người theo đảng Cộng hòa|A member or supporter of the Repu
 v|deregulation|nới lỏng quy định|Removing government rules on business|Gỡ bớt quy định của nhà nước với doanh nghiệp
 v|school choice|quyền chọn trường|Using public money for a school parents choose|Dùng tiền công cho trường mà phụ huynh chọn
 v|populism|chủ nghĩa dân túy|Politics of ordinary people against elites|Chính trị đề cao người dân thường chống lại giới tinh hoa
-q|Why was the party founded?|Đảng được thành lập vì lý do gì?|To oppose the spread of slavery ~ Chống mở rộng chế độ nô lệ|To support a king ~ Ủng hộ một vị vua|To end baseball ~ Để dẹp bóng chày
-q|Which change came in the Trump era?|Thay đổi nào đến trong thời Trump?|Broad support for tariffs ~ Ủng hộ thuế quan rộng rãi|Support for open borders ~ Ủng hộ mở cửa biên giới|A new green symbol ~ Biểu tượng mới màu xanh lá
-q|What does its central idea trust most?|Ý tưởng trung tâm của đảng tin vào ai nhất?|Individuals, families and markets ~ Cá nhân, gia đình và thị trường|A single national planner ~ Một nhà hoạch định trung ương|Foreign courts ~ Tòa án nước ngoài
+q|Why was the party founded?|Đảng được thành lập vì lý do gì?|To oppose the spread of slavery ~ Chống mở rộng chế độ nô lệ|To protect the South's farms ~ Để bảo vệ nông trại miền Nam|To give women the vote ~ Để phụ nữ được bầu cử
+q|Which change came in the Trump era?|Thay đổi nào đến trong thời Trump?|Broad support for tariffs ~ Ủng hộ thuế quan rộng rãi|Broad support for free trade ~ Ủng hộ rộng rãi tự do thương mại|Broad support for open borders ~ Ủng hộ rộng rãi mở cửa biên giới
+q|What does its central idea trust most?|Ý tưởng trung tâm của đảng tin vào ai nhất?|Individuals, families and markets ~ Cá nhân, gia đình và thị trường|National planning and experts ~ Kế hoạch toàn quốc và chuyên gia|International courts and treaties ~ Tòa án và hiệp ước quốc tế
 r|Which Republican idea do you find strongest, and what is the best question against it?|Ý tưởng nào của đảng Cộng hòa bạn thấy mạnh nhất, và câu hỏi phản biện hay nhất là gì?
 
 @par3|Same goal, different road|Cùng đích, khác đường
@@ -39,9 +39,9 @@ v|bipartisan|lưỡng đảng|Supported by both major parties|Được cả hai 
 v|polarization|sự phân cực|When groups move further apart|Khi các nhóm ngày càng xa nhau
 v|value|giá trị|Something a person believes is important|Điều một người tin là quan trọng
 v|equity|công bằng theo hoàn cảnh|Giving people what they need for a fair chance|Trao cho mỗi người điều họ cần để có cơ hội công bằng
-q|What do the parties usually fight about?|Hai đảng thường tranh cãi về điều gì?|How, who pays and who decides ~ Cách làm, ai trả tiền, ai quyết định|Whether children matter ~ Trẻ em có quan trọng không|The color of the flag ~ Màu lá cờ
-q|Gun laws reduce deaths, or they do not. What kind of disagreement is it?|Luật súng có giảm tử vong hay không. Đây là bất đồng loại gì?|Facts ~ Sự thật|Values ~ Giá trị|Manners ~ Phép lịch sự
-q|What does bipartisan mean?|Lưỡng đảng nghĩa là gì?|Backed by both parties ~ Được cả hai đảng ủng hộ|Backed by nobody ~ Không ai ủng hộ|Written twice ~ Viết hai lần
+q|What do the parties usually fight about?|Hai đảng thường tranh cãi về điều gì?|How, who pays and who decides ~ Cách làm, ai trả tiền, ai quyết định|Whether problems exist at all ~ Các vấn đề có tồn tại hay không|Which city should be the capital ~ Thành phố nào nên làm thủ đô
+q|Gun laws reduce deaths, or they do not. What kind of disagreement is it?|Luật súng có giảm tử vong hay không. Đây là bất đồng loại gì?|Facts ~ Sự thật|Values ~ Giá trị|Definitions ~ Định nghĩa
+q|What does bipartisan mean?|Lưỡng đảng nghĩa là gì?|Backed by both parties ~ Được cả hai đảng ủng hộ|Written by two presidents ~ Do hai tổng thống viết|Passed two times ~ Được thông qua hai lần
 r|Pick one issue. Is your disagreement about facts, values or predictions?|Chọn một vấn đề. Bất đồng của bạn là về sự thật, giá trị hay dự đoán?
 
 @par4|How the two parties traded places|Hai đảng đã đổi chỗ thế nào
@@ -55,8 +55,8 @@ v|New Deal|Chính sách Mới|Roosevelt's 1930s programs against the Depression|
 v|working class|tầng lớp lao động|People who work for wages, often without a degree|Người làm công ăn lương, thường không có bằng đại học
 v|voting bloc|khối cử tri|A group that tends to vote the same way|Nhóm có xu hướng bỏ phiếu giống nhau
 q|Which party did Lincoln belong to?|Lincoln thuộc đảng nào?|Republican ~ Cộng hòa|Democratic ~ Dân chủ|Libertarian ~ Tự do cá nhân
-q|What did the New Deal change?|Chính sách Mới thay đổi điều gì?|Democrats became the party of active government ~ Đảng Dân chủ thành đảng của chính phủ chủ động|It ended elections ~ Chấm dứt bầu cử|It created the GOP ~ Lập ra đảng Cộng hòa
-q|Why is a party like a bus?|Vì sao đảng giống xe buýt?|Its voters and route change over time ~ Cử tri và lộ trình thay đổi theo thời gian|It is always late ~ Nó luôn trễ|It has four wheels ~ Nó có bốn bánh
+q|What did the New Deal change?|Chính sách Mới thay đổi điều gì?|Democrats became the party of active government ~ Đảng Dân chủ thành đảng của chính phủ chủ động|Republicans won every southern state ~ Đảng Cộng hòa thắng mọi bang miền Nam|Both parties agreed on taxes ~ Hai đảng thống nhất về thuế
+q|Why is a party like a bus?|Vì sao đảng giống xe buýt?|Its voters and route change over time ~ Cử tri và lộ trình thay đổi theo thời gian|It stops for anyone who pays ~ Nó dừng đón bất kỳ ai trả tiền|It always follows the same road ~ Nó luôn đi cùng một con đường
 r|What group might switch parties in the next twenty years, and why?|Nhóm nào có thể đổi đảng trong hai mươi năm tới, và vì sao?
 
 @par5|The other parties|Những đảng khác
@@ -70,8 +70,8 @@ v|libertarian|người theo chủ nghĩa tự do cá nhân|Someone who wants min
 v|grassroots|từ cơ sở, từ người dân|Built by ordinary people, from the bottom up|Do người dân bình thường xây từ dưới lên
 v|ranked-choice voting|bầu cử xếp hạng|Voters rank candidates instead of picking one|Cử tri xếp hạng ứng viên thay vì chọn một
 q|Which party wants minimal government in both money and private life?|Đảng nào muốn chính phủ tối thiểu cả về tiền bạc lẫn đời tư?|Libertarian ~ Libertarian|Green ~ Đảng Xanh|Democratic ~ Dân chủ
-q|How do small parties still matter?|Đảng nhỏ vẫn quan trọng ở chỗ nào?|They push ideas and can tip close races ~ Đẩy ý tưởng và có thể lật cuộc đua sít sao|They choose the judges ~ Họ chọn thẩm phán|They run the Senate ~ Họ điều hành Thượng viện
-q|What do most independents do?|Đa số cử tri độc lập làm gì?|Lean toward one big party ~ Nghiêng về một đảng lớn|Never vote ~ Không bao giờ bầu|Join the Greens ~ Gia nhập đảng Xanh
+q|How do small parties still matter?|Đảng nhỏ vẫn quan trọng ở chỗ nào?|They push ideas and can tip close races ~ Đẩy ý tưởng và có thể lật cuộc đua sít sao|They choose the federal judges ~ Họ chọn thẩm phán liên bang|They hold a fixed share of seats ~ Họ giữ một phần ghế cố định
+q|What do most independents do?|Đa số cử tri độc lập làm gì?|Lean toward one big party ~ Nghiêng về một đảng lớn|Vote for a small party ~ Bầu cho đảng nhỏ|Stay home on election day ~ Ở nhà ngày bầu cử
 r|If ranked-choice voting came to your state, would you vote differently?|Nếu bang của bạn áp dụng bầu cử xếp hạng, bạn có bầu khác đi không?
 
 @par6|Families inside each party|Những gia đình trong mỗi đảng
@@ -84,9 +84,9 @@ v|faction|phe phái trong đảng|A smaller group inside a party|Nhóm nhỏ hơ
 v|democratic socialist|người xã hội chủ nghĩa dân chủ|Someone who wants democracy plus strong public control or services|Người muốn dân chủ đi cùng dịch vụ hoặc sở hữu công mạnh
 v|centrist|người trung dung|Someone near the middle of politics|Người đứng gần giữa chính trường
 v|generalization|sự vơ đũa cả nắm|A claim about everyone based on some|Khẳng định về tất cả dựa trên một số
-q|Why do primary candidates sound sharper?|Vì sao ứng viên sơ bộ nói gắt hơn?|The most eager voters show up ~ Cử tri hăng hái nhất đi bầu|The weather is hot ~ Trời nóng|It is the law ~ Luật bắt thế
-q|Someone says: all Democrats want socialism. Best reply?|Ai đó nói: mọi người Dân chủ đều muốn chủ nghĩa xã hội. Đáp thế nào hay nhất?|Which ones, and what did they vote for? ~ Nhóm nào, và họ đã bỏ phiếu cho điều gì?|You are stupid ~ Bạn thật ngốc|Yes, all of them ~ Đúng, tất cả
-q|Which group fears national debt most?|Nhóm nào lo nợ công nhất?|Small-government conservatives ~ Phe bảo thủ chính phủ nhỏ|Democratic socialists ~ Xã hội chủ nghĩa dân chủ|Greens ~ Đảng Xanh
+q|Why do primary candidates sound sharper?|Vì sao ứng viên sơ bộ nói gắt hơn?|The most eager voters show up ~ Cử tri hăng hái nhất đi bầu|Party leaders write their speeches ~ Lãnh đạo đảng viết bài cho họ|Voters from both parties must agree ~ Cử tri hai đảng phải đồng ý
+q|Someone says: all Democrats want socialism. Best reply?|Ai đó nói: mọi người Dân chủ đều muốn chủ nghĩa xã hội. Đáp thế nào hay nhất?|Which ones, and what did they vote for? ~ Nhóm nào, và họ đã bỏ phiếu cho điều gì?|And all Republicans are worse ~ Còn đảng Cộng hòa thì tệ hơn|You only watch one channel ~ Bạn chỉ xem một kênh
+q|Which group fears national debt most?|Nhóm nào lo nợ công nhất?|Small-government conservatives ~ Phe bảo thủ chính phủ nhỏ|Democratic socialists ~ Người theo xã hội chủ nghĩa dân chủ|Climate activists ~ Người vận động vì khí hậu
 r|Which cousin from each party would you most like to have dinner with?|Bạn muốn ăn tối với người anh em họ nào của mỗi đảng nhất?
 
 @par7|Markets and the state|Thị trường và nhà nước
@@ -99,9 +99,9 @@ v|political economy|kinh tế chính trị|The study of how politics and the eco
 v|social democracy|dân chủ xã hội|Private markets with strong public services|Thị trường tư nhân cùng dịch vụ công mạnh
 v|socialism|chủ nghĩa xã hội|Social ownership of the main means of production|Xã hội sở hữu các tư liệu sản xuất chính
 v|monopoly|độc quyền|One seller controlling a market|Một người bán kiểm soát cả thị trường
-q|Is Sweden a planned economy?|Thụy Điển có phải nền kinh tế kế hoạch không?|No, a market economy with big public services ~ Không, là kinh tế thị trường với dịch vụ công lớn|Yes, like the Soviet Union ~ Có, như Liên Xô|It has no private business ~ Không có doanh nghiệp tư nhân
-q|Why did central planning often cause shortages?|Vì sao kế hoạch tập trung hay gây thiếu hàng?|Planners could not know everyone's needs ~ Không thể biết nhu cầu của mọi người|There were too many shops ~ Quá nhiều cửa hàng|Prices moved too fast ~ Giá thay đổi quá nhanh
-q|Someone calls a program socialism. What do you ask?|Ai đó gọi một chương trình là socialism. Bạn hỏi gì?|Does the state own it or pay for it? ~ Nhà nước sở hữu hay chỉ trả tiền?|Who told you that? ~ Ai bảo bạn thế?|Are you angry? ~ Bạn giận à?
+q|Is Sweden a planned economy?|Thụy Điển có phải nền kinh tế kế hoạch không?|No, a market economy with big public services ~ Không, là kinh tế thị trường với dịch vụ công lớn|Yes, the state owns most firms ~ Đúng, nhà nước sở hữu đa số công ty|No, it has almost no taxes ~ Không, nước này gần như không có thuế
+q|Why did central planning often cause shortages?|Vì sao kế hoạch tập trung hay gây thiếu hàng?|Planners could not know everyone's needs ~ Không thể biết nhu cầu của mọi người|There were too many small shops ~ Có quá nhiều cửa hàng nhỏ|Prices changed too often ~ Giá thay đổi quá thường xuyên
+q|Someone calls a program socialism. What do you ask?|Ai đó gọi một chương trình là socialism. Bạn hỏi gì?|Does the state own it or pay for it? ~ Nhà nước sở hữu hay chỉ trả tiền?|Which country invented it? ~ Nước nào nghĩ ra nó?|Which party do you vote for? ~ Bạn bầu cho đảng nào?
 r|If you mixed your own recipe, what would you leave to markets and what to government?|Nếu tự pha công thức, bạn để thị trường lo gì và chính phủ lo gì?
 
 @par8|Read any policy like an expert|Đọc chính sách như chuyên gia
@@ -114,8 +114,8 @@ v|incentive|động cơ khuyến khích|Something that pushes people toward a ch
 v|subsidy|trợ cấp|Public money that lowers a price|Tiền công làm giảm giá một thứ
 v|unintended consequence|hệ quả ngoài ý muốn|A result nobody planned|Kết quả không ai định trước
 v|nonpartisan|phi đảng phái|Not working for any party|Không làm việc cho đảng nào
-q|What does compared with what remind you?|Câu so với cái gì nhắc bạn điều gì?|Doing nothing also has a cost ~ Không làm gì cũng có giá|All policies are equal ~ Mọi chính sách như nhau|Never change anything ~ Đừng thay đổi gì
-q|Which office gives nonpartisan budget estimates?|Cơ quan nào đưa ước tính ngân sách phi đảng phái?|Congressional Budget Office ~ Văn phòng Ngân sách Quốc hội|A campaign team ~ Đội tranh cử|A cable talk show ~ Chương trình bình luận truyền hình
+q|What does compared with what remind you?|Câu so với cái gì nhắc bạn điều gì?|Doing nothing also has a cost ~ Không làm gì cũng có giá|Every policy costs the same ~ Chính sách nào cũng tốn như nhau|The cheapest plan is the best ~ Kế hoạch rẻ nhất là tốt nhất
+q|Which office gives nonpartisan budget estimates?|Cơ quan nào đưa ước tính ngân sách phi đảng phái?|Congressional Budget Office ~ Văn phòng Ngân sách Quốc hội|Senate campaign committee ~ Ủy ban tranh cử Thượng viện|White House press office ~ Văn phòng báo chí Nhà Trắng
 q|Rent control discourages building. What is that called?|Kiểm soát tiền thuê làm giảm xây dựng. Đó gọi là gì?|An unintended consequence ~ Hệ quả ngoài ý muốn|A subsidy ~ Trợ cấp|A primary ~ Bầu cử sơ bộ
 r|Take one policy you like and run it through the five questions. Where does it wobble?|Lấy một chính sách bạn thích và cho qua năm câu hỏi. Nó lung lay ở đâu?
 `);

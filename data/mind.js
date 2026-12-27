@@ -9,9 +9,9 @@ v|psychology|tâm lý học|The science of mind and behavior|Khoa học về tâ
 v|psychiatrist|bác sĩ tâm thần|A medical doctor who treats mental illness|Bác sĩ y khoa điều trị bệnh tâm thần
 v|nurture|sự nuôi dưỡng|The effect of environment and experience|Ảnh hưởng của môi trường và trải nghiệm
 v|behavior|hành vi|Anything a person does that can be observed|Bất cứ điều gì một người làm mà ta quan sát được
-q|Nature or nurture: what is the best short answer?|Bẩm sinh hay nuôi dưỡng: câu trả lời ngắn nào đúng nhất?|Both interact ~ Cả hai tương tác|Only genes ~ Chỉ gen|Only parenting ~ Chỉ cách nuôi dạy
+q|Nature or nurture: what is the best short answer?|Bẩm sinh hay nuôi dưỡng: câu trả lời ngắn nào đúng nhất?|Both interact ~ Cả hai tương tác|Mostly genes ~ Chủ yếu do gen|Mostly parenting ~ Chủ yếu do cách nuôi dạy
 q|Who is a medical doctor?|Ai là bác sĩ y khoa?|Psychiatrist ~ Bác sĩ tâm thần|Every psychologist ~ Mọi nhà tâm lý học|A life coach ~ Huấn luyện viên cuộc sống
-q|What does the biopsychosocial model say?|Mô hình sinh học, tâm lý, xã hội nói gì?|Problems have several causes ~ Vấn đề có nhiều nguyên nhân|Only thoughts matter ~ Chỉ suy nghĩ là quan trọng|Culture never matters ~ Văn hóa không quan trọng
+q|What does the biopsychosocial model say?|Mô hình sinh học, tâm lý, xã hội nói gì?|Problems have several causes ~ Vấn đề có nhiều nguyên nhân|Illness starts only in the body ~ Bệnh chỉ bắt đầu từ cơ thể|Culture has no effect on health ~ Văn hóa không ảnh hưởng tới sức khỏe
 r|Pick a habit of yours. What in it is body, what is thought, and what is surroundings?|Chọn một thói quen của bạn. Phần nào do cơ thể, phần nào do suy nghĩ, phần nào do môi trường?
 
 @min2|Memory is a kitchen, not a camera|Trí nhớ là căn bếp, không phải máy quay
@@ -24,8 +24,8 @@ v|encoding|mã hóa ký ức|Turning experience into memory|Biến trải nghi�
 v|retrieval|truy xuất ký ức|Pulling a memory back out|Lấy ký ức ra lại
 v|working memory|trí nhớ làm việc|The small space where you hold things now|Khoảng nhỏ nơi bạn giữ thông tin lúc này
 v|eyewitness|nhân chứng|A person who saw something happen|Người đã tận mắt thấy sự việc
-q|Memory is most like what?|Trí nhớ giống gì nhất?|Cooking a dish again ~ Nấu lại một món ăn|A perfect video ~ Một video hoàn hảo|A locked safe ~ Một két sắt khóa kín
-q|About how many things fit in working memory?|Trí nhớ làm việc chứa khoảng mấy thứ?|Around four ~ Khoảng bốn|Around fifty ~ Khoảng năm mươi|No limit ~ Không giới hạn
+q|Memory is most like what?|Trí nhớ giống gì nhất?|Cooking a dish again ~ Nấu lại một món ăn|Playing back a video ~ Phát lại một đoạn phim|Opening a locked safe ~ Mở một chiếc két
+q|About how many things fit in working memory?|Trí nhớ làm việc chứa khoảng mấy thứ?|Around four ~ Khoảng bốn|Around ten ~ Khoảng mười|Around thirty ~ Khoảng ba mươi
 q|What makes facts stick?|Điều gì làm thông tin bám lâu?|Meaning and stories ~ Ý nghĩa và câu chuyện|Reading once quickly ~ Đọc lướt một lần|Studying while exhausted ~ Học khi kiệt sức
 r|Ask a relative about a day you both remember. Where do your versions differ?|Hỏi một người thân về một ngày cả hai cùng nhớ. Hai phiên bản khác nhau ở đâu?
 
@@ -39,9 +39,9 @@ v|conditioning|điều kiện hóa|Learning by linking events or results|Học b
 v|reinforcement|củng cố|Anything that makes a behavior more likely|Bất cứ điều gì làm hành vi dễ lặp lại
 v|cue|tín hiệu gợi|A signal that starts a habit|Tín hiệu khởi động một thói quen
 v|willpower|ý chí|The effort of controlling yourself|Nỗ lực tự kiểm soát bản thân
-q|Which rewards are the stickiest?|Phần thưởng nào gây nghiện nhất?|Unpredictable ones ~ Loại khó đoán|Ones that come every time ~ Loại luôn luôn có|None at all ~ Không có gì
-q|Best way to start a habit?|Cách tốt nhất để bắt đầu thói quen?|Tiny, and attached to a routine ~ Thật nhỏ, gắn vào việc sẵn có|Huge, on a Monday ~ Thật lớn, vào thứ Hai|Wait for motivation ~ Chờ có động lực
-q|Does every habit take 21 days?|Mọi thói quen đều cần đúng 21 ngày?|No, it varies a lot ~ Không, rất khác nhau|Yes, exactly ~ Đúng, chính xác|It takes one hour ~ Chỉ một giờ
+q|Which rewards are the stickiest?|Phần thưởng nào gây nghiện nhất?|Unpredictable ones ~ Loại khó đoán|Ones that come every time ~ Phần thưởng lần nào cũng có|Ones you are told about before ~ Phần thưởng được báo trước
+q|Best way to start a habit?|Cách tốt nhất để bắt đầu thói quen?|Tiny, and attached to a routine ~ Thật nhỏ, gắn vào việc sẵn có|Big, and all at once ~ Lớn, và làm ngay một lượt|Later, when you feel motivated ~ Để sau, khi có động lực
+q|Does every habit take 21 days?|Mọi thói quen đều cần đúng 21 ngày?|No, it varies a lot ~ Không, rất khác nhau|Yes, for everyone ~ Đúng, với mọi người|No, it always takes one week ~ Không, luôn mất một tuần
 r|Complete this: After I ___, I will ___ for two minutes.|Điền vào: Sau khi tôi ___, tôi sẽ ___ trong hai phút.
 
 @min4|Emotions are messengers|Cảm xúc là người đưa thư
@@ -54,9 +54,9 @@ v|emotion|cảm xúc|A reaction of body and mind to something that matters|Phả
 v|empathy|sự đồng cảm|Understanding what another person feels|Hiểu người khác đang cảm thấy gì
 v|reappraisal|đánh giá lại|Changing how you interpret a situation|Thay đổi cách bạn diễn giải tình huống
 v|boundary|ranh giới cá nhân|A limit on how you accept being treated|Giới hạn về cách bạn chấp nhận được đối xử
-q|What does anger often signal?|Cơn giận thường báo hiệu điều gì?|A line was crossed ~ Ranh giới bị vượt|You are hungry only ~ Chỉ là bạn đói|You must shout ~ Bạn phải hét lên
+q|What does anger often signal?|Cơn giận thường báo hiệu điều gì?|A line was crossed ~ Ranh giới bị vượt|You are a bad person ~ Bạn là người xấu|You need more sleep ~ Bạn cần ngủ thêm
 q|Which is reappraisal?|Đâu là đánh giá lại?|Finding another explanation ~ Tìm một cách giải thích khác|Pretending to feel nothing ~ Giả vờ không cảm thấy gì|Shouting louder ~ Hét to hơn
-q|What does naming a feeling often do?|Gọi tên cảm xúc thường làm gì?|Calms it a little ~ Làm nó dịu bớt|Makes it permanent ~ Làm nó kéo dài mãi|Nothing at all ~ Chẳng có gì
+q|What does naming a feeling often do?|Gọi tên cảm xúc thường làm gì?|Calms it a little ~ Làm nó dịu bớt|Makes it last longer ~ Làm nó kéo dài hơn|Makes other people feel it ~ Làm người khác cũng cảm thấy
 r|Name today's strongest feeling with one exact word. What was in its letter?|Gọi tên cảm xúc mạnh nhất hôm nay bằng một từ thật chính xác. Lá thư của nó viết gì?
 
 @min5|Attention, flow and motivation|Tập trung, dòng chảy và động lực
@@ -69,9 +69,9 @@ v|attention|sự chú ý|Focusing the mind on one thing|Tập trung tâm trí v�
 v|flow|trạng thái dòng chảy|Deep, enjoyable focus where time disappears|Sự tập trung sâu, thú vị đến quên thời gian
 v|intrinsic motivation|động lực nội tại|Doing something because you enjoy or value it|Làm vì bạn thích hoặc thấy có ý nghĩa
 v|feedback|phản hồi|Information about how you are doing|Thông tin cho biết bạn đang làm thế nào
-q|When does flow appear?|Dòng chảy xuất hiện khi nào?|The task slightly stretches your skill ~ Việc hơi khó hơn khả năng|The task is very easy ~ Việc rất dễ|There is no goal ~ Không có mục tiêu
-q|What is multitasking mostly?|Làm nhiều việc cùng lúc chủ yếu là gì?|Fast switching ~ Chuyển qua lại nhanh|Doubling your brain ~ Nhân đôi bộ não|Free time ~ Thời gian rảnh
-q|You have no motivation. What helps first?|Bạn không có động lực. Điều gì giúp trước tiên?|Starting for two minutes ~ Bắt đầu hai phút|Waiting a week ~ Chờ một tuần|Criticizing yourself ~ Tự chê mình
+q|When does flow appear?|Dòng chảy xuất hiện khi nào?|The task slightly stretches your skill ~ Việc hơi khó hơn khả năng|The task is very easy for you ~ Việc rất dễ với bạn|Someone is watching you closely ~ Có người đang nhìn bạn chăm chú
+q|What is multitasking mostly?|Làm nhiều việc cùng lúc chủ yếu là gì?|Fast switching ~ Chuyển qua lại nhanh|Using both halves of the brain ~ Dùng cả hai nửa não|Saving time on hard work ~ Tiết kiệm giờ cho việc khó
+q|You have no motivation. What helps first?|Bạn không có động lực. Điều gì giúp trước tiên?|Starting for two minutes ~ Bắt đầu hai phút|Waiting for the right mood ~ Chờ đúng tâm trạng|Planning the whole year first ~ Lên kế hoạch cả năm trước đã
 r|When did you last lose track of time in a good way? What made it possible?|Lần gần nhất bạn quên thời gian theo cách dễ chịu là khi nào? Điều gì tạo ra nó?
 
 @min6|Thinking traps|Những cái bẫy suy nghĩ
@@ -86,7 +86,7 @@ v|anchoring|hiệu ứng mỏ neo|Being pulled by the first number you see|Bị 
 v|stereotype|định kiến rập khuôn|A fixed, oversimplified idea about a group|Ý nghĩ cố định, đơn giản hóa về một nhóm
 q|Was 200, now 90. Which trap is that?|Từ 200, giờ còn 90. Đó là bẫy nào?|Anchoring ~ Mỏ neo|Availability ~ Sẵn có|Attribution error ~ Lỗi quy kết
 q|Best question against confirmation bias?|Câu hỏi nào chống thiên kiến xác nhận tốt nhất?|What would change my mind? ~ Điều gì sẽ làm mình đổi ý?|Who agrees with me? ~ Ai đồng ý với mình?|Why am I right? ~ Vì sao mình đúng?
-q|Someone cut the line. The fair first thought?|Có người chen hàng. Suy nghĩ công bằng đầu tiên là?|Maybe there is a reason ~ Có thể có lý do|They are a terrible person ~ Họ là người tồi tệ|Everyone is like that ~ Ai cũng thế
+q|Someone cut the line. The fair first thought?|Có người chen hàng. Suy nghĩ công bằng đầu tiên là?|Maybe there is a reason ~ Có thể có lý do|They are a rude person ~ Họ là người thô lỗ|People like that are everywhere ~ Đâu cũng có người như vậy
 r|Which trap catches you most often? Describe the last time it worked.|Bẫy nào hay bắt được bạn nhất? Kể lại lần gần nhất bạn mắc vào.
 
 @min7|Attachment and personality|Gắn bó và tính cách
@@ -99,8 +99,8 @@ v|attachment|sự gắn bó|A deep emotional bond with someone|Mối liên kết
 v|personality|tính cách|Lasting patterns in how a person thinks, feels and acts|Khuôn mẫu bền trong cách một người nghĩ, cảm và làm
 v|extraversion|tính hướng ngoại|Gaining energy from people and activity|Có thêm năng lượng từ mọi người và hoạt động
 v|conscientiousness|tính tận tâm|Being organized, careful and reliable|Ngăn nắp, cẩn thận và đáng tin
-q|How does secure attachment grow?|Gắn bó an toàn lớn lên nhờ đâu?|Repeated comfort ~ Được vỗ về nhiều lần|Expensive toys ~ Đồ chơi đắt tiền|Strict silence ~ Sự im lặng nghiêm khắc
-q|Big Five traits are best seen as what?|Năm yếu tố lớn nên được xem là gì?|Sliders ~ Thanh trượt|Boxes ~ Chiếc hộp|Illnesses ~ Bệnh
+q|How does secure attachment grow?|Gắn bó an toàn lớn lên nhờ đâu?|Repeated comfort ~ Được vỗ về nhiều lần|Never letting the child cry ~ Không bao giờ để trẻ khóc|Early lessons and rules ~ Học sớm và nhiều quy tắc
+q|Big Five traits are best seen as what?|Năm yếu tố lớn nên được xem là gì?|Sliders ~ Thanh trượt|Types you belong to ~ Những nhóm mà bạn thuộc về|Signs of an illness ~ Dấu hiệu của bệnh
 q|What protects relationships most here?|Theo bài, điều gì bảo vệ quan hệ tốt nhất?|Repairing after conflict ~ Hàn gắn sau xung đột|Never disagreeing ~ Không bao giờ bất đồng|Keeping score ~ Ghi điểm lỗi
 r|Who is your safe place, and for whom are you one?|Ai là nơi an toàn của bạn, và bạn là nơi an toàn của ai?
 
@@ -114,8 +114,8 @@ v|anxiety|lo âu|Worry or fear about what might happen|Lo lắng, sợ điều c
 v|depression|trầm cảm|An illness of lasting low mood or lost interest|Bệnh gây buồn chán hoặc mất hứng thú kéo dài
 v|therapy|trị liệu|Treatment through guided conversation and practice|Điều trị qua trò chuyện và luyện tập có hướng dẫn
 v|coping|cách ứng phó|Ways of handling stress|Những cách xử lý căng thẳng
-q|When should low mood lead you to a professional?|Khi nào tâm trạng xấu nên khiến bạn gặp chuyên gia?|When it lasts two weeks or more ~ Khi kéo dài hai tuần trở lên|After one bad hour ~ Sau một giờ tệ|Never ~ Không bao giờ
-q|What number is the US crisis line?|Số đường dây khủng hoảng ở Mỹ là gì?|988 ~ 988|411 ~ 411|123 ~ 123
-q|Is all stress bad?|Mọi căng thẳng đều xấu?|No, short stress can help ~ Không, căng thẳng ngắn có thể có ích|Yes ~ Đúng|Stress is imaginary ~ Căng thẳng là tưởng tượng
+q|When should low mood lead you to a professional?|Khi nào tâm trạng xấu nên khiến bạn gặp chuyên gia?|When it lasts two weeks or more ~ Khi kéo dài hai tuần trở lên|After one bad day ~ Sau một ngày tệ|Only when you cannot stand up ~ Chỉ khi không đứng dậy nổi
+q|What number is the US crisis line?|Số đường dây khủng hoảng ở Mỹ là gì?|988 ~ 988|311 ~ 311|211 ~ 211
+q|Is all stress bad?|Mọi căng thẳng đều xấu?|No, short stress can help ~ Không, căng thẳng ngắn có thể có ích|Yes, always avoid it ~ Đúng, luôn phải tránh|No, long stress is best ~ Không, căng thẳng kéo dài là tốt nhất
 r|Write down three people or places you could turn to on a hard day.|Viết ra ba người hoặc ba nơi bạn có thể tìm đến vào một ngày khó khăn.
 `);

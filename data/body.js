@@ -10,7 +10,7 @@ v|homeostasis|cân bằng nội môi|Keeping the inside of the body steady|Giữ
 v|mitochondria|ti thể|Parts of a cell that release energy|Bộ phận tạo năng lượng của tế bào
 v|negative feedback|phản hồi âm|A response that reverses a change|Phản ứng đảo ngược một thay đổi
 q|Which part releases energy for the cell?|Phần nào tạo năng lượng cho tế bào?|Mitochondria ~ Ti thể|Nucleus ~ Nhân|Membrane ~ Màng
-q|Shivering in the cold is an example of what?|Run khi lạnh là ví dụ của điều gì?|Homeostasis ~ Cân bằng nội môi|An infection ~ Nhiễm trùng|Digestion ~ Tiêu hóa
+q|Shivering in the cold is an example of what?|Run khi lạnh là ví dụ của điều gì?|Homeostasis ~ Cân bằng nội môi|A muscle injury ~ Chấn thương cơ|The start of an infection ~ Khởi đầu của nhiễm trùng
 q|Which order is right?|Thứ tự nào đúng?|Cell, tissue, organ, system ~ Tế bào, mô, cơ quan, hệ|Organ, cell, system, tissue ~ Cơ quan, tế bào, hệ, mô|Tissue, system, cell, organ ~ Mô, hệ, tế bào, cơ quan
 r|What does your body do to calm down after a run? List every sign you can feel.|Sau khi chạy, cơ thể bạn làm gì để dịu lại? Liệt kê mọi dấu hiệu bạn cảm nhận được.
 
@@ -24,9 +24,9 @@ v|artery|động mạch|A vessel carrying blood away from the heart|Mạch máu 
 v|vein|tĩnh mạch|A vessel carrying blood back to the heart|Mạch máu đưa máu về tim
 v|blood pressure|huyết áp|The force of blood on vessel walls|Lực của máu lên thành mạch
 v|pulse|mạch, nhịp đập|The beat you can feel in an artery|Nhịp bạn sờ thấy ở động mạch
-q|What do arteries do?|Động mạch làm gì?|Carry blood away from the heart ~ Đưa máu rời khỏi tim|Bring blood back ~ Đưa máu về tim|Digest food ~ Tiêu hóa thức ăn
+q|What do arteries do?|Động mạch làm gì?|Carry blood away from the heart ~ Đưa máu rời khỏi tim|Bring blood back to the heart ~ Đưa máu trở về tim|Clean the blood of waste ~ Lọc chất thải khỏi máu
 q|In 118 over 76, what is 118?|Trong 118 trên 76, số 118 là gì?|Pressure when the heart squeezes ~ Áp lực khi tim bóp|Pressure at rest ~ Áp lực lúc nghỉ|Your pulse ~ Nhịp tim
-q|Why is high blood pressure called silent?|Vì sao huyết áp cao được gọi là thầm lặng?|It often has no symptoms ~ Thường không có triệu chứng|It stops the heart sound ~ Nó làm mất tiếng tim|It only happens at night ~ Chỉ xảy ra ban đêm
+q|Why is high blood pressure called silent?|Vì sao huyết áp cao được gọi là thầm lặng?|It often has no symptoms ~ Thường không có triệu chứng|It only happens during sleep ~ Nó chỉ xảy ra khi ngủ|It makes the heartbeat quieter ~ Nó làm nhịp tim nhỏ tiếng đi
 r|When did you last check your blood pressure? What would help you check it this month?|Lần gần nhất bạn đo huyết áp là khi nào? Điều gì giúp bạn đo trong tháng này?
 
 @bod3|The lungs: two pink balloons|Phổi: hai quả bóng hồng|breath
@@ -40,7 +40,7 @@ v|alveoli|phế nang|Tiny air sacs where gases are exchanged|Túi khí tí hon n
 v|inhale|hít vào|To breathe in|Đưa không khí vào phổi
 v|asthma|hen suyễn|A condition in which airways narrow and swell|Bệnh làm đường thở hẹp và sưng
 q|Where does oxygen enter the blood?|Oxy vào máu ở đâu?|The alveoli ~ Phế nang|The nose ~ Mũi|The stomach ~ Dạ dày
-q|What mainly makes you want to breathe?|Điều gì chủ yếu làm bạn muốn thở?|Rising carbon dioxide ~ Carbon dioxide tăng|An empty stomach ~ Bụng đói|Cold hands ~ Tay lạnh
+q|What mainly makes you want to breathe?|Điều gì chủ yếu làm bạn muốn thở?|Rising carbon dioxide ~ Carbon dioxide tăng|Falling oxygen ~ Oxy giảm|A faster heartbeat ~ Tim đập nhanh hơn
 q|Which breathing helps you calm down?|Kiểu thở nào giúp bạn dịu lại?|Slow, with a long exhale ~ Chậm, thở ra dài|Fast and shallow ~ Nhanh và nông|Holding it as long as possible ~ Nín thở lâu nhất có thể
 r|Notice your breath right now. Is it in your chest or your belly?|Để ý hơi thở của bạn ngay lúc này. Nó ở ngực hay ở bụng?
 
@@ -70,8 +70,8 @@ v|enzyme|enzyme, men|A protein that speeds up a reaction|Loại protein giúp ph
 v|liver|gan|A large organ that makes bile and processes nutrients|Cơ quan lớn tạo mật và xử lý dưỡng chất
 v|kidney|thận|An organ that filters blood and makes urine|Cơ quan lọc máu và tạo nước tiểu
 q|Where are most nutrients absorbed?|Đa số dưỡng chất được hấp thu ở đâu?|The small intestine ~ Ruột non|The stomach ~ Dạ dày|The mouth ~ Miệng
-q|What do kidneys do?|Thận làm gì?|Filter the blood ~ Lọc máu|Make bile ~ Tạo mật|Pump air ~ Bơm không khí
-q|What do friendly gut bacteria love?|Vi khuẩn có lợi trong ruột thích gì?|Fiber ~ Chất xơ|Metal ~ Kim loại|Only sugar ~ Chỉ đường
+q|What do kidneys do?|Thận làm gì?|Filter the blood ~ Lọc máu|Store sugar for later ~ Trữ đường để dùng sau|Break down fat ~ Phân giải chất béo
+q|What do friendly gut bacteria love?|Vi khuẩn có lợi trong ruột thích gì?|Fiber ~ Chất xơ|Sugar ~ Đường|Fat ~ Chất béo
 r|Which fiber-rich foods from your own culture could you eat more often?|Món nhiều chất xơ nào trong ẩm thực quê bạn mà bạn có thể ăn thường hơn?
 
 @bod6|Immune system: the castle guards|Hệ miễn dịch: đội vệ binh lâu đài
@@ -84,9 +84,9 @@ v|antibody|kháng thể|A protein that sticks to a specific invader|Protein bám
 v|inflammation|viêm|Redness, heat and swelling from an immune response|Đỏ, nóng, sưng do phản ứng miễn dịch
 v|vaccine|vắc xin|A product that trains immune memory|Chế phẩm huấn luyện trí nhớ miễn dịch
 v|allergy|dị ứng|An immune reaction to something harmless|Phản ứng miễn dịch với thứ vô hại
-q|Why is the second infection often milder?|Vì sao lần nhiễm thứ hai thường nhẹ hơn?|Memory cells respond faster ~ Tế bào nhớ phản ứng nhanh hơn|Germs get tired ~ Vi trùng mệt|Skin gets thicker ~ Da dày hơn
+q|Why is the second infection often milder?|Vì sao lần nhiễm thứ hai thường nhẹ hơn?|Memory cells respond faster ~ Tế bào nhớ phản ứng nhanh hơn|The germs become weaker ~ Mầm bệnh yếu đi|The skin becomes thicker ~ Da dày lên
 q|Which cells make antibodies?|Tế bào nào tạo kháng thể?|B cells ~ Tế bào B|Red blood cells ~ Hồng cầu|Nerve cells ~ Tế bào thần kinh
-q|What is an autoimmune disease?|Bệnh tự miễn là gì?|The immune system attacks the body ~ Hệ miễn dịch tấn công chính cơ thể|A cold ~ Cảm lạnh|A lack of sleep ~ Thiếu ngủ
+q|What is an autoimmune disease?|Bệnh tự miễn là gì?|The immune system attacks the body ~ Hệ miễn dịch tấn công chính cơ thể|A virus hides inside the immune cells ~ Virus trốn trong tế bào miễn dịch|The immune system is too weak ~ Hệ miễn dịch quá yếu
 r|How would you explain a vaccine to a five-year-old puppy?|Bạn sẽ giải thích vắc xin cho một chú cún năm tuổi như thế nào?
 
 @bod7|Hormones: letters in the blood|Hormone: những lá thư trong máu
@@ -99,9 +99,9 @@ v|hormone|hormone, nội tiết tố|A chemical message carried by the blood|Tin
 v|insulin|insulin|The hormone that lets sugar enter cells|Hormone giúp đường đi vào tế bào
 v|diabetes|tiểu đường|A disease in which blood sugar stays too high|Bệnh khiến đường huyết ở mức quá cao
 v|thyroid|tuyến giáp|A neck gland that controls the body's speed|Tuyến ở cổ điều khiển tốc độ cơ thể
-q|What does insulin do?|Insulin làm gì?|Lets sugar into cells ~ Cho đường vào tế bào|Wakes you up ~ Đánh thức bạn|Fights germs ~ Chống vi trùng
+q|What does insulin do?|Insulin làm gì?|Lets sugar into cells ~ Cho đường vào tế bào|Breaks food down in the stomach ~ Phân giải thức ăn trong dạ dày|Tells the body that it is night ~ Báo cho cơ thể biết trời đã tối
 q|Which hormone says it is night?|Hormone nào báo đã đêm?|Melatonin ~ Melatonin|Insulin ~ Insulin|Testosterone ~ Testosterone
-q|What is missing in type 1 diabetes?|Tiểu đường tuýp 1 thiếu gì?|Insulin ~ Insulin|Vitamin C ~ Vitamin C|Oxygen ~ Oxy
+q|What is missing in type 1 diabetes?|Tiểu đường tuýp 1 thiếu gì?|Insulin ~ Insulin|Sugar ~ Đường|Melatonin ~ Melatonin
 r|Which evening habit might be delaying your melatonin letter?|Thói quen buổi tối nào có thể đang làm lá thư melatonin của bạn đến trễ?
 
 @bod8|Bones and muscles: the moving castle|Xương và cơ: tòa lâu đài biết đi
@@ -116,6 +116,6 @@ v|joint|khớp|A place where two bones meet|Nơi hai xương gặp nhau
 v|osteoporosis|loãng xương|A disease that makes bones weak|Bệnh làm xương yếu, dễ gãy
 q|What does a ligament connect?|Dây chằng nối gì với gì?|Bone to bone ~ Xương với xương|Muscle to bone ~ Cơ với xương|Skin to muscle ~ Da với cơ
 q|When do muscles mostly rebuild?|Cơ chủ yếu tái tạo khi nào?|During rest ~ Khi nghỉ|During the lift ~ Khi đang nâng|Only in childhood ~ Chỉ khi còn nhỏ
-q|Is bone alive?|Xương có sống không?|Yes, it keeps rebuilding ~ Có, nó liên tục xây lại|No ~ Không|Only in babies ~ Chỉ ở em bé
+q|Is bone alive?|Xương có sống không?|Yes, it keeps rebuilding ~ Có, nó liên tục xây lại|No, only the marrow inside is alive ~ Không, chỉ phần tủy bên trong là sống|Only until you stop growing ~ Chỉ tới khi bạn ngừng lớn
 r|Which small strength move could you do while water boils?|Bạn có thể làm động tác sức mạnh nhỏ nào trong lúc chờ nước sôi?
 `);
